@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 330,
- "validated_topics": 330,
+ "generated_topics": 350,
+ "validated_topics": 350,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 9670,
+ "remaining_topics": 9650,
  "last_successful_batch": 4,
  "next_batch_number": 5,
  "next_content_number": 351,
- "pashto_completed": 330,
- "dari_completed": 330,
- "image_prompts_completed": 330,
+ "pashto_completed": 350,
+ "dari_completed": 350,
+ "image_prompts_completed": 350,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -82,7 +82,7 @@
    "target": 250
   },
   "communication-psychology": {
-   "done": 1,
+   "done": 21,
    "target": 250
   },
   "deception-awareness": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-02T22:08:04Z"
+ "updated_at": "2026-12-02T22:12:41Z"
 }
