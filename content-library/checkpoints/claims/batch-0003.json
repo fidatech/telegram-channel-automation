@@ -1,0 +1,711 @@
+{
+ "batch": 3,
+ "first_number": 151,
+ "last_number": 250,
+ "size": 100,
+ "claimed_at": "2026-12-02T20:47:18Z",
+ "last_activity": "2026-12-02T20:47:18Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000151",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000152",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000153",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000154",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000155",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000156",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000157",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000158",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000159",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000160",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000161",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000162",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000163",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000164",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000165",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000166",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000167",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000168",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000169",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000170",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000171",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000172",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000173",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000174",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000175",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000176",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000177",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000178",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000179",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000180",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000181",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000182",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000183",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000184",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000185",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000186",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000187",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000188",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000189",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000190",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000191",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000192",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000193",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000194",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000195",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000196",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000197",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000198",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000199",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000200",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000201",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000202",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000203",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000204",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000205",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000206",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000207",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000208",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000209",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000210",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000211",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000212",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000213",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000214",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000215",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000216",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000217",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000218",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000219",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000220",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000221",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000222",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000223",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000224",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000225",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000226",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000227",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000228",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000229",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000230",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000231",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000232",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000233",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000234",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000235",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000236",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000237",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000238",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000239",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000240",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000241",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000242",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000243",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000244",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000245",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000246",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000247",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000248",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000249",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000250",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "question_answer",
+   "length": "short"
+  }
+ ]
+}
