@@ -1,0 +1,258 @@
+{
+ "target_topics": 10000,
+ "generated_topics": 50,
+ "validated_topics": 50,
+ "imported_topics": 1,
+ "rejected_topics": 0,
+ "remaining_topics": 9950,
+ "last_successful_batch": 1,
+ "next_batch_number": 2,
+ "next_content_number": 51,
+ "pashto_completed": 50,
+ "dari_completed": 50,
+ "image_prompts_completed": 50,
+ "claimed_batches_pending": [],
+ "by_category": {
+  "dark-psychology": {
+   "done": 1,
+   "target": 250
+  },
+  "human-behaviour": {
+   "done": 1,
+   "target": 250
+  },
+  "psychological-manipulation": {
+   "done": 1,
+   "target": 250
+  },
+  "emotional-manipulation": {
+   "done": 1,
+   "target": 250
+  },
+  "gaslighting": {
+   "done": 1,
+   "target": 160
+  },
+  "narcissistic-traits": {
+   "done": 1,
+   "target": 160
+  },
+  "machiavellianism": {
+   "done": 1,
+   "target": 38
+  },
+  "psychopathic-traits": {
+   "done": 1,
+   "target": 38
+  },
+  "dark-triad": {
+   "done": 1,
+   "target": 160
+  },
+  "psychological-self-defence": {
+   "done": 1,
+   "target": 250
+  },
+  "emotional-intelligence": {
+   "done": 1,
+   "target": 250
+  },
+  "cognitive-biases": {
+   "done": 1,
+   "target": 250
+  },
+  "human-motivation": {
+   "done": 1,
+   "target": 160
+  },
+  "decision-making": {
+   "done": 1,
+   "target": 250
+  },
+  "social-psychology": {
+   "done": 1,
+   "target": 250
+  },
+  "personality-psychology": {
+   "done": 1,
+   "target": 160
+  },
+  "body-language": {
+   "done": 1,
+   "target": 250
+  },
+  "communication-psychology": {
+   "done": 1,
+   "target": 250
+  },
+  "deception-awareness": {
+   "done": 1,
+   "target": 160
+  },
+  "influence-and-persuasion": {
+   "done": 1,
+   "target": 250
+  },
+  "ethical-negotiation": {
+   "done": 1,
+   "target": 38
+  },
+  "power-dynamics": {
+   "done": 1,
+   "target": 160
+  },
+  "leadership-psychology": {
+   "done": 1,
+   "target": 160
+  },
+  "confidence": {
+   "done": 1,
+   "target": 250
+  },
+  "self-respect": {
+   "done": 1,
+   "target": 160
+  },
+  "self-discipline": {
+   "done": 1,
+   "target": 250
+  },
+  "emotional-control": {
+   "done": 1,
+   "target": 160
+  },
+  "critical-thinking": {
+   "done": 1,
+   "target": 160
+  },
+  "relationship-psychology": {
+   "done": 1,
+   "target": 250
+  },
+  "toxic-relationship-patterns": {
+   "done": 1,
+   "target": 250
+  },
+  "personal-boundaries": {
+   "done": 1,
+   "target": 250
+  },
+  "betrayal-and-trust": {
+   "done": 1,
+   "target": 160
+  },
+  "friendship-psychology": {
+   "done": 1,
+   "target": 160
+  },
+  "workplace-psychology": {
+   "done": 1,
+   "target": 160
+  },
+  "business-psychology": {
+   "done": 1,
+   "target": 160
+  },
+  "consumer-psychology": {
+   "done": 1,
+   "target": 160
+  },
+  "financial-behaviour": {
+   "done": 1,
+   "target": 160
+  },
+  "attachment-patterns": {
+   "done": 1,
+   "target": 160
+  },
+  "fear-and-anxiety": {
+   "done": 1,
+   "target": 160
+  },
+  "anger-management": {
+   "done": 1,
+   "target": 160
+  },
+  "psychological-resilience": {
+   "done": 1,
+   "target": 160
+  },
+  "social-pressure": {
+   "done": 1,
+   "target": 160
+  },
+  "group-behaviour": {
+   "done": 1,
+   "target": 160
+  },
+  "habit-formation": {
+   "done": 1,
+   "target": 160
+  },
+  "memory-and-attention": {
+   "done": 1,
+   "target": 160
+  },
+  "psychological-misconceptions": {
+   "done": 1,
+   "target": 160
+  },
+  "research-based-facts": {
+   "done": 1,
+   "target": 160
+  },
+  "conflict-resolution": {
+   "done": 1,
+   "target": 160
+  },
+  "self-awareness": {
+   "done": 1,
+   "target": 160
+  },
+  "digital-manipulation": {
+   "done": 1,
+   "target": 160
+  },
+  "online-scams": {
+   "done": 0,
+   "target": 160
+  },
+  "emotional-dependency": {
+   "done": 0,
+   "target": 38
+  },
+  "psychological-projection": {
+   "done": 0,
+   "target": 38
+  },
+  "passive-aggressive-behaviour": {
+   "done": 0,
+   "target": 38
+  },
+  "psychological-conditioning": {
+   "done": 0,
+   "target": 38
+  },
+  "emotional-maturity": {
+   "done": 0,
+   "target": 38
+  },
+  "social-influence": {
+   "done": 0,
+   "target": 38
+  },
+  "cognitive-distortions": {
+   "done": 0,
+   "target": 160
+  },
+  "everyday-psychology": {
+   "done": 0,
+   "target": 250
+  },
+  "case-studies": {
+   "done": 0,
+   "target": 38
+  }
+ },
+ "updated_at": "2026-12-02T18:45:33Z"
+}

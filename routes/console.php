@@ -1,0 +1,14 @@
+<?php
+
+use Illuminate\Support\Facades\Cache;
+use Illuminate\Support\Facades\Schedule;
+
+// Heartbeat: lets the dashboard show whether the cron job is running.
+Schedule::call(fn () => Cache::forever('scheduler:heartbeat', now()->toIso8601String()))->everyMinute()->name('heartbeat');
+
+// Bounded queue worker for shared hosting (cPanel). On a VPS use Supervisor instead (see DEPLOYMENT.md)
+// and set QUEUE_WORKER_VIA_SCHEDULER=false.
+if (config('automation.queue_worker_via_scheduler')) {
+    Schedule::command('queue:work --queue=publishing,default,images --stop-when-empty --max-time=55 --tries=3')
+        ->everyMinute()->withoutOverlapping(5)->runInBackground()->name('queue-worker');
+}

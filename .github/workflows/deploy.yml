@@ -1,0 +1,160 @@
+name: deploy
+
+# Deploys to cPanel (automation.fida.af) over SSH on every push to main — the same setup as Zirak.
+# Repository secrets (Settings → Secrets and variables → Actions). Either naming works:
+#   SSH_HOST        or CPANEL_SSH_HOST   server host name
+#   SSH_USER        or CPANEL_SSH_USER   cPanel username
+#   SSH_PRIVATE_KEY or CPANEL_SSH_KEY    private key whose public key is authorized in cPanel → SSH Access
+# Optional:
+#   SSH_PORT        or CPANEL_SSH_PORT   SSH port (default 22)
+#   SSH_KNOWN_HOSTS                      the server's host key line(s); without it the key is fetched with ssh-keyscan
+#   CPANEL_APP_PATH                      app folder on the server (default: "automation" in the cPanel home folder)
+#   CPANEL_PHP                           PHP 8.3+ CLI (default "php"), e.g. /opt/cpanel/ea-php83/root/usr/bin/php
+#   SITE_URL (variable or secret)        default https://automation.fida.af
+# First deploy: deploy/release.sh creates the subdomain, MySQL database + user, .env, admin account, cron job,
+# website PHP version and document root with cPanel's uapi.
+# Pushes that only change content-library/ (the hourly content batches) take a fast path: upload the new
+# content and import it, without maintenance mode.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      D_HOST: ${{ secrets.CPANEL_SSH_HOST || secrets.SSH_HOST }}
+      D_USER: ${{ secrets.CPANEL_SSH_USER || secrets.SSH_USER }}
+      D_KEY: ${{ secrets.CPANEL_SSH_KEY || secrets.SSH_PRIVATE_KEY }}
+      D_PORT: ${{ secrets.CPANEL_SSH_PORT || secrets.SSH_PORT || '22' }}
+      D_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+      D_PATH: ${{ secrets.CPANEL_APP_PATH || 'automation' }}
+      D_PHP: ${{ secrets.CPANEL_PHP || 'php' }}
+      D_SITE: ${{ vars.SITE_URL || secrets.SITE_URL || 'https://automation.fida.af' }}
+    steps:
+      - name: Check the deploy settings
+        id: check
+        run: |
+          s() { [ -n "$1" ] && echo set || echo missing; }
+          echo "SSH host:        $(s "$D_HOST")"
+          echo "SSH user:        $(s "$D_USER")"
+          echo "SSH private key: $(s "$D_KEY")"
+          echo "SSH port:        $( [ "$D_PORT" = 22 ] && echo '22 (default)' || echo set)"
+          echo "Known hosts:     $(s "$D_KNOWN_HOSTS")"
+          echo "App folder:      $D_PATH"
+          if [ -n "$D_HOST" ] && [ -n "$D_USER" ] && [ -n "$D_KEY" ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "::notice::Not deployed: add SSH_HOST, SSH_USER and SSH_PRIVATE_KEY to this repository's secrets. See DEPLOYMENT.md."
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.check.outputs.ready == 'true'
+        with:
+          fetch-depth: 0
+
+      - name: What changed?
+        id: changes
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          BEFORE="${{ github.event.before }}"
+          if [ "${{ github.event_name }}" != "push" ] || [ -z "$BEFORE" ] || ! git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            echo "content_only=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          FILES=$(git diff --name-only "$BEFORE" "${{ github.sha }}")
+          echo "$FILES" | head -20
+          if [ -n "$FILES" ] && ! echo "$FILES" | grep -qv '^content-library/'; then
+            echo "content_only=true" >> "$GITHUB_OUTPUT"; echo "Only content changed: fast path."
+          else
+            echo "content_only=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: shivammathur/setup-php@v2
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
+        with:
+          php-version: '8.3'
+          extensions: mbstring, intl, pdo_sqlite, gd, zip
+
+      - name: Run tests
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
+        run: |
+          composer install --no-interaction --prefer-dist --no-progress
+          cp .env.example .env && php artisan key:generate
+          php artisan test
+
+      - name: Build the production bundle
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
+        run: |
+          composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist --no-progress
+          php artisan filament:assets
+          rm -f .env bootstrap/cache/*.php
+
+      - name: Set up SSH
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$D_KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          if [ -n "$D_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$D_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          else
+            ssh-keyscan -p "$D_PORT" -H "$D_HOST" >> ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 600 ~/.ssh/known_hosts
+          echo "SSH_CMD=ssh -i $HOME/.ssh/deploy_key -p $D_PORT -o BatchMode=yes -o ConnectTimeout=20" >> "$GITHUB_ENV"
+
+      - name: Content only — upload and import
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only == 'true'
+        run: |
+          tar czf /tmp/content.tgz content-library/plan content-library/validated content-library/progress.json
+          $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME\" && cd '$D_PATH' && test -f artisan && test -f .env && tar xzf - && $D_PHP artisan content:import" < /tmp/content.tgz
+
+      - name: Check the server
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
+        run: |
+          $SSH_CMD "$D_USER@$D_HOST" bash -s <<EOF
+          set -e
+          echo "Connected as \$(whoami) on \$(hostname)."
+          echo "PHP: \$($D_PHP -r 'echo PHP_VERSION;' 2>/dev/null || echo none) ($D_PHP)"
+          $D_PHP -r 'exit(version_compare(PHP_VERSION, "8.3.0", ">=") ? 0 : 1);' || { echo "::error::PHP 8.3 or newer is needed. In cPanel → MultiPHP choose 8.3, or set the CPANEL_PHP secret, e.g. /opt/cpanel/ea-php83/root/usr/bin/php"; exit 1; }
+          command -v tar >/dev/null || { echo "::error::tar is not available on the server."; exit 1; }
+          mkdir -p "$D_PATH"
+          EOF
+
+      - name: Upload files
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
+        run: |
+          tar czf /tmp/release.tgz \
+            --exclude='./.git' --exclude='./.github' --exclude='./node_modules' --exclude='./tests' \
+            --exclude='./.env' --exclude='./storage' --exclude='./public/storage' \
+            --exclude='./content-library/batches' --exclude='./content-library/rejected' --exclude='./content-library/reports' \
+            --exclude='./bootstrap/cache/*.php' --exclude='./database/*.sqlite' .
+          echo "Archive: $(du -h /tmp/release.tgz | cut -f1)"
+          $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME\" && cd '$D_PATH' && rm -rf .incoming && mkdir .incoming && tar xzf - -C .incoming" < /tmp/release.tgz
+
+      - name: Install the release (first deploy also sets up the server)
+        if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
+        run: |
+          DOMAIN=$(printf '%s' "$D_SITE" | sed -E 's#^https?://##; s#/.*$##')
+          $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME\" && cd '$D_PATH' && cp .incoming/deploy/release.sh \"\$HOME/.automation-release.sh\" && bash \"\$HOME/.automation-release.sh\" '$D_PATH' '$D_PHP' '$DOMAIN'; rc=\$?; rm -f \"\$HOME/.automation-release.sh\"; exit \$rc"
+
+      - name: Bring the site back up if something failed
+        if: failure() && steps.check.outputs.ready == 'true'
+        run: $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME\" && cd '$D_PATH' && test -f artisan && $D_PHP artisan up" || true
+
+      - name: Check the live site
+        if: steps.check.outputs.ready == 'true'
+        run: |
+          CODE=$(curl -s -o /tmp/login.html -w '%{http_code}' -L --max-time 30 "$D_SITE/admin/login" || echo 000)
+          echo "$D_SITE/admin/login answered HTTP $CODE"
+          if grep -q 'Mind Studio' /tmp/login.html; then
+            echo "The app is answering."
+          else
+            echo "::warning::$D_SITE does not show the app yet (HTTP $CODE). Check that the subdomain points to the app's public folder (printed above) and that SSL is issued (cPanel → SSL/TLS Status → Run AutoSSL)."
+          fi

@@ -1,0 +1,360 @@
+{
+ "batch": 1,
+ "first_number": 1,
+ "last_number": 50,
+ "size": 50,
+ "claimed_at": "2026-12-02T18:14:27Z",
+ "spread": true,
+ "slots": [
+  {
+   "content_id": "DP-000001",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000002",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000003",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000004",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000005",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000006",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000007",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000008",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000009",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000010",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000011",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000012",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000013",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000014",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000015",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000016",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000017",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000018",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000019",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000020",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000021",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000022",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000023",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000024",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000025",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000026",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000027",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000028",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000029",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000030",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000031",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000032",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000033",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000034",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000035",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000036",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000037",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000038",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000039",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000040",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000041",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000042",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000043",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000044",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000045",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000046",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000047",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000048",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000049",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000050",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "explanation",
+   "length": "medium"
+  }
+ ]
+}

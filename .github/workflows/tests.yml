@@ -1,0 +1,26 @@
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]   # main runs the tests inside the deploy workflow
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.3'
+          extensions: mbstring, intl, pdo_sqlite, gd, zip
+      - run: composer install --no-interaction --prefer-dist --no-progress
+      - run: cp .env.example .env && php artisan key:generate
+      - run: php artisan test
+      - name: Validate the content library
+        run: |
+          for f in content-library/batches/batch-*.jsonl; do
+            n=$(basename "$f" .jsonl | sed 's/batch-0*//'); python3 content-library/tools/cl.py validate "$n" > /dev/null
+          done
+          git diff --stat -- content-library/registry content-library/validated
+          git diff --quiet -- content-library/validated || { echo "::error::validated/ is out of date: run cl.py validate and commit"; exit 1; }

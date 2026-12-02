@@ -1,0 +1,41 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+/* Mind Studio — charcoal, muted gold and warm ivory. Flat surfaces, thin gold accents, no gradients. */
+:root {
+    --ms-gold: #c9a25a;
+    --ms-gold-soft: #e3cf9f;
+    --ms-ink: #141416;
+    --ms-ivory: #f3ede2;
+    --ms-burgundy: #7a2635;
+}
+
+.fi-body { background: #f6f3ee; }
+.dark .fi-body { background: #111113; }
+
+.dark .fi-sidebar, .dark .fi-topbar { background: #161618; }
+.dark .fi-sidebar { border-inline-end: 1px solid #262629; }
+.dark .fi-topbar { border-bottom: 1px solid #262629; box-shadow: none; }
+.fi-sidebar-item.fi-active > .fi-sidebar-item-btn { position: relative; }
+.fi-sidebar-item.fi-active > .fi-sidebar-item-btn::before {
+    content: ''; position: absolute; inset-block: .5rem; inset-inline-start: 0; width: 3px; border-radius: 99px; background: var(--ms-gold);
+}
+.dark .fi-section, .dark .fi-ta-ctn, .dark .fi-wi-stats-overview-stat {
+    background: #18181b; border: 1px solid #27272a; box-shadow: none;
+}
+.fi-wi-stats-overview-stat-value { font-variant-numeric: tabular-nums; }
+.fi-simple-layout { background: #111113; }
+.fi-simple-main { border: 1px solid #2a2a2d; }
+
+/* Right-to-left post previews */
+.ms-post {
+    direction: rtl; text-align: right; font-family: 'Vazirmatn Variable', sans-serif;
+    white-space: pre-wrap; line-height: 1.9; font-size: 0.95rem;
+    background: #1c1c1f; color: #ece7dc; border-radius: 14px; padding: 1rem 1.1rem; border: 1px solid #2c2c30;
+}
+.ms-post blockquote { border-inline-start: 3px solid var(--ms-gold); padding-inline-start: .6rem; margin: .3rem 0; color: #d9cfbb; white-space: pre-wrap; }
+.ms-post b { color: #fff; }
+.ms-rtl { direction: rtl; text-align: right; font-family: 'Vazirmatn Variable', sans-serif; }
+.ms-rtl textarea, .ms-rtl input { direction: rtl; text-align: right; }

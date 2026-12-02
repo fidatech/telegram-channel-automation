@@ -1,0 +1,857 @@
+{
+ "brand": "psychology",
+ "code_prefix": "DP",
+ "target": 10000,
+ "categories": [
+  {
+   "slug": "dark-psychology",
+   "name": "Dark psychology",
+   "target": 250,
+   "description": "Awareness of how people exploit weaknesses, explained for recognition and protection",
+   "subcategories": [
+    "What dark psychology really means",
+    "Exploiting fear",
+    "Exploiting loneliness",
+    "Hidden agendas",
+    "Charm as a tool",
+    "Recognising predatory patterns"
+   ],
+   "sort": 1
+  },
+  {
+   "slug": "human-behaviour",
+   "name": "Human behaviour",
+   "target": 250,
+   "description": "Why people act the way they do in daily life",
+   "subcategories": [
+    "Everyday habits",
+    "Status and respect",
+    "Reciprocity",
+    "Curiosity",
+    "Self-interest and fairness",
+    "Behaviour under stress"
+   ],
+   "sort": 2
+  },
+  {
+   "slug": "psychological-manipulation",
+   "name": "Psychological manipulation",
+   "target": 250,
+   "description": "Common manipulation tactics and how to recognise them",
+   "subcategories": [
+    "Foot-in-the-door",
+    "Silent treatment",
+    "Moving the goalposts",
+    "Divide and conquer",
+    "False urgency",
+    "Triangulation"
+   ],
+   "sort": 3
+  },
+  {
+   "slug": "emotional-manipulation",
+   "name": "Emotional manipulation",
+   "target": 250,
+   "description": "Pressure through guilt, fear, shame and obligation",
+   "subcategories": [
+    "Guilt-based pressure",
+    "Fear and threats",
+    "Shame tactics",
+    "Love bombing",
+    "Playing the victim",
+    "Emotional blackmail"
+   ],
+   "sort": 4
+  },
+  {
+   "slug": "gaslighting",
+   "name": "Gaslighting",
+   "target": 160,
+   "description": "Making someone doubt their memory and perception",
+   "subcategories": [
+    "Denying events",
+    "Trivialising feelings",
+    "Rewriting history",
+    "Recovering self-trust",
+    "Gaslighting at work"
+   ],
+   "sort": 5
+  },
+  {
+   "slug": "narcissistic-traits",
+   "name": "Narcissistic traits",
+   "target": 160,
+   "description": "Traits on a spectrum, without diagnosing people",
+   "subcategories": [
+    "Need for admiration",
+    "Lack of empathy",
+    "Entitlement",
+    "Fragile self-esteem",
+    "Healthy vs unhealthy self-love"
+   ],
+   "sort": 6
+  },
+  {
+   "slug": "machiavellianism",
+   "name": "Machiavellianism",
+   "target": 38,
+   "description": "Strategic, cold manipulation as a personality trait",
+   "subcategories": [
+    "Origins of the term",
+    "Cynical worldview",
+    "Long-term scheming",
+    "Protecting yourself"
+   ],
+   "sort": 7
+  },
+  {
+   "slug": "psychopathic-traits",
+   "name": "Psychopathic traits",
+   "target": 38,
+   "description": "Callousness and impulsivity as researched traits, not labels",
+   "subcategories": [
+    "Shallow emotion",
+    "Impulsivity",
+    "Myths about psychopaths",
+    "Superficial charm"
+   ],
+   "sort": 8
+  },
+  {
+   "slug": "dark-triad",
+   "name": "The Dark Triad",
+   "target": 160,
+   "description": "Narcissism, Machiavellianism and psychopathy together",
+   "subcategories": [
+    "What the Dark Triad is",
+    "Dark Triad in relationships",
+    "Dark Triad at work",
+    "Light Triad",
+    "Measuring traits"
+   ],
+   "sort": 9
+  },
+  {
+   "slug": "psychological-self-defence",
+   "name": "Psychological self-defence",
+   "target": 250,
+   "description": "Practical protection against pressure and manipulation",
+   "subcategories": [
+    "Saying no",
+    "Delaying decisions",
+    "Grey rock",
+    "Documenting facts",
+    "Getting outside perspective",
+    "Spotting red flags early"
+   ],
+   "sort": 10
+  },
+  {
+   "slug": "emotional-intelligence",
+   "name": "Emotional intelligence",
+   "target": 250,
+   "description": "Understanding and managing emotions in self and others",
+   "subcategories": [
+    "Self-awareness",
+    "Empathy",
+    "Reading emotions",
+    "Managing emotions",
+    "Social skills",
+    "Emotional vocabulary"
+   ],
+   "sort": 11
+  },
+  {
+   "slug": "cognitive-biases",
+   "name": "Cognitive biases",
+   "target": 250,
+   "description": "Systematic thinking errors everyone has",
+   "subcategories": [
+    "Confirmation bias",
+    "Anchoring",
+    "Availability heuristic",
+    "Sunk cost",
+    "Halo effect",
+    "Dunning-Kruger effect",
+    "Loss aversion",
+    "Hindsight bias"
+   ],
+   "sort": 12
+  },
+  {
+   "slug": "human-motivation",
+   "name": "Human motivation",
+   "target": 160,
+   "description": "What drives effort, persistence and choice",
+   "subcategories": [
+    "Intrinsic vs extrinsic",
+    "Goals",
+    "Rewards",
+    "Autonomy and mastery",
+    "Procrastination"
+   ],
+   "sort": 13
+  },
+  {
+   "slug": "decision-making",
+   "name": "Decision-making",
+   "target": 250,
+   "description": "How people choose, and how to choose better",
+   "subcategories": [
+    "Decision fatigue",
+    "Choice overload",
+    "Intuition vs analysis",
+    "Risk perception",
+    "Framing",
+    "Regret"
+   ],
+   "sort": 14
+  },
+  {
+   "slug": "social-psychology",
+   "name": "Social psychology",
+   "target": 250,
+   "description": "How others shape our thoughts and actions",
+   "subcategories": [
+    "Conformity",
+    "Obedience",
+    "Bystander effect",
+    "First impressions",
+    "In-groups and out-groups",
+    "Social roles"
+   ],
+   "sort": 15
+  },
+  {
+   "slug": "personality-psychology",
+   "name": "Personality psychology",
+   "target": 160,
+   "description": "Traits and individual differences",
+   "subcategories": [
+    "Big Five traits",
+    "Introversion and extraversion",
+    "Stability of personality",
+    "Myths about personality tests",
+    "Character and values"
+   ],
+   "sort": 16
+  },
+  {
+   "slug": "body-language",
+   "name": "Body language",
+   "target": 250,
+   "description": "What non-verbal signals can and cannot tell us",
+   "subcategories": [
+    "Facial expressions",
+    "Posture",
+    "Eye contact myths",
+    "Hands and gestures",
+    "Personal space",
+    "Context and clusters"
+   ],
+   "sort": 17
+  },
+  {
+   "slug": "communication-psychology",
+   "name": "Communication psychology",
+   "target": 250,
+   "description": "How messages are sent, heard and misunderstood",
+   "subcategories": [
+    "Active listening",
+    "Tone of voice",
+    "Asking good questions",
+    "Difficult conversations",
+    "Misunderstandings",
+    "Silence"
+   ],
+   "sort": 18
+  },
+  {
+   "slug": "deception-awareness",
+   "name": "Deception awareness",
+   "target": 160,
+   "description": "Why lie detection is hard and what actually helps",
+   "subcategories": [
+    "Lie detection myths",
+    "Inconsistency",
+    "White lies",
+    "Self-deception",
+    "Verifying claims"
+   ],
+   "sort": 19
+  },
+  {
+   "slug": "influence-and-persuasion",
+   "name": "Influence and persuasion",
+   "target": 250,
+   "description": "Ethical persuasion principles and their misuse",
+   "subcategories": [
+    "Reciprocity",
+    "Social proof",
+    "Authority",
+    "Scarcity",
+    "Commitment and consistency",
+    "Liking"
+   ],
+   "sort": 20
+  },
+  {
+   "slug": "ethical-negotiation",
+   "name": "Ethical negotiation",
+   "target": 38,
+   "description": "Negotiating firmly without manipulation",
+   "subcategories": [
+    "Preparation",
+    "Anchors in negotiation",
+    "Win-win thinking",
+    "Walking away"
+   ],
+   "sort": 21
+  },
+  {
+   "slug": "power-dynamics",
+   "name": "Power dynamics",
+   "target": 160,
+   "description": "How power shapes relationships and behaviour",
+   "subcategories": [
+    "Power and empathy",
+    "Hidden power",
+    "Dependence",
+    "Status games",
+    "Balancing power"
+   ],
+   "sort": 22
+  },
+  {
+   "slug": "leadership-psychology",
+   "name": "Leadership psychology",
+   "target": 160,
+   "description": "Psychology of leading people well",
+   "subcategories": [
+    "Trust in leaders",
+    "Toxic leadership",
+    "Motivating teams",
+    "Feedback",
+    "Decision responsibility"
+   ],
+   "sort": 23
+  },
+  {
+   "slug": "confidence",
+   "name": "Confidence",
+   "target": 250,
+   "description": "Building real, calm self-confidence",
+   "subcategories": [
+    "Self-belief",
+    "Social confidence",
+    "Overconfidence",
+    "Fear of judgement",
+    "Body and confidence",
+    "Small wins"
+   ],
+   "sort": 24
+  },
+  {
+   "slug": "self-respect",
+   "name": "Self-respect",
+   "target": 160,
+   "description": "Valuing yourself without arrogance",
+   "subcategories": [
+    "Self-worth",
+    "People-pleasing",
+    "Keeping promises to yourself",
+    "Dignity in conflict",
+    "Accepting respect"
+   ],
+   "sort": 25
+  },
+  {
+   "slug": "self-discipline",
+   "name": "Self-discipline",
+   "target": 250,
+   "description": "Doing what matters when motivation is low",
+   "subcategories": [
+    "Willpower myths",
+    "Environment design",
+    "Delayed gratification",
+    "Routines",
+    "Focus",
+    "Consistency"
+   ],
+   "sort": 26
+  },
+  {
+   "slug": "emotional-control",
+   "name": "Emotional control",
+   "target": 160,
+   "description": "Responding instead of reacting",
+   "subcategories": [
+    "Pause before reacting",
+    "Emotional triggers",
+    "Calming the body",
+    "Reframing",
+    "Expressing emotions safely"
+   ],
+   "sort": 27
+  },
+  {
+   "slug": "critical-thinking",
+   "name": "Critical thinking",
+   "target": 160,
+   "description": "Evaluating claims and arguments clearly",
+   "subcategories": [
+    "Evidence",
+    "Logical fallacies",
+    "Questioning sources",
+    "Rumours",
+    "Changing your mind"
+   ],
+   "sort": 28
+  },
+  {
+   "slug": "relationship-psychology",
+   "name": "Relationship psychology",
+   "target": 250,
+   "description": "What makes close relationships healthy",
+   "subcategories": [
+    "Trust",
+    "Communication in couples",
+    "Respect",
+    "Conflict in relationships",
+    "Family dynamics",
+    "Long-term commitment"
+   ],
+   "sort": 29
+  },
+  {
+   "slug": "toxic-relationship-patterns",
+   "name": "Toxic relationship patterns",
+   "target": 250,
+   "description": "Recognising unhealthy dynamics",
+   "subcategories": [
+    "Control",
+    "Jealousy",
+    "Isolation",
+    "Constant criticism",
+    "Hot and cold behaviour",
+    "Trauma bonding"
+   ],
+   "sort": 30
+  },
+  {
+   "slug": "personal-boundaries",
+   "name": "Personal boundaries",
+   "target": 250,
+   "description": "Setting and keeping healthy limits",
+   "subcategories": [
+    "Types of boundaries",
+    "Saying no without guilt",
+    "Family boundaries",
+    "Boundaries at work",
+    "Boundary violations",
+    "Digital boundaries"
+   ],
+   "sort": 31
+  },
+  {
+   "slug": "betrayal-and-trust",
+   "name": "Betrayal and trust",
+   "target": 160,
+   "description": "How trust is built, broken and rebuilt",
+   "subcategories": [
+    "Signs of fading trust",
+    "After betrayal",
+    "Forgiveness",
+    "Rebuilding trust",
+    "Trusting again"
+   ],
+   "sort": 32
+  },
+  {
+   "slug": "friendship-psychology",
+   "name": "Friendship psychology",
+   "target": 160,
+   "description": "Making and keeping good friends",
+   "subcategories": [
+    "True friends",
+    "Fake friends",
+    "Envy among friends",
+    "Making friends as adults",
+    "Ending friendships"
+   ],
+   "sort": 33
+  },
+  {
+   "slug": "workplace-psychology",
+   "name": "Workplace psychology",
+   "target": 160,
+   "description": "People and pressure at work",
+   "subcategories": [
+    "Office politics",
+    "Burnout",
+    "Credit stealing",
+    "Difficult colleagues",
+    "Motivation at work"
+   ],
+   "sort": 34
+  },
+  {
+   "slug": "business-psychology",
+   "name": "Business psychology",
+   "target": 160,
+   "description": "Psychology in trade, customers and management",
+   "subcategories": [
+    "Customer trust",
+    "Pricing psychology",
+    "Teams and owners",
+    "Reputation",
+    "Risk in business"
+   ],
+   "sort": 35
+  },
+  {
+   "slug": "consumer-psychology",
+   "name": "Consumer psychology",
+   "target": 160,
+   "description": "Why we buy and how marketing persuades",
+   "subcategories": [
+    "Impulse buying",
+    "Discounts",
+    "Brand loyalty",
+    "Fear of missing out",
+    "Advertising tricks"
+   ],
+   "sort": 36
+  },
+  {
+   "slug": "financial-behaviour",
+   "name": "Financial behaviour",
+   "target": 160,
+   "description": "Psychology of money decisions",
+   "subcategories": [
+    "Spending habits",
+    "Saving",
+    "Debt and stress",
+    "Money and status",
+    "Get-rich-quick traps"
+   ],
+   "sort": 37
+  },
+  {
+   "slug": "attachment-patterns",
+   "name": "Attachment patterns",
+   "target": 160,
+   "description": "How early bonds shape adult relationships",
+   "subcategories": [
+    "Secure attachment",
+    "Anxious attachment",
+    "Avoidant attachment",
+    "Changing patterns",
+    "Attachment myths"
+   ],
+   "sort": 38
+  },
+  {
+   "slug": "fear-and-anxiety",
+   "name": "Fear and anxiety",
+   "target": 160,
+   "description": "Understanding fear and everyday worry",
+   "subcategories": [
+    "Purpose of fear",
+    "Overthinking",
+    "Fear of failure",
+    "Avoidance",
+    "When to seek help"
+   ],
+   "sort": 39
+  },
+  {
+   "slug": "anger-management",
+   "name": "Anger management",
+   "target": 160,
+   "description": "Understanding and handling anger",
+   "subcategories": [
+    "Anger triggers",
+    "Anger and the body",
+    "Suppressed anger",
+    "Healthy expression",
+    "Anger in families"
+   ],
+   "sort": 40
+  },
+  {
+   "slug": "psychological-resilience",
+   "name": "Psychological resilience",
+   "target": 160,
+   "description": "Recovering and growing after hardship",
+   "subcategories": [
+    "Resilience basics",
+    "Hope",
+    "Meaning in hardship",
+    "Support networks",
+    "Coping"
+   ],
+   "sort": 41
+  },
+  {
+   "slug": "social-pressure",
+   "name": "Social pressure",
+   "target": 160,
+   "description": "Pressure from family, community and peers",
+   "subcategories": [
+    "Peer pressure",
+    "What will people say",
+    "Family expectations",
+    "Standing alone",
+    "Pressure online"
+   ],
+   "sort": 42
+  },
+  {
+   "slug": "group-behaviour",
+   "name": "Group behaviour",
+   "target": 160,
+   "description": "How groups think and act",
+   "subcategories": [
+    "Groupthink",
+    "Crowd behaviour",
+    "Leaders and followers",
+    "Rumours in groups",
+    "Responsibility in groups"
+   ],
+   "sort": 43
+  },
+  {
+   "slug": "habit-formation",
+   "name": "Habit formation",
+   "target": 160,
+   "description": "How habits form and change",
+   "subcategories": [
+    "Habit loop",
+    "Breaking bad habits",
+    "Tiny habits",
+    "Habit stacking",
+    "Relapse"
+   ],
+   "sort": 44
+  },
+  {
+   "slug": "memory-and-attention",
+   "name": "Memory and attention",
+   "target": 160,
+   "description": "How we remember, forget and focus",
+   "subcategories": [
+    "False memories",
+    "Forgetting",
+    "Multitasking",
+    "Learning better",
+    "Attention and phones"
+   ],
+   "sort": 45
+  },
+  {
+   "slug": "psychological-misconceptions",
+   "name": "Psychological misconceptions",
+   "target": 160,
+   "description": "Popular psychology myths corrected",
+   "subcategories": [
+    "Left brain vs right brain",
+    "10 percent of the brain",
+    "Venting anger",
+    "Learning styles",
+    "Lie detection myths"
+   ],
+   "sort": 46
+  },
+  {
+   "slug": "research-based-facts",
+   "name": "Research-based psychology facts",
+   "target": 160,
+   "description": "Well-replicated findings explained simply",
+   "subcategories": [
+    "Classic experiments",
+    "Replication",
+    "Sleep and mind",
+    "Social connection",
+    "Effort and reward"
+   ],
+   "sort": 47
+  },
+  {
+   "slug": "conflict-resolution",
+   "name": "Conflict resolution",
+   "target": 160,
+   "description": "Resolving disagreements without damage",
+   "subcategories": [
+    "Listening first",
+    "Calm language",
+    "Finding common ground",
+    "Apologising",
+    "Mediation"
+   ],
+   "sort": 48
+  },
+  {
+   "slug": "self-awareness",
+   "name": "Psychological self-awareness",
+   "target": 160,
+   "description": "Knowing your patterns, values and blind spots",
+   "subcategories": [
+    "Blind spots",
+    "Values",
+    "Self-reflection",
+    "Feedback from others",
+    "Inner critic"
+   ],
+   "sort": 49
+  },
+  {
+   "slug": "digital-manipulation",
+   "name": "Digital manipulation",
+   "target": 160,
+   "description": "Manipulation in apps, feeds and online spaces",
+   "subcategories": [
+    "Infinite scroll",
+    "Fake news",
+    "Algorithms",
+    "Online outrage",
+    "Dark patterns"
+   ],
+   "sort": 50
+  },
+  {
+   "slug": "online-scams",
+   "name": "Online scams and social engineering awareness",
+   "target": 160,
+   "description": "Recognising scams and social engineering",
+   "subcategories": [
+    "Phishing",
+    "Fake relatives",
+    "Romance scams",
+    "Fake investments",
+    "Urgency in scams"
+   ],
+   "sort": 51
+  },
+  {
+   "slug": "emotional-dependency",
+   "name": "Emotional dependency",
+   "target": 38,
+   "description": "Over-reliance on one person for emotional needs",
+   "subcategories": [
+    "Signs of dependency",
+    "Fear of abandonment",
+    "Building independence",
+    "Healthy closeness"
+   ],
+   "sort": 52
+  },
+  {
+   "slug": "psychological-projection",
+   "name": "Psychological projection",
+   "target": 38,
+   "description": "Seeing our own feelings in others",
+   "subcategories": [
+    "What projection is",
+    "Projection in arguments",
+    "Recognising your own",
+    "Responding calmly"
+   ],
+   "sort": 53
+  },
+  {
+   "slug": "passive-aggressive-behaviour",
+   "name": "Passive-aggressive behaviour",
+   "target": 38,
+   "description": "Indirect hostility and how to respond",
+   "subcategories": [
+    "Sarcasm",
+    "Silent resistance",
+    "Backhanded compliments",
+    "Responding directly"
+   ],
+   "sort": 54
+  },
+  {
+   "slug": "psychological-conditioning",
+   "name": "Psychological conditioning",
+   "target": 38,
+   "description": "How learning by association shapes behaviour",
+   "subcategories": [
+    "Classical conditioning",
+    "Rewards and punishments",
+    "Intermittent reinforcement",
+    "Unlearning"
+   ],
+   "sort": 55
+  },
+  {
+   "slug": "emotional-maturity",
+   "name": "Emotional maturity",
+   "target": 38,
+   "description": "Responsibility for feelings and actions",
+   "subcategories": [
+    "Accountability",
+    "Patience",
+    "Accepting criticism",
+    "Handling disappointment"
+   ],
+   "sort": 56
+  },
+  {
+   "slug": "social-influence",
+   "name": "Social influence",
+   "target": 38,
+   "description": "Norms, roles and quiet pressure in society",
+   "subcategories": [
+    "Norms",
+    "Compliance",
+    "Minority influence",
+    "Role models"
+   ],
+   "sort": 57
+  },
+  {
+   "slug": "cognitive-distortions",
+   "name": "Cognitive distortions",
+   "target": 160,
+   "description": "Unhelpful thinking patterns and how to question them",
+   "subcategories": [
+    "All-or-nothing thinking",
+    "Catastrophising",
+    "Mind reading",
+    "Personalisation",
+    "Overgeneralisation"
+   ],
+   "sort": 58
+  },
+  {
+   "slug": "everyday-psychology",
+   "name": "Everyday psychology",
+   "target": 250,
+   "description": "Psychology hidden in ordinary moments",
+   "subcategories": [
+    "Small talk",
+    "Waiting and patience",
+    "Gratitude",
+    "Comparison",
+    "Kindness",
+    "Daily mood"
+   ],
+   "sort": 59
+  },
+  {
+   "slug": "case-studies",
+   "name": "Psychological case studies",
+   "target": 38,
+   "description": "Clearly labelled illustrative or famous documented cases",
+   "subcategories": [
+    "Famous experiments",
+    "Illustrative scenarios",
+    "Historical cases",
+    "Lessons learned"
+   ],
+   "sort": 60
+  }
+ ]
+}
