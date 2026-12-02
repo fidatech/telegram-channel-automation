@@ -1,0 +1,711 @@
+{
+ "batch": 5,
+ "first_number": 351,
+ "last_number": 450,
+ "size": 100,
+ "claimed_at": "2026-12-02T22:46:44Z",
+ "last_activity": "2026-12-02T22:46:44Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000351",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000352",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000353",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000354",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000355",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000356",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000357",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000358",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000359",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000360",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000361",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000362",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000363",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000364",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000365",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000366",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000367",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000368",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000369",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000370",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000371",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000372",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000373",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000374",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000375",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000376",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000377",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000378",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000379",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000380",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000381",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000382",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000383",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000384",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000385",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000386",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000387",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000388",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000389",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000390",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000391",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000392",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000393",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000394",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000395",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000396",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000397",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000398",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000399",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000400",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000401",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000402",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000403",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000404",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000405",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000406",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000407",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000408",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000409",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000410",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000411",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000412",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000413",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000414",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000415",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000416",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000417",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000418",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000419",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000420",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000421",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000422",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000423",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000424",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000425",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000426",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000427",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000428",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000429",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000430",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000431",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000432",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000433",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000434",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000435",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000436",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000437",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000438",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000439",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000440",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000441",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000442",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000443",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000444",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000445",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000446",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000447",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000448",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000449",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000450",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "question_answer",
+   "length": "short"
+  }
+ ]
+}
