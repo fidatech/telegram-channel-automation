@@ -1,0 +1,711 @@
+{
+ "batch": 6,
+ "first_number": 451,
+ "last_number": 550,
+ "size": 100,
+ "claimed_at": "2026-12-02T23:46:49Z",
+ "last_activity": "2026-12-02T23:46:49Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000451",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000452",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000453",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000454",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000455",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000456",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000457",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000458",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000459",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000460",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000461",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000462",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000463",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000464",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000465",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000466",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000467",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000468",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000469",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000470",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000471",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000472",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000473",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000474",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000475",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000476",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000477",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000478",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000479",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000480",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000481",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000482",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000483",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000484",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000485",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000486",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000487",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000488",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000489",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000490",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000491",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000492",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000493",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000494",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000495",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000496",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000497",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000498",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000499",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000500",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000501",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000502",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000503",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000504",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000505",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000506",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000507",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000508",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000509",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000510",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000511",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000512",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000513",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000514",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000515",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000516",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000517",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000518",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000519",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000520",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000521",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000522",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000523",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000524",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000525",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000526",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000527",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000528",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000529",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000530",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000531",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000532",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000533",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000534",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000535",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000536",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000537",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000538",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000539",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000540",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000541",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000542",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000543",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000544",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000545",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000546",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000547",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000548",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000549",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000550",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "observation_list",
+   "length": "short"
+  }
+ ]
+}
