@@ -1,0 +1,711 @@
+{
+ "batch": 2,
+ "first_number": 51,
+ "last_number": 150,
+ "size": 100,
+ "claimed_at": "2026-12-02T19:46:37Z",
+ "last_activity": "2026-12-02T19:46:37Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000051",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000052",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000053",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000054",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000055",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000056",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000057",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000058",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000059",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000060",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000061",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000062",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000063",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000064",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000065",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000066",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000067",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000068",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000069",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000070",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000071",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000072",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000073",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000074",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000075",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000076",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000077",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000078",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000079",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000080",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000081",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000082",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000083",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000084",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000085",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000086",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000087",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000088",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000089",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000090",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000091",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000092",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000093",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000094",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000095",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000096",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000097",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000098",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000099",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000100",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000101",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000102",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000103",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000104",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000105",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000106",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000107",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000108",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000109",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000110",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000111",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000112",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000113",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000114",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000115",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000116",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000117",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000118",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000119",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000120",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000121",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000122",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000123",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000124",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000125",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000126",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000127",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000128",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000129",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000130",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000131",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000132",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000133",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000134",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000135",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000136",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000137",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000138",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000139",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000140",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000141",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000142",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000143",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000144",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000145",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000146",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000147",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000148",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000149",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000150",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "self_protection",
+   "length": "medium"
+  }
+ ]
+}
