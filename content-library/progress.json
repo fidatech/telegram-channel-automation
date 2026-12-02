@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 90,
- "validated_topics": 90,
+ "generated_topics": 110,
+ "validated_topics": 110,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 9910,
+ "remaining_topics": 9890,
  "last_successful_batch": 2,
  "next_batch_number": 3,
  "next_content_number": 151,
- "pashto_completed": 90,
- "dari_completed": 90,
- "image_prompts_completed": 90,
+ "pashto_completed": 110,
+ "dari_completed": 110,
+ "image_prompts_completed": 110,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -238,7 +238,7 @@
    "target": 38
   },
   "social-influence": {
-   "done": 0,
+   "done": 20,
    "target": 38
   },
   "cognitive-distortions": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-02T19:59:00Z"
+ "updated_at": "2026-12-02T20:04:02Z"
 }
