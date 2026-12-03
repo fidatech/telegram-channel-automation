@@ -1,0 +1,711 @@
+{
+ "batch": 10,
+ "first_number": 851,
+ "last_number": 950,
+ "size": 100,
+ "claimed_at": "2026-12-03T03:47:24Z",
+ "last_activity": "2026-12-03T03:47:24Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000851",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000852",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000853",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000854",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000855",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000856",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000857",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000858",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000859",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000860",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000861",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000862",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000863",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000864",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000865",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000866",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000867",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000868",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000869",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000870",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000871",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000872",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000873",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000874",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000875",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000876",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000877",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000878",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000879",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000880",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000881",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000882",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000883",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000884",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000885",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000886",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000887",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000888",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000889",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000890",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000891",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000892",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000893",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000894",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000895",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000896",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000897",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000898",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000899",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000900",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000901",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000902",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000903",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000904",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000905",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000906",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000907",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000908",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000909",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000910",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000911",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000912",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000913",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000914",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000915",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000916",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000917",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000918",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000919",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000920",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000921",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000922",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000923",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000924",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000925",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000926",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000927",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000928",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000929",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000930",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000931",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000932",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000933",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000934",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000935",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000936",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000937",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000938",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000939",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000940",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000941",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000942",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000943",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000944",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000945",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000946",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000947",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000948",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000949",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000950",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "explanation",
+   "length": "medium"
+  }
+ ]
+}
