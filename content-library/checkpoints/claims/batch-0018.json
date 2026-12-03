@@ -1,0 +1,711 @@
+{
+ "batch": 18,
+ "first_number": 1651,
+ "last_number": 1750,
+ "size": 100,
+ "claimed_at": "2026-12-03T11:47:12Z",
+ "last_activity": "2026-12-03T11:47:12Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001651",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001652",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001653",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001654",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001655",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001656",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001657",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001658",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001659",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001660",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001661",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001662",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001663",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001664",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001665",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001666",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001667",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001668",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001669",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001670",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001671",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001672",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001673",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001674",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001675",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001676",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001677",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001678",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001679",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001680",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001681",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001682",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001683",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001684",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001685",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001686",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001687",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001688",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001689",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001690",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001691",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001692",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001693",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001694",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001695",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001696",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001697",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001698",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001699",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001700",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001701",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001702",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001703",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001704",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001705",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001706",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001707",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001708",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001709",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001710",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001711",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001712",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001713",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001714",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001715",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001716",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001717",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001718",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001719",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001720",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001721",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001722",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001723",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001724",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001725",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001726",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001727",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001728",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001729",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001730",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001731",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001732",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001733",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001734",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001735",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001736",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001737",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001738",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001739",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001740",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001741",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001742",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001743",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001744",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001745",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001746",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001747",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001748",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001749",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001750",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "practical_lesson",
+   "length": "medium"
+  }
+ ]
+}
