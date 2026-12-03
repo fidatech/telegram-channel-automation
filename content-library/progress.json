@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 870,
- "validated_topics": 870,
+ "generated_topics": 890,
+ "validated_topics": 890,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 9130,
+ "remaining_topics": 9110,
  "last_successful_batch": 10,
  "next_batch_number": 11,
  "next_content_number": 951,
- "pashto_completed": 870,
- "dari_completed": 870,
- "image_prompts_completed": 870,
+ "pashto_completed": 890,
+ "dari_completed": 890,
+ "image_prompts_completed": 890,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -194,7 +194,7 @@
    "target": 160
   },
   "psychological-misconceptions": {
-   "done": 1,
+   "done": 21,
    "target": 160
   },
   "research-based-facts": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-03T03:53:50Z"
+ "updated_at": "2026-12-03T03:58:47Z"
 }
