@@ -1,0 +1,711 @@
+{
+ "batch": 28,
+ "first_number": 2651,
+ "last_number": 2750,
+ "size": 100,
+ "claimed_at": "2026-12-03T21:46:50Z",
+ "last_activity": "2026-12-03T21:46:50Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002651",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002652",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002653",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002654",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002655",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002656",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002657",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002658",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002659",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002660",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002661",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002662",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002663",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002664",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002665",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002666",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002667",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002668",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002669",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002670",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002671",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002672",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002673",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002674",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002675",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002676",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002677",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002678",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002679",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002680",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002681",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002682",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002683",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002684",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002685",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002686",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002687",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002688",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002689",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002690",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002691",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002692",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002693",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002694",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002695",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002696",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002697",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002698",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002699",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002700",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002701",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002702",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002703",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002704",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002705",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002706",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002707",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002708",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002709",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002710",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002711",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002712",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002713",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002714",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002715",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002716",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002717",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002718",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002719",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002720",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002721",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002722",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002723",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002724",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002725",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002726",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002727",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002728",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002729",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002730",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002731",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002732",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002733",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002734",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002735",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002736",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002737",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002738",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002739",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002740",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002741",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002742",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002743",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002744",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002745",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002746",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002747",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002748",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002749",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002750",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "scenario",
+   "length": "medium"
+  }
+ ]
+}
