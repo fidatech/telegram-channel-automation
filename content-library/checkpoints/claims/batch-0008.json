@@ -1,0 +1,711 @@
+{
+ "batch": 8,
+ "first_number": 651,
+ "last_number": 750,
+ "size": 100,
+ "claimed_at": "2026-12-03T01:47:23Z",
+ "last_activity": "2026-12-03T01:47:23Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000651",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000652",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000653",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000654",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000655",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000656",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000657",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000658",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000659",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000660",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000661",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000662",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000663",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000664",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000665",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000666",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000667",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000668",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000669",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000670",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000671",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000672",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000673",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000674",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000675",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000676",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000677",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000678",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000679",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000680",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000681",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000682",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000683",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000684",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000685",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000686",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000687",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000688",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000689",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000690",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000691",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000692",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000693",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000694",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000695",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000696",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000697",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000698",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000699",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000700",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000701",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000702",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000703",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000704",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000705",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000706",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000707",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000708",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000709",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000710",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000711",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000712",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000713",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000714",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000715",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000716",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000717",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000718",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000719",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000720",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000721",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000722",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000723",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000724",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000725",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000726",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000727",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000728",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000729",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000730",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000731",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000732",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000733",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000734",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000735",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000736",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000737",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000738",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000739",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000740",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000741",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000742",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000743",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000744",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000745",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000746",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000747",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000748",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000749",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000750",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "communication_technique",
+   "length": "micro"
+  }
+ ]
+}
