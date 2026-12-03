@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 1720,
- "validated_topics": 1720,
+ "generated_topics": 1730,
+ "validated_topics": 1730,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 8280,
+ "remaining_topics": 8270,
  "last_successful_batch": 18,
  "next_batch_number": 19,
  "next_content_number": 1751,
- "pashto_completed": 1720,
- "dari_completed": 1720,
- "image_prompts_completed": 1720,
+ "pashto_completed": 1730,
+ "dari_completed": 1730,
+ "image_prompts_completed": 1730,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -154,7 +154,7 @@
    "target": 160
   },
   "consumer-psychology": {
-   "done": 31,
+   "done": 41,
    "target": 160
   },
   "financial-behaviour": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-03T12:17:46Z"
+ "updated_at": "2026-12-03T12:20:34Z"
 }
