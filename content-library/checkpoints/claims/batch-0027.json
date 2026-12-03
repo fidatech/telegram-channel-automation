@@ -1,0 +1,711 @@
+{
+ "batch": 27,
+ "first_number": 2551,
+ "last_number": 2650,
+ "size": 100,
+ "claimed_at": "2026-12-03T20:46:41Z",
+ "last_activity": "2026-12-03T20:46:41Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002551",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002552",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002553",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002554",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002555",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002556",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002557",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002558",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002559",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002560",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002561",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002562",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002563",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002564",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002565",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002566",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002567",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002568",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002569",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002570",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002571",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002572",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002573",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002574",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002575",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002576",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002577",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002578",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002579",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002580",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002581",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002582",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002583",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002584",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002585",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002586",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002587",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002588",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002589",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002590",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002591",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002592",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002593",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002594",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002595",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002596",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002597",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002598",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002599",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002600",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002601",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002602",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002603",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002604",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002605",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002606",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002607",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002608",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002609",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002610",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002611",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002612",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002613",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002614",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002615",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002616",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002617",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002618",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002619",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002620",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002621",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002622",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002623",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002624",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002625",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002626",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002627",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002628",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002629",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002630",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002631",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002632",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002633",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002634",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002635",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002636",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002637",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002638",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002639",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002640",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002641",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002642",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002643",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002644",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002645",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002646",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002647",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002648",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002649",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002650",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "communication_technique",
+   "length": "short"
+  }
+ ]
+}
