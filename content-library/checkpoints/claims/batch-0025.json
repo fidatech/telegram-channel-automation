@@ -1,0 +1,711 @@
+{
+ "batch": 25,
+ "first_number": 2351,
+ "last_number": 2450,
+ "size": 100,
+ "claimed_at": "2026-12-03T18:46:39Z",
+ "last_activity": "2026-12-03T18:46:39Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002351",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002352",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002353",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002354",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002355",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002356",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002357",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002358",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002359",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002360",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002361",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002362",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002363",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002364",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002365",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002366",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002367",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002368",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002369",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002370",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002371",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002372",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002373",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002374",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002375",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002376",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002377",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002378",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002379",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002380",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002381",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002382",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002383",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002384",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002385",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002386",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002387",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002388",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002389",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002390",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002391",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002392",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002393",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002394",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002395",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002396",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002397",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002398",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002399",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002400",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002401",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002402",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002403",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002404",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002405",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002406",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002407",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002408",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002409",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002410",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002411",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002412",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002413",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002414",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002415",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002416",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002417",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002418",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002419",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002420",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002421",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002422",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002423",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002424",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002425",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002426",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002427",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002428",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002429",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002430",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002431",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002432",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002433",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002434",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002435",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002436",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002437",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002438",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002439",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002440",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002441",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002442",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002443",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002444",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002445",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002446",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002447",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002448",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002449",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002450",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "warning",
+   "length": "short"
+  }
+ ]
+}
