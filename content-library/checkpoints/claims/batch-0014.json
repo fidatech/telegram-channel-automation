@@ -1,0 +1,711 @@
+{
+ "batch": 14,
+ "first_number": 1251,
+ "last_number": 1350,
+ "size": 100,
+ "claimed_at": "2026-12-03T07:46:32Z",
+ "last_activity": "2026-12-03T07:46:32Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001251",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001252",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001253",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001254",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001255",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001256",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001257",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001258",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001259",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001260",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001261",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001262",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001263",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001264",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001265",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001266",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001267",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001268",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001269",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001270",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001271",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001272",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001273",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001274",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001275",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001276",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001277",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001278",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001279",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001280",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001281",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001282",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001283",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001284",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001285",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001286",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001287",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001288",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001289",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001290",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001291",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001292",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001293",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001294",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001295",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001296",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001297",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001298",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001299",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001300",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001301",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001302",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001303",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001304",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001305",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001306",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001307",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001308",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001309",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001310",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001311",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001312",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001313",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001314",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001315",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001316",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001317",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001318",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001319",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001320",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001321",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001322",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001323",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001324",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001325",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001326",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001327",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001328",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001329",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001330",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001331",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001332",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001333",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001334",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001335",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001336",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001337",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001338",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001339",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001340",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001341",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001342",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001343",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001344",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001345",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001346",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001347",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001348",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001349",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001350",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "observation_list",
+   "length": "short"
+  }
+ ]
+}
