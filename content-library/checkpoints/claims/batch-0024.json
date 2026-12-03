@@ -1,0 +1,711 @@
+{
+ "batch": 24,
+ "first_number": 2251,
+ "last_number": 2350,
+ "size": 100,
+ "claimed_at": "2026-12-03T17:46:48Z",
+ "last_activity": "2026-12-03T17:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002251",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002252",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002253",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002254",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002255",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002256",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002257",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002258",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002259",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002260",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002261",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002262",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002263",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002264",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002265",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002266",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002267",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002268",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002269",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002270",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002271",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002272",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002273",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002274",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002275",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002276",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002277",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002278",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002279",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002280",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002281",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002282",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002283",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002284",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002285",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002286",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002287",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002288",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002289",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002290",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002291",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002292",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002293",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002294",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002295",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002296",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002297",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002298",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002299",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002300",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002301",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002302",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002303",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002304",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002305",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002306",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002307",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002308",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002309",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002310",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002311",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002312",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002313",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002314",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002315",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002316",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002317",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002318",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002319",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002320",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002321",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002322",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002323",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002324",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002325",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002326",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002327",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002328",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002329",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002330",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002331",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002332",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002333",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002334",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002335",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002336",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002337",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002338",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002339",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002340",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002341",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002342",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002343",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002344",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002345",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002346",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002347",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002348",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002349",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002350",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  }
+ ]
+}
