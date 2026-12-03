@@ -1,0 +1,711 @@
+{
+ "batch": 23,
+ "first_number": 2151,
+ "last_number": 2250,
+ "size": 100,
+ "claimed_at": "2026-12-03T16:46:38Z",
+ "last_activity": "2026-12-03T16:46:38Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002151",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002152",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002153",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002154",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002155",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002156",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002157",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002158",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002159",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002160",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002161",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002162",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002163",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002164",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002165",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002166",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002167",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002168",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002169",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002170",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002171",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002172",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002173",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002174",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002175",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002176",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002177",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002178",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002179",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002180",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002181",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002182",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002183",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002184",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002185",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002186",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002187",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002188",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002189",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002190",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002191",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002192",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002193",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002194",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002195",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002196",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002197",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002198",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002199",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002200",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002201",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002202",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002203",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002204",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002205",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002206",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002207",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002208",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002209",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002210",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002211",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002212",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002213",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002214",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002215",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002216",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002217",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002218",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002219",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002220",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002221",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002222",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002223",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002224",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002225",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002226",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002227",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002228",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002229",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002230",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002231",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002232",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002233",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002234",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002235",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002236",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002237",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002238",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002239",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002240",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002241",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002242",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002243",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002244",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002245",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002246",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002247",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002248",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002249",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002250",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "myth_fact",
+   "length": "short"
+  }
+ ]
+}
