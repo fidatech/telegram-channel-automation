@@ -1,0 +1,711 @@
+{
+ "batch": 29,
+ "first_number": 2751,
+ "last_number": 2850,
+ "size": 100,
+ "claimed_at": "2026-12-03T22:46:37Z",
+ "last_activity": "2026-12-03T22:46:37Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002751",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002752",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002753",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002754",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002755",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002756",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002757",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002758",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002759",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002760",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002761",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002762",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002763",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002764",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002765",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002766",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002767",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002768",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002769",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002770",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002771",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002772",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002773",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002774",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002775",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002776",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002777",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002778",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002779",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002780",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002781",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002782",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002783",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002784",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002785",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002786",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002787",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002788",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002789",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002790",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002791",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002792",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002793",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002794",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002795",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002796",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002797",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002798",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002799",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002800",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002801",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002802",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002803",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002804",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002805",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002806",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002807",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002808",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002809",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002810",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002811",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002812",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002813",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002814",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002815",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002816",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002817",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002818",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002819",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002820",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002821",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002822",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002823",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002824",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002825",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002826",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002827",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002828",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002829",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002830",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002831",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002832",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002833",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002834",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002835",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002836",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002837",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002838",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002839",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002840",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002841",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002842",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002843",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002844",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002845",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002846",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002847",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002848",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002849",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002850",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "question_answer",
+   "length": "short"
+  }
+ ]
+}
