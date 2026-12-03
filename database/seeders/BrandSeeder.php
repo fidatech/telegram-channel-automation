@@ -27,7 +27,7 @@ class BrandSeeder extends Seeder
         }
 
         $brand = Brand::firstOrCreate(['slug' => 'psychology'], [
-            'name' => 'Secrets of the Mind',
+            'name' => 'Everyday Psychology',
             'niche' => 'psychology',
             'code_prefix' => 'DP',
             'description' => 'Psychology, human behaviour and personal development in Pashto and Dari.',
@@ -45,13 +45,13 @@ class BrandSeeder extends Seeder
             return;
         }
         $brand->languages()->syncWithoutDetaching([
-            $ps->id => ['display_name' => 'د ذهن رازونه', 'signature' => 'د ذهن رازونه', 'default_hashtags' => json_encode(['د_ذهن_رازونه'])],
-            $da->id => ['display_name' => 'رازهای ذهن', 'signature' => 'رازهای ذهن', 'default_hashtags' => json_encode(['رازهای_ذهن'])],
+            $ps->id => ['display_name' => 'ورځنۍ ارواپوهنه', 'signature' => 'ورځنۍ ارواپوهنه', 'default_hashtags' => json_encode(['ورځنۍ_ارواپوهنه'])],
+            $da->id => ['display_name' => 'روان‌شناسی روزمره', 'signature' => 'روان‌شناسی روزمره', 'default_hashtags' => json_encode(['روان‌شناسی_روزمره'])],
         ]);
 
         $this->seedCategories($brand);
 
-        foreach ([[$ps, 'د ذهن رازونه'], [$da, 'رازهای ذهن']] as [$lang, $name]) {
+        foreach ([[$ps, 'ورځنۍ ارواپوهنه'], [$da, 'روان‌شناسی روزمره']] as [$lang, $name]) {
             $channel = Channel::firstOrCreate(
                 ['brand_id' => $brand->id, 'language_id' => $lang->id, 'platform' => 'telegram'],
                 ['name' => $name, 'signature' => $name, 'timezone' => 'Asia/Kabul', 'is_active' => false]

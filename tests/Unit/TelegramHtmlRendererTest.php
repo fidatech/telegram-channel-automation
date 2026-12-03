@@ -12,7 +12,7 @@ class TelegramHtmlRendererTest extends TestCase
         return (new TelegramHtmlRenderer)->renderParts(array_merge([
             'title' => 'سرلیک', 'hook' => null, 'body' => 'متن', 'takeaway' => 'پایله', 'call_to_action' => null,
             'hashtags' => [], 'references' => [],
-        ], $overrides), 'د ذهن رازونه', $template);
+        ], $overrides), 'ورځنۍ ارواپوهنه', $template);
     }
 
     public function test_html_in_content_is_escaped(): void
@@ -41,7 +41,7 @@ class TelegramHtmlRendererTest extends TestCase
         $this->assertStringContainsString('#ارواپوهنه #ځان_ساتنه', $html);
         $this->assertSame(1, substr_count($html, '#ارواپوهنه'));
         $this->assertStringContainsString('📚 #Influence', $html);
-        $this->assertStringContainsString('— د ذهن رازونه', $html);
+        $this->assertStringContainsString('— ورځنۍ ارواپوهنه', $html);
     }
 
     public function test_visible_length_ignores_tags_and_counts_utf16(): void

@@ -68,7 +68,7 @@ Field rules:
   in the validation report: if you are sure it is real, add it to `books.json` with a short tag.
 - `body`: plain text. Paragraphs separated by a blank line (`\n\n`). Allowed markup only: `**bold**`, lines starting
   with `• ` or `1. `, and a line starting with `> ` for a quote. No HTML, no links, no emoji spam (0–2 emoji inside the body).
-- `hashtags`: 2–4 per language, without `#`, words joined with `_` (`د_ذهن_رازونه` is added by the channel signature;
+- `hashtags`: 2–4 per language, without `#`, words joined with `_` (`ورځنۍ_ارواپوهنه` is added by the channel signature;
   don't repeat the channel name).
 - `call_to_action`: usually empty. Use one in roughly 1 of 5 posts, and vary it (share with someone, save the post,
   answer in your head, tell us in the comments if enabled). Never the same wording twice in a batch.

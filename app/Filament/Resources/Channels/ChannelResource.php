@@ -54,7 +54,7 @@ class ChannelResource extends Resource
                 TextInput::make('external_id')->label('Chat ID')->placeholder('-100…')->helperText('Filled automatically by Verify.'),
                 Select::make('telegram_bot_id')->label('Bot')->relationship('bot', 'name'),
                 Select::make('timezone')->options(collect(timezone_identifiers_list())->mapWithKeys(fn ($t) => [$t => $t]))->searchable()->default('Asia/Kabul'),
-                TextInput::make('signature')->extraInputAttributes(['dir' => 'auto'])->helperText('Shown at the end of every post, e.g. — د ذهن رازونه'),
+                TextInput::make('signature')->extraInputAttributes(['dir' => 'auto'])->helperText('Shown at the end of every post, e.g. — ورځنۍ ارواپوهنه'),
                 Select::make('missing_image_policy')->label('If the image is missing at publishing time')->options([
                     'notify_and_hold' => 'Hold the post and notify me',
                     'template' => 'Use a branded template image',
