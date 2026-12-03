@@ -1,0 +1,711 @@
+{
+ "batch": 12,
+ "first_number": 1051,
+ "last_number": 1150,
+ "size": 100,
+ "claimed_at": "2026-12-03T05:46:42Z",
+ "last_activity": "2026-12-03T05:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001051",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001052",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001053",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001054",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001055",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001056",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001057",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001058",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001059",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001060",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001061",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001062",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001063",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001064",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001065",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001066",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001067",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001068",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001069",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001070",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001071",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001072",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001073",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001074",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001075",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001076",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001077",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001078",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001079",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001080",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001081",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001082",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001083",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001084",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001085",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001086",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001087",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001088",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001089",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001090",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001091",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001092",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001093",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001094",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001095",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001096",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001097",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001098",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001099",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001100",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001101",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001102",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001103",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001104",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001105",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001106",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001107",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001108",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001109",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001110",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001111",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001112",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001113",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001114",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001115",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001116",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001117",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001118",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001119",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001120",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001121",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001122",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001123",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001124",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001125",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001126",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001127",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001128",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001129",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001130",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001131",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001132",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001133",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001134",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001135",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001136",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001137",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001138",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001139",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001140",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001141",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001142",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001143",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001144",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001145",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001146",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001147",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001148",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001149",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001150",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "observation",
+   "length": "medium"
+  }
+ ]
+}
