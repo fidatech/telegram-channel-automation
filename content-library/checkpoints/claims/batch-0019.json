@@ -1,0 +1,711 @@
+{
+ "batch": 19,
+ "first_number": 1751,
+ "last_number": 1850,
+ "size": 100,
+ "claimed_at": "2026-12-03T12:46:51Z",
+ "last_activity": "2026-12-03T12:46:51Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001751",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001752",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001753",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001754",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001755",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001756",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001757",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001758",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001759",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001760",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001761",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001762",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001763",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001764",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001765",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001766",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001767",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001768",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001769",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001770",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001771",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001772",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001773",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001774",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001775",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001776",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001777",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001778",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001779",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001780",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001781",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001782",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001783",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001784",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001785",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001786",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001787",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001788",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001789",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001790",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001791",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001792",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001793",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001794",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001795",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001796",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001797",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001798",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001799",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001800",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001801",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001802",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001803",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001804",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001805",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001806",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001807",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001808",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001809",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001810",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001811",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001812",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001813",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001814",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001815",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001816",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001817",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001818",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001819",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001820",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001821",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001822",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001823",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001824",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001825",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001826",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001827",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001828",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001829",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001830",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001831",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001832",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001833",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001834",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001835",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001836",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001837",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001838",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001839",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001840",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001841",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001842",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001843",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001844",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001845",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001846",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001847",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001848",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001849",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001850",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "quiz",
+   "length": "medium"
+  }
+ ]
+}
