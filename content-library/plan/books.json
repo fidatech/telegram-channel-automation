@@ -458,6 +458,12 @@
    "match": "studies in machiavellianism"
   },
   {
+   "title": "Stumbling on Happiness",
+   "author": "Daniel Gilbert",
+   "tag": "Stumbling_on_Happiness",
+   "match": "stumbling on happiness"
+  },
+  {
    "title": "Talking to Strangers",
    "author": "Malcolm Gladwell",
    "tag": "Talking_to_Strangers",
@@ -728,16 +734,16 @@
    "match": "think again"
   },
   {
-   "title": "Thinking, Fast and Slow",
-   "author": "Daniel Kahneman",
-   "tag": "Thinking_Fast_and_Slow",
-   "match": "thinking fast and slow"
-  },
-  {
    "title": "Thinking in Bets",
    "author": "Annie Duke",
    "tag": "Thinking_in_Bets",
    "match": "thinking in bets"
+  },
+  {
+   "title": "Thinking, Fast and Slow",
+   "author": "Daniel Kahneman",
+   "tag": "Thinking_Fast_and_Slow",
+   "match": "thinking fast and slow"
   },
   {
    "title": "Tiny Habits",
