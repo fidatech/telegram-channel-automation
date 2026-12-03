@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 2090,
- "validated_topics": 2090,
+ "generated_topics": 2110,
+ "validated_topics": 2110,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 7910,
+ "remaining_topics": 7890,
  "last_successful_batch": 22,
  "next_batch_number": 23,
  "next_content_number": 2151,
- "pashto_completed": 2090,
- "dari_completed": 2090,
- "image_prompts_completed": 2090,
+ "pashto_completed": 2110,
+ "dari_completed": 2110,
+ "image_prompts_completed": 2110,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -178,7 +178,7 @@
    "target": 160
   },
   "social-pressure": {
-   "done": 21,
+   "done": 41,
    "target": 160
   },
   "group-behaviour": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-03T16:02:59Z"
+ "updated_at": "2026-12-03T16:08:31Z"
 }
