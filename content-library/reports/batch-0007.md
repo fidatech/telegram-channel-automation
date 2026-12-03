@@ -1,8 +1,8 @@
 # Batch 7 validation
 
-- Items in file: 70 (claimed 100)
-- Accepted: 70
+- Items in file: 80 (claimed 100)
+- Accepted: 80
 - Rejected: 0
-- Not written yet: 30 (DP-000621…DP-000650)
+- Not written yet: 20 (DP-000631…DP-000650)
 - Unreadable lines: 0
 
