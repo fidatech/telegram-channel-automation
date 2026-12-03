@@ -1,0 +1,711 @@
+{
+ "batch": 7,
+ "first_number": 551,
+ "last_number": 650,
+ "size": 100,
+ "claimed_at": "2026-12-03T00:47:08Z",
+ "last_activity": "2026-12-03T00:47:08Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000551",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000552",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000553",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000554",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000555",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000556",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000557",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000558",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000559",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000560",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000561",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000562",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000563",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000564",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000565",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000566",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000567",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000568",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000569",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000570",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000571",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000572",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000573",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000574",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000575",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000576",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000577",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000578",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000579",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000580",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000581",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000582",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000583",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000584",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000585",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000586",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000587",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000588",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000589",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000590",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000591",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000592",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000593",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000594",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000595",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000596",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000597",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000598",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000599",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000600",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000601",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000602",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000603",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000604",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000605",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000606",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000607",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000608",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000609",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000610",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000611",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000612",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000613",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000614",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000615",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000616",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000617",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000618",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000619",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000620",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000621",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000622",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000623",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000624",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000625",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000626",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000627",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000628",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000629",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000630",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000631",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000632",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000633",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000634",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000635",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000636",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000637",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000638",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000639",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-000640",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000641",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000642",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000643",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000644",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000645",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000646",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000647",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000648",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000649",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000650",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "practical_lesson",
+   "length": "medium"
+  }
+ ]
+}
