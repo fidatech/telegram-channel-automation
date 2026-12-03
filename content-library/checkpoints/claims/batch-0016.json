@@ -1,0 +1,711 @@
+{
+ "batch": 16,
+ "first_number": 1451,
+ "last_number": 1550,
+ "size": 100,
+ "claimed_at": "2026-12-03T09:47:10Z",
+ "last_activity": "2026-12-03T09:47:10Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001451",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001452",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001453",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001454",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001455",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001456",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001457",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001458",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001459",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001460",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001461",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001462",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001463",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001464",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001465",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001466",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001467",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001468",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001469",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001470",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001471",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001472",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001473",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001474",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001475",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001476",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001477",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001478",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001479",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001480",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001481",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001482",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001483",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001484",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001485",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001486",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001487",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001488",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001489",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001490",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001491",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001492",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001493",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001494",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001495",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001496",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001497",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001498",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001499",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001500",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001501",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001502",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001503",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001504",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001505",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001506",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001507",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001508",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001509",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001510",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001511",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001512",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001513",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001514",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001515",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001516",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001517",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001518",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001519",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001520",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001521",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001522",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001523",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001524",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001525",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001526",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001527",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001528",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001529",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001530",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001531",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001532",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001533",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001534",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001535",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001536",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001537",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001538",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001539",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001540",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001541",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001542",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001543",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001544",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001545",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001546",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001547",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001548",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001549",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001550",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "observation",
+   "length": "short"
+  }
+ ]
+}
