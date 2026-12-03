@@ -1,0 +1,711 @@
+{
+ "batch": 17,
+ "first_number": 1551,
+ "last_number": 1650,
+ "size": 100,
+ "claimed_at": "2026-12-03T10:47:08Z",
+ "last_activity": "2026-12-03T10:47:08Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001551",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001552",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001553",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001554",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001555",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001556",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001557",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001558",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001559",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001560",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001561",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001562",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001563",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001564",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001565",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001566",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001567",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001568",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001569",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001570",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001571",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001572",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001573",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001574",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001575",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001576",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001577",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001578",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001579",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001580",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001581",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001582",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001583",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001584",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001585",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001586",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001587",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001588",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001589",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001590",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001591",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001592",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001593",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001594",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001595",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001596",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001597",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001598",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001599",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001600",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001601",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001602",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001603",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001604",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001605",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001606",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001607",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001608",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001609",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001610",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001611",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001612",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001613",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001614",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001615",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001616",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001617",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001618",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001619",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001620",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001621",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001622",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001623",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001624",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001625",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001626",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001627",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001628",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001629",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001630",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001631",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001632",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001633",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001634",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001635",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001636",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001637",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001638",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001639",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001640",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001641",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001642",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001643",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001644",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001645",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001646",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001647",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001648",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001649",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001650",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "reflection",
+   "length": "short"
+  }
+ ]
+}
