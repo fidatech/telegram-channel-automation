@@ -1,0 +1,711 @@
+{
+ "batch": 13,
+ "first_number": 1151,
+ "last_number": 1250,
+ "size": 100,
+ "claimed_at": "2026-12-03T06:47:12Z",
+ "last_activity": "2026-12-03T06:47:12Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001151",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001152",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001153",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001154",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001155",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001156",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001157",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001158",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001159",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001160",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001161",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001162",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001163",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001164",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001165",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001166",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001167",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001168",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001169",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001170",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001171",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001172",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001173",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001174",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001175",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001176",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001177",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001178",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001179",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001180",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001181",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001182",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001183",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001184",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001185",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001186",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001187",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001188",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001189",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001190",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001191",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001192",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001193",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001194",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001195",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001196",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001197",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001198",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001199",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001200",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001201",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001202",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001203",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001204",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001205",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001206",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001207",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001208",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001209",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001210",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001211",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001212",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001213",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001214",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001215",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001216",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001217",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001218",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001219",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001220",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001221",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001222",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001223",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001224",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001225",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001226",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001227",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001228",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001229",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001230",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001231",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001232",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001233",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001234",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001235",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001236",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001237",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001238",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001239",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001240",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001241",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001242",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001243",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001244",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001245",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001246",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001247",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001248",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001249",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001250",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "question_answer",
+   "length": "detailed"
+  }
+ ]
+}
