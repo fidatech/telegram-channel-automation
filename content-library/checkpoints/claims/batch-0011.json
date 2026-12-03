@@ -1,0 +1,711 @@
+{
+ "batch": 11,
+ "first_number": 951,
+ "last_number": 1050,
+ "size": 100,
+ "claimed_at": "2026-12-03T04:47:14Z",
+ "last_activity": "2026-12-03T04:47:14Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-000951",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000952",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000953",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000954",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000955",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000956",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000957",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000958",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000959",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000960",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000961",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000962",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000963",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000964",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000965",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000966",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000967",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000968",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000969",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000970",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000971",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000972",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000973",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000974",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000975",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000976",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000977",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000978",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000979",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000980",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000981",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000982",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000983",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000984",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000985",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000986",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000987",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000988",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000989",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000990",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000991",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000992",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000993",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000994",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000995",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-000996",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000997",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-000998",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-000999",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001000",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001001",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001002",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001003",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001004",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001005",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001006",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001007",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001008",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001009",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001010",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001011",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001012",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001013",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001014",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001015",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001016",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001017",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001018",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001019",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001020",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001021",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001022",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001023",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001024",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001025",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001026",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001027",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001028",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001029",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001030",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001031",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001032",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001033",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001034",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001035",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001036",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001037",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001038",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001039",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001040",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001041",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001042",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001043",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001044",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001045",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001046",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001047",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001048",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001049",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001050",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "case_study",
+   "length": "medium"
+  }
+ ]
+}
