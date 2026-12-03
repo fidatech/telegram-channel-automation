@@ -1,0 +1,711 @@
+{
+ "batch": 15,
+ "first_number": 1351,
+ "last_number": 1450,
+ "size": 100,
+ "claimed_at": "2026-12-03T08:46:56Z",
+ "last_activity": "2026-12-03T08:46:56Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001351",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001352",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001353",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001354",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001355",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001356",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001357",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001358",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001359",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001360",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001361",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001362",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001363",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001364",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001365",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001366",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001367",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001368",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001369",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001370",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001371",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001372",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001373",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001374",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001375",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001376",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001377",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001378",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001379",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001380",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001381",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001382",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001383",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001384",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001385",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001386",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001387",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001388",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001389",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001390",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001391",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001392",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001393",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001394",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001395",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001396",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001397",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001398",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001399",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001400",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001401",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001402",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001403",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001404",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001405",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001406",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001407",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001408",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001409",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001410",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001411",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001412",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001413",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001414",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001415",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001416",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001417",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001418",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001419",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001420",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001421",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001422",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001423",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001424",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001425",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001426",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001427",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001428",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001429",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001430",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001431",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001432",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001433",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001434",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001435",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001436",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001437",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001438",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001439",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001440",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001441",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001442",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001443",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001444",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001445",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001446",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001447",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001448",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001449",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001450",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "educational_lesson",
+   "length": "medium"
+  }
+ ]
+}
