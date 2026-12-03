@@ -40,11 +40,13 @@ class AdminAccessTest extends TestCase
 
     public function test_super_admin_sees_every_page(): void
     {
-        $this->artisan('content:import');
+        $this->artisan('content:import', ['path' => base_path('content-library/validated/batch-0001.jsonl')]);
+        $this->artisan('content:schedule', ['--days' => 2]);
         $admin = $this->userWithRole('super_admin');
         foreach (['/admin', '/admin/content-items', '/admin/content-items/1/edit', '/admin/categories', '/admin/channels',
             '/admin/telegram-bots', '/admin/image-providers', '/admin/brands', '/admin/languages', '/admin/users',
-            '/admin/audit-logs', '/admin/content-imports', '/admin/settings'] as $url) {
+            '/admin/audit-logs', '/admin/content-imports', '/admin/settings', '/admin/publications', '/admin/publishing-calendar',
+            '/admin/import-images'] as $url) {
             $this->actingAs($admin)->get($url)->assertOk();
         }
     }
@@ -53,7 +55,7 @@ class AdminAccessTest extends TestCase
     {
         $editor = $this->userWithRole('pashto_editor');
         $this->actingAs($editor)->get('/admin/content-items')->assertOk();
-        foreach (['/admin/settings', '/admin/users', '/admin/image-providers', '/admin/telegram-bots'] as $url) {
+        foreach (['/admin/settings', '/admin/users', '/admin/image-providers', '/admin/telegram-bots', '/admin/import-images'] as $url) {
             $this->actingAs($editor)->get($url)->assertForbidden();
         }
     }

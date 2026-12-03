@@ -4,7 +4,11 @@ Text and images are independent. Every canonical item has one English image prom
 later, one **shared base image per topic** (DP-000001-BASE.png) used by both Pashto and Dari; branded variants
 (DP-000001-PS.png / -DA.png with headline, logo, watermark) are rendered by the app.
 
-## Ways to get images (Phase 4)
+## Ways to get images
+
+Available now (Phase 3): **upload** on any scheduled post, **export prompts** (Scheduled posts → Export image
+prompts) and **Import images** (files or a ZIP). The rest arrives with Phase 4.
+
 1. **Single post** — "Generate image" on a scheduled post (choose provider, model, size, variations).
 2. **Bulk, 1–100 posts** — next 10/25/50/100, tomorrow, next 7 days, missing images, filtered results.
 3. **Daily at 03:00 Asia/Kabul** — the next 7 days of publications that miss an image (default 6/day).
@@ -38,3 +42,11 @@ Prices and free tiers change often; re-check before enabling. "Free" here means 
 **Recommended setup:** Cloudflare Workers AI (free) as primary → Together free endpoint as second → fal.ai FLUX
 with a small monthly budget (for example $2) as paid fallback → branded template as last resort. Generate at
 1024×1024 and resize to 1080×1080 in the app (1080×1080 is 1.17 MP and would be billed as 2 MP on fal).
+
+## External workflow (works today, no API needed)
+1. Scheduled posts → **Export image prompts** → e.g. "Next 25 topics", "Only topics without an image", ZIP.
+2. Generate each image anywhere you are allowed to (Google AI Studio, Bing, your subscription…). Save it with the
+   name from the export, e.g. `DP-000123-BASE.png` (`dp_123.png` also works).
+3. **Import images** → drop the files or a ZIP (≤100 images) → check the preview (matched / unmatched / duplicate /
+   would replace an approved image) → type a post id for any unmatched file → Import.
+On cPanel, raise "upload_max_filesize" and "post_max_size" (MultiPHP INI Editor) to e.g. 200M for big ZIPs.

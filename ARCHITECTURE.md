@@ -22,8 +22,8 @@
 | Import (idempotent, protects approved text) | 2 ✅ | `ContentImporter`, `ContentValidator`, `content:import` |
 | Telegram rendering (20 templates, RTL, length check) | 2 ✅ | `TelegramHtmlRenderer`, `config/post_templates.php` |
 | Channels, slots, bots (verify via Bot API) | 1 ✅ | `ChannelResource`, `TelegramBotResource`, `TelegramClient` |
-| Scheduler service, Scheduled Posts table, calendar | 3 | `publications` table ready |
-| Image engine: providers, single/bulk (≤100), export/import ZIP, daily run, media library, renderer | 4 | `image_providers`, `media_assets` ready |
+| Scheduler, Scheduled Posts, calendar, prompt export, image import | 3 ✅ | `ContentScheduler`, `UpcomingSelector`, `PublicationResource`, `PublishingCalendar`, `PromptExporter`, `ImageImporter`, `MediaStore` |
+| Image engine: provider adapters, single/bulk (≤100) generation, daily run, media library, branded renderer | 4 | `image_providers`, `media_assets` ready |
 | Telegram publishing jobs, outbox, reconciliation, metrics | 5 | `publications`, `publication_attempts` ready |
 | Growth analytics, experiments, AI analyst | 6 | |
 | Facebook / Instagram / YouTube adapters, reels | 7 | |

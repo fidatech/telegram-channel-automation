@@ -222,7 +222,12 @@ class ContentItemResource extends Resource
         return Action::make('preview')->icon(Heroicon::OutlinedEye)->iconButton()->tooltip('Preview as Telegram post')
             ->modalHeading(fn (ContentItem $record) => $record->code.' — '.$record->topic)
             ->modalWidth('5xl')->modalSubmitAction(false)->modalCancelActionLabel('Close')
-            ->schema(fn (ContentItem $record) => [
+            ->schema(fn (ContentItem $record) => self::previewSchema($record));
+    }
+
+    public static function previewSchema(ContentItem $record): array
+    {
+        return [
                 Grid::make(2)->schema(collect(['PS' => 'Pashto', 'DA' => 'Dari'])->map(function ($label, $suffix) use ($record) {
                     $t = $record->translation($suffix);
                     if (! $t) {
@@ -239,7 +244,7 @@ class ContentItemResource extends Resource
                 Section::make('Image prompt')->collapsed()->schema([
                     Html::make(new HtmlString('<p style="white-space:pre-wrap">'.e($record->imagePrompt?->prompt ?? 'No prompt').'</p>')),
                 ]),
-            ]);
+        ];
     }
 
     public static function approve(Collection $records): void

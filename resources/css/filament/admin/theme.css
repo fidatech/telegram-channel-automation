@@ -39,3 +39,15 @@
 .ms-post b { color: #fff; }
 .ms-rtl { direction: rtl; text-align: right; font-family: 'Vazirmatn Variable', sans-serif; }
 .ms-rtl textarea, .ms-rtl input { direction: rtl; text-align: right; }
+
+/* Publishing calendar */
+.ms-cal { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+.ms-cal-head { font-size: .75rem; color: #8b8b90; padding: 0 .4rem; }
+.ms-cal-day { min-height: 8.5rem; padding: .45rem; border-radius: 12px; border: 1px solid #e5e2dc; background: #fff; display: flex; flex-direction: column; gap: 3px; overflow: hidden; }
+.dark .ms-cal-day { border-color: #27272a; background: #18181b; }
+.ms-cal-day:hover { border-color: var(--ms-gold); }
+.ms-cal-out { opacity: .45; }
+.ms-cal-today { border-color: var(--ms-gold); box-shadow: inset 0 0 0 1px var(--ms-gold); }
+.ms-cal-item { display: flex; align-items: center; gap: 4px; font-size: .68rem; line-height: 1.2; white-space: nowrap; }
+.ms-cal-dot { display: inline-block; width: 7px; height: 7px; border-radius: 99px; flex: none; }
+@media (max-width: 900px) { .ms-cal { grid-template-columns: 1fr; } .ms-cal-head { display: none; } .ms-cal-out { display: none; } }

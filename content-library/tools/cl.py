@@ -142,6 +142,16 @@ def registry():
     return items
 
 
+def book_tags():
+    """Canonical hashtag per book title (plan/books.json)."""
+    data = load_json(P("plan", "books.json"), {"books": []})
+    return {b["match"]: b["tag"] for b in data["books"]}
+
+
+def book_key(title):
+    return re.sub(r"[^a-z0-9]+", " ", str(title).lower().split(":")[0]).strip()
+
+
 def claims():
     out = []
     for f in sorted(glob.glob(P("checkpoints", "claims", "batch-*.json"))):
@@ -433,7 +443,11 @@ def cmd_validate(a):
                 seen_titles[normalize(r[k])] = r["content_id"]
     ok, bad, report = [], [], []
     batch_tokens = []
+    canon = book_tags()
     for it in items:
+        for r in it.get("references") or []:
+            if isinstance(r, dict) and book_key(r.get("title")) in canon:
+                r["tag"] = canon[book_key(r["title"])]
         cid = it.get("content_id", "?")
         err, warn = check_item(it, slots.get(cid), cats)
         if cid not in slots:
@@ -470,6 +484,17 @@ def cmd_validate(a):
         if err:
             it["_errors"] = err
     missing = sorted(set(slots) - {i.get("content_id") for i in items})
+    batch_notes = []
+    for key in LANG_KEYS:
+        firsts = [normalize((i.get(key) or {}).get("hook", "")).split(" ")[0] for i in items if isinstance(i.get(key), dict)]
+        firsts = [w for w in firsts if w]
+        if len(firsts) >= 10:
+            word, hits = max(((w, firsts.count(w)) for w in set(firsts)), key=lambda x: x[1])
+            if hits / len(firsts) > 0.15:
+                batch_notes.append(f"⚠️ {key}: {hits} of {len(firsts)} opening lines start with «{word}» — vary the openings")
+    new_books = sorted({r["title"] for i in ok for r in i.get("references") or [] if book_key(r["title"]) not in canon})
+    if new_books:
+        batch_notes.append("ℹ️ new books (check they are real, then add them to plan/books.json): " + "; ".join(new_books))
 
     # write outputs
     write_jsonl(P("validated", f"batch-{n}.jsonl"), [{k: v for k, v in i.items() if not k.startswith("_")} for i in ok])
@@ -489,7 +514,7 @@ def cmd_validate(a):
              f"- Items in file: {len(items)} (claimed {claim['size']})",
              f"- Accepted: {len(ok)}", f"- Rejected: {len(bad)}",
              f"- Not written yet: {len(missing)}" + (f" ({missing[0]}…{missing[-1]})" if missing else ""),
-             f"- Unreadable lines: {len(parse_errors)}", ""]
+             f"- Unreadable lines: {len(parse_errors)}", ""] + batch_notes + ([""] if batch_notes else [])
     for ln, e in parse_errors:
         lines.append(f"- line {ln}: {e}")
     for cid, e, w in report:
@@ -500,6 +525,8 @@ def cmd_validate(a):
         f.write("\n".join(lines) + "\n")
     pr = write_progress()
     print("\n".join(lines[:7]))
+    for note in batch_notes:
+        print(note)
     errs = sum(1 for _, e, _ in report if e)
     warns = sum(len(w) for _, _, w in report)
     print(f"Errors in {errs} items, {warns} warnings → content-library/reports/batch-{n}.md")

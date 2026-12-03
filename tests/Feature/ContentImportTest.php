@@ -33,14 +33,24 @@ class ContentImportTest extends TestCase
 
     public function test_the_real_first_batch_imports_and_is_idempotent(): void
     {
-        $this->artisan('content:import')->assertSuccessful();
+        $batch1 = base_path('content-library/validated/batch-0001.jsonl');
+        $this->artisan('content:import', ['path' => $batch1])->assertSuccessful();
         $this->assertSame(50, ContentItem::count());
         $this->assertSame(100, ContentTranslation::count());
         $this->assertNotNull(ContentItem::where('code', 'DP-000001')->first()->imagePrompt);
         $this->assertSame('DP-000001-PS', ContentItem::where('code', 'DP-000001')->first()->translation('PS')->code);
 
-        $this->artisan('content:import')->expectsOutputToContain('already imported')->assertSuccessful();
+        $this->artisan('content:import', ['path' => $batch1])->expectsOutputToContain('already imported')->assertSuccessful();
         $this->assertSame(50, ContentItem::count());
+    }
+
+    public function test_the_whole_library_validates_and_imports(): void
+    {
+        $this->artisan('content:import')->assertSuccessful();
+        $files = glob(base_path('content-library/validated/*.jsonl'));
+        $lines = array_sum(array_map(fn ($f) => count(file($f, FILE_SKIP_EMPTY_LINES)), $files));
+        $this->assertSame($lines, ContentItem::count());
+        $this->assertSame($lines * 2, ContentTranslation::count());
     }
 
     public function test_approved_text_is_never_overwritten_without_force(): void

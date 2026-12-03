@@ -88,6 +88,7 @@ grep -qE '^APP_KEY=.+' .env || "$PHP_BIN" artisan key:generate --force
 "$PHP_BIN" artisan optimize:clear
 "$PHP_BIN" artisan optimize
 "$PHP_BIN" artisan content:import || echo "::warning::Some content lines failed to import; see Admin → Imports."
+"$PHP_BIN" artisan content:schedule || echo "::warning::Scheduling failed; see storage/logs."
 
 # ---------- 4. First deploy: admin account ----------
 if [ "$FIRST_DEPLOY" = yes ]; then

@@ -63,7 +63,9 @@ Field rules:
   (made-up example → also set `is_fictional: true` and say so in the text, e.g. «فرض کړئ…» / «فرض کنید…»).
 - `references`: 0–3 **real books you are certain exist**, with the correct author, that genuinely cover the topic.
   `tag` is a short Latin hashtag (`Thinking_Fast_and_Slow`). They are shown at the end as `📚 #Tag`. If unsure, leave
-  the list empty. Never invent a book, study, statistic, quote, researcher or link.
+  the list empty. Never invent a book, study, statistic, quote, researcher or link. If the book is already in
+  `content-library/plan/books.json`, its tag there is used automatically (one tag per book). A new book is listed
+  in the validation report: if you are sure it is real, add it to `books.json` with a short tag.
 - `body`: plain text. Paragraphs separated by a blank line (`\n\n`). Allowed markup only: `**bold**`, lines starting
   with `• ` or `1. `, and a line starting with `> ` for a quote. No HTML, no links, no emoji spam (0–2 emoji inside the body).
 - `hashtags`: 2–4 per language, without `#`, words joined with `_` (`د_ذهن_رازونه` is added by the channel signature;
@@ -105,7 +107,10 @@ No names of real private people. Fictional examples use common neutral names (ا
 situation). Title promises only what the post delivers. One idea per post. End with a clear takeaway.
 
 **Variety.** Rotate openings, structures and emoji. Don't start posts with the same word. Avoid stock phrases
-repeated across posts (e.g. «ایا تاسو پوهېږئ چې…» more than once per batch).
+repeated across posts (e.g. «ایا تاسو پوهېږئ چې…» more than once per batch). Hypothetical openers
+(«فرض کړئ…» / «فرض کنید…») in at most 1 post in 10 — also use «د بېلګې په توګه»، «تصور وکړئ»، a direct question,
+a short scene («ماښام دی…»), a surprising fact. `validate` warns when more than 15% of a batch's opening lines start
+with the same word.
 
 ## Image prompts (English)
 

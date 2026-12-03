@@ -50,7 +50,7 @@ class ContentImport extends Command
             }
         }
         $this->info("Done: {$totals['created']} created, {$totals['updated']} updated, {$totals['skipped']} unchanged, {$totals['failed']} failed.");
-        if (! $this->option('dry-run')) {
+        if (! $this->option('dry-run') && ! app()->runningUnitTests()) {
             $count = \App\Models\ContentItem::where('brand_id', $brand->id)->count();
             $checkpoint = config('automation.content_library_path').'/checkpoints/imported.json';
             if (is_writable(dirname($checkpoint))) {

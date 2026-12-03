@@ -6,6 +6,9 @@ use Illuminate\Support\Facades\Schedule;
 // Heartbeat: lets the dashboard show whether the cron job is running.
 Schedule::call(fn () => Cache::forever('scheduler:heartbeat', now()->toIso8601String()))->everyMinute()->name('heartbeat');
 
+// Keep every channel's calendar filled for the publishing horizon (idempotent; only empty slots are filled).
+Schedule::command('content:schedule')->hourlyAt(7)->withoutOverlapping(30)->name('content-schedule');
+
 // Bounded queue worker for shared hosting (cPanel). On a VPS use Supervisor instead (see DEPLOYMENT.md)
 // and set QUEUE_WORKER_VIA_SCHEDULER=false.
 if (config('automation.queue_worker_via_scheduler')) {

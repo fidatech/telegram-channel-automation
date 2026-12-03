@@ -40,9 +40,10 @@ php artisan serve                                   # http://127.0.0.1:8000/admi
 |---|---|
 | `content:import [path] [--force] [--dry-run]` | Import validated batches idempotently; approved text is protected |
 | `app:admin {email} [--name] [--password] [--telegram]` | Create/update a super administrator |
+| `content:schedule [--days=30] [--channel=] [--dry-run]` | Fill every channel's empty slots (runs hourly; idempotent) |
 
-The remaining commands from the specification (`content:schedule`, `images:*`, `publications:*`, `analytics:*`,
-`system:*`) arrive with their phases; see TASKS.md.
+The remaining commands from the specification (`images:*`, `publications:*`, `analytics:*`, `system:*`) arrive with
+their phases; see TASKS.md.
 
 ## Content tool
 

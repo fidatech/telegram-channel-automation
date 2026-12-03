@@ -14,3 +14,8 @@
 | 2026-12-02 | Seeders are create-only | They run on every deploy and must never overwrite edits made in the panel |
 | 2026-12-02 | Logo is a symbol (eye inside a keyhole) without text | Channel names are still provisional; the mark survives renaming |
 | 2026-12-02 | Tables for later phases are created with the phase that uses them | No empty modules or fake screens |
+| 2026-12-03 | The scheduler may fill slots with posts still waiting for review (setting, on by default) | Reviewers work in publishing order; the publishing gate (Phase 5) still requires approval |
+| 2026-12-03 | Slots are claimed by `slot_key`; no unique (channel, topic) index | Moved posts keep their slot; cancelled topics can return later; duplicates are prevented in the scheduler |
+| 2026-12-03 | Pashto and Dari channels share the topic of each slot | One base image serves both; the calendar shows one topic per slot |
+| 2026-12-03 | Image import keeps file paths on the server and re-checks statuses | Livewire state is editable in the browser; never trust it for file paths or replace decisions |
+| 2026-12-03 | Prompt export/import built in Phase 3 rather than 4 | It needs no API and lets images be made externally right away |

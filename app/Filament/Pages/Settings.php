@@ -64,6 +64,8 @@ class Settings extends Page
             Section::make('Publishing')->columns(3)->schema([
                 TextInput::make('posts_per_channel_daily')->numeric()->minValue(1)->maxValue(48),
                 TextInput::make('publishing_horizon_days')->numeric()->label('Schedule this many days ahead'),
+                Toggle::make('schedule_unreviewed')->label('Schedule posts still waiting for review')->inline(false)
+                    ->helperText('Reviewers then see upcoming posts first. Only approved posts are published.'),
                 TextInput::make('min_minutes_between_posts')->numeric(),
                 TextInput::make('telegram_caption_limit')->numeric(),
                 TextInput::make('telegram_message_limit')->numeric(),

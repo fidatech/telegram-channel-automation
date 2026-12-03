@@ -6,3 +6,6 @@
 - Not written yet: 0
 - Unreadable lines: 0
 
+⚠️ pashto: 16 of 100 opening lines start with «فرض» — vary the openings
+⚠️ dari: 16 of 100 opening lines start with «فرض» — vary the openings
+
