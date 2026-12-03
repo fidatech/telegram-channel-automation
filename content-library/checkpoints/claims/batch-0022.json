@@ -1,0 +1,711 @@
+{
+ "batch": 22,
+ "first_number": 2051,
+ "last_number": 2150,
+ "size": 100,
+ "claimed_at": "2026-12-03T15:47:00Z",
+ "last_activity": "2026-12-03T15:47:00Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002051",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002052",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002053",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002054",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002055",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002056",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002057",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002058",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002059",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002060",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002061",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002062",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002063",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002064",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002065",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002066",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002067",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002068",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002069",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002070",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002071",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002072",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002073",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002074",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002075",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002076",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002077",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002078",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002079",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002080",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002081",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002082",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002083",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002084",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002085",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002086",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002087",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002088",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002089",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002090",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002091",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002092",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002093",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002094",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002095",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002096",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002097",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002098",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002099",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002100",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002101",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002102",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002103",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002104",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002105",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002106",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002107",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002108",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002109",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002110",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002111",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002112",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002113",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002114",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002115",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002116",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002117",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002118",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002119",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002120",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002121",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002122",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002123",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002124",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002125",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002126",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002127",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002128",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002129",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002130",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002131",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002132",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002133",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002134",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002135",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002136",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002137",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002138",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002139",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002140",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002141",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002142",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002143",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002144",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002145",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002146",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002147",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002148",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002149",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002150",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "short_fact",
+   "length": "short"
+  }
+ ]
+}
