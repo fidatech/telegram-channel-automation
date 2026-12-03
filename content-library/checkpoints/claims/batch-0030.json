@@ -1,0 +1,711 @@
+{
+ "batch": 30,
+ "first_number": 2851,
+ "last_number": 2950,
+ "size": 100,
+ "claimed_at": "2026-12-03T23:46:42Z",
+ "last_activity": "2026-12-03T23:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002851",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002852",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002853",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002854",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002855",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002856",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002857",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002858",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002859",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002860",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002861",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002862",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002863",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002864",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002865",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002866",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002867",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002868",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002869",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002870",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002871",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002872",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002873",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002874",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002875",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002876",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002877",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002878",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002879",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002880",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002881",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002882",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002883",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002884",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002885",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002886",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002887",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002888",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002889",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002890",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002891",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002892",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002893",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002894",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002895",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002896",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002897",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002898",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002899",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002900",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002901",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002902",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002903",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002904",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002905",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002906",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002907",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002908",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002909",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002910",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002911",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002912",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002913",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002914",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002915",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002916",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002917",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002918",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002919",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002920",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002921",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002922",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002923",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002924",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002925",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002926",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002927",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002928",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002929",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002930",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002931",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002932",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002933",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002934",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002935",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002936",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002937",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002938",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002939",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002940",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002941",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002942",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002943",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002944",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002945",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002946",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002947",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002948",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002949",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002950",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "short_fact",
+   "length": "medium"
+  }
+ ]
+}
