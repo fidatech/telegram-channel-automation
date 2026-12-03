@@ -18,6 +18,13 @@ return [
         'default_aspect_ratio' => '1:1',
         'default_image_size' => '1080x1080',
         'automatic_paid_generation' => false,
+        'automatic_image_generation' => false,         // daily run; turn on after adding a provider
+        'default_image_provider_id' => null,           // null = the enabled provider with the lowest priority number
+        'image_auto_approve' => false,
+        'image_fallback_enabled' => true,
+        'daily_image_max' => 42,                       // catch-up cap per daily run (7 days × 6 topics)
+        'image_daily_budget' => null,                  // USD across all providers; null = no limit
+        'image_monthly_budget' => null,
         'duplicate_threshold' => 0.75,                 // keyword Jaccard similarity that flags a near-duplicate topic
         'telegram_caption_limit' => 1024,
         'telegram_message_limit' => 4096,

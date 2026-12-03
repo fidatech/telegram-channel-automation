@@ -20,6 +20,12 @@ class AppServiceProvider extends ServiceProvider
         // Super administrators can do everything; everyone else needs the permission.
         Gate::before(fn (User $user) => $user->hasRole('super_admin') ? true : null);
 
+        // Show times in the brand time zone in the admin panel (stored in UTC).
+        try {
+            \Filament\Support\Facades\FilamentTimezone::set((string) \App\Models\Setting::get('timezone', 'Asia/Kabul'));
+        } catch (\Throwable) {
+        }
+
         RateLimiter::for('api', fn ($request) => Limit::perMinute(60)->by($request->user()?->id ?: $request->ip()));
     }
 }

@@ -25,12 +25,21 @@
 - [x] Publishing calendar (month view, per-channel filter, click a day to open its posts)
 - [x] One tag per book (`plan/books.json`), opening-word variety check
 
-## Next (Phase 4 — image engine)
-- [ ] Provider adapters: Cloudflare Workers AI first, then Together, fal.ai, OpenAI, Gemini, Replicate, HF, ComfyUI
-- [ ] Generate image (single) and bulk campaigns ≤100 with progress, pause/resume/cancel/retry, provider switch
-- [ ] Daily 03:00 Asia/Kabul run for the next 7 days, quotas, budgets, fallback rules, kill switch
-- [ ] Branded PS/DA variants (headline, logo, watermark) and template images; media library page
+- [x] Phase 4: adapters for Cloudflare Workers AI, Together, fal.ai, OpenAI (+ compatible), Gemini, Replicate,
+      Hugging Face, Stability; offline test provider; provider Test button
+- [x] Generate image (single, with variations) and Generate images (presets or selection, ≤100) with live estimate
+- [x] Image campaigns: progress, pause/resume/cancel, retry failed, switch provider; per-task attempts log
+- [x] Budget guard: kill switch, disabled, paid-not-allowed for automatic runs, unknown price, quotas, provider/global/
+      campaign budgets; fallback never moves to a paid provider unless automatic paid generation is on
+- [x] Per-provider concurrency, back-off retries, duplicate-request protection, crop/resize to 1080 sizes
+- [x] Daily 03:00 run (`images:generate-upcoming`), hourly `images:resume`; media library (grid, approve, restore, ZIP)
+
+## Next
+- [ ] Phase 5: Telegram publishing (jobs, outbox, readiness gate, missing-image policy, reconciliation, alerts)
+- [ ] Phase 4b: branded Pashto/Dari image variants with correct Arabic-script shaping
+- [ ] Live test of Cloudflare Workers AI once the account is added
 - [ ] Native-speaker review queue per language
+- [ ] ComfyUI adapter (needs a GPU machine)
 
 ## Later
 See ROADMAP.md phases 4–8. Artisan commands still to build: content:generate-topics, content:generate,

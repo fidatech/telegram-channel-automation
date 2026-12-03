@@ -32,7 +32,7 @@ class Settings extends Page
 
     public ?array $data = [];
 
-    private const SENSITIVE = ['kill_switch', 'operating_mode', 'automatic_paid_generation'];
+    private const SENSITIVE = ['kill_switch', 'operating_mode', 'automatic_paid_generation', 'automatic_image_generation', 'image_daily_budget', 'image_monthly_budget', 'default_image_provider_id'];
 
     public static function canAccess(): bool
     {
@@ -71,6 +71,15 @@ class Settings extends Page
                 TextInput::make('telegram_message_limit')->numeric(),
             ]),
             Section::make('Images')->columns(3)->schema([
+                Toggle::make('automatic_image_generation')->label('Generate images automatically every day')->inline(false),
+                Select::make('default_image_provider_id')->label('Default provider')
+                    ->options(fn () => \App\Models\ImageProvider::where('enabled', true)->orderBy('priority')->pluck('name', 'id'))
+                    ->placeholder('Highest priority enabled provider'),
+                Toggle::make('image_auto_approve')->label('Approve generated images automatically')->inline(false),
+                Toggle::make('image_fallback_enabled')->label('Allow fallback to the next provider')->inline(false),
+                TextInput::make('daily_image_max')->numeric()->minValue(1)->maxValue(100)->label('Most images per daily run'),
+                TextInput::make('image_daily_budget')->numeric()->prefix('$')->label('Daily budget, all providers'),
+                TextInput::make('image_monthly_budget')->numeric()->prefix('$')->label('Monthly budget, all providers'),
                 TimePicker::make('daily_image_time')->seconds(false),
                 TextInput::make('daily_image_count')->numeric(),
                 TextInput::make('image_horizon_days')->numeric()->label('Prepare images this many days ahead'),

@@ -6,6 +6,7 @@ use App\Enums\ContentStatus;
 use App\Enums\PublicationStatus;
 use App\Filament\Concerns\GuardedByPermission;
 use App\Filament\Resources\ContentItems\ContentItemResource;
+use App\Filament\Support\ImageGenerationForm;
 use App\Filament\Resources\Publications\Pages\ListPublications;
 use App\Models\AuditLog;
 use App\Models\Category;
@@ -162,6 +163,14 @@ class PublicationResource extends Resource
                 ActionGroup::make([
                     Action::make('edit')->label('Edit post')->icon(Heroicon::OutlinedPencilSquare)
                         ->url(fn (Publication $record) => ContentItemResource::getUrl('edit', ['record' => $record->content_item_id])),
+                    Action::make('generate')
+                        ->label(fn (Publication $record) => $record->contentItem->baseImage ? 'Regenerate image' : 'Generate image')
+                        ->icon(Heroicon::OutlinedSparkles)
+                        ->visible(fn (Publication $record) => (bool) $record->contentItem->imagePrompt && auth()->user()->can('media.manage'))
+                        ->modalHeading(fn (Publication $record) => 'Generate image — '.$record->contentItem->code)
+                        ->modalDescription(fn (Publication $record) => str($record->contentItem->imagePrompt?->prompt)->limit(300))
+                        ->schema(fn (Publication $record) => ImageGenerationForm::schema(fn () => collect([$record->contentItem]), single: true))
+                        ->action(fn (Publication $record, array $data) => ImageGenerationForm::start(collect([$record->contentItem]), $data, 'single')),
                     self::editPromptAction(),
                     Action::make('copyPrompt')->label('Copy image prompt')->icon(Heroicon::OutlinedClipboardDocument)
                         ->visible(fn (Publication $record) => (bool) $record->contentItem->imagePrompt)
@@ -208,6 +217,11 @@ class PublicationResource extends Resource
                     BulkAction::make('approveImages')->label('Approve images')->icon(Heroicon::OutlinedCheckBadge)
                         ->visible(fn () => auth()->user()->can('media.manage'))
                         ->action(fn (Collection $records) => self::approveImages($records))->deselectRecordsAfterCompletion(),
+                    BulkAction::make('generateImages')->label('Generate images')->icon(Heroicon::OutlinedSparkles)
+                        ->visible(fn () => auth()->user()->can('media.manage'))
+                        ->schema(fn (Collection $records) => ImageGenerationForm::schema(fn () => $records->pluck('contentItem')->unique('id')->values()))
+                        ->action(fn (Collection $records, array $data) => ImageGenerationForm::start($records->pluck('contentItem')->unique('id')->values(), $data))
+                        ->deselectRecordsAfterCompletion(),
                     BulkAction::make('exportPrompts')->label('Export image prompts')->icon(Heroicon::OutlinedDocumentArrowDown)
                         ->schema([Select::make('format')->options(PromptExporter::FORMATS)->default('zip')->required()])
                         ->action(fn (Collection $records, array $data) => self::exportPrompts($records->pluck('contentItem')->unique('id')->values(), $data['format'])),

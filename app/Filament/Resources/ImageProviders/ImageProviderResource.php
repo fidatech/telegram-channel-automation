@@ -4,7 +4,17 @@ namespace App\Filament\Resources\ImageProviders;
 
 use App\Filament\Concerns\GuardedByPermission;
 use App\Filament\Resources\ImageProviders\Pages;
+use App\Models\AuditLog;
 use App\Models\ImageProvider;
+use App\Services\Images\BudgetGuard;
+use App\Services\Images\ImageProcessor;
+use App\Services\Images\ImageRequest;
+use App\Services\Images\ProviderFactory;
+use Filament\Actions\Action;
+use Filament\Notifications\Notification;
+use Filament\Schemas\Components\Utilities\Get;
+use Illuminate\Support\Facades\Storage;
+use Throwable;
 use BackedEnum;
 use Filament\Actions\EditAction;
 use Filament\Forms\Components\Select;
@@ -35,28 +45,24 @@ class ImageProviderResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedPaintBrush;
 
-    public const DRIVERS = [
-        'gemini' => 'Google Gemini / Imagen',
-        'openai' => 'OpenAI Images',
-        'cloudflare' => 'Cloudflare Workers AI',
-        'together' => 'Together AI',
-        'fal' => 'fal.ai',
-        'replicate' => 'Replicate',
-        'huggingface' => 'Hugging Face Inference',
-        'stability' => 'Stability AI',
-        'comfyui' => 'Local ComfyUI',
-        'openai_compatible' => 'Other OpenAI-compatible API',
-    ];
+    public const DRIVERS = ProviderFactory::DRIVERS;
 
     public static function form(Schema $schema): Schema
     {
         return $schema->components([
             Section::make('Provider')->columns(2)->schema([
                 TextInput::make('name')->required(),
-                Select::make('driver')->options(self::DRIVERS)->required()
-                    ->helperText('Generation through these adapters arrives in Phase 4. Export/import of prompts works without any provider.'),
+                Select::make('driver')->options(ProviderFactory::options())->required()->live(),
                 TextInput::make('account_label')->label('Account'),
-                TextInput::make('model')->label('Model ID')->helperText('Editable; check the provider’s current model list.'),
+                TextInput::make('model')->label('Model ID')
+                    ->placeholder(fn (Get $get) => isset(ProviderFactory::DRIVERS[$get('driver')]) ? (new (ProviderFactory::DRIVERS[$get('driver')][0])(new ImageProvider))->defaultModel() : null)
+                    ->helperText('Empty = the adapter default shown. Check the provider’s current model list.'),
+                TextInput::make('settings.account_id')->label('Cloudflare Account ID')->visible(fn (Get $get) => $get('driver') === 'cloudflare')
+                    ->helperText('Cloudflare dashboard → Workers AI → "Use REST API". The token needs the Workers AI permission.'),
+                TextInput::make('settings.steps')->label('Steps')->numeric()->minValue(1)->maxValue(50)->placeholder('4')
+                    ->visible(fn (Get $get) => in_array($get('driver'), ['cloudflare', 'together'], true)),
+                Select::make('settings.quality')->label('Quality')->options(['low' => 'Low', 'medium' => 'Medium', 'high' => 'High'])
+                    ->visible(fn (Get $get) => $get('driver') === 'openai'),
                 TextInput::make('endpoint')->url()->label('Endpoint (optional)'),
                 TextInput::make('api_key')->password()->revealable()->label('API key')
                     ->dehydrated(fn ($state) => filled($state))->helperText('Stored encrypted. Leave empty to keep the current key.'),
@@ -80,13 +86,40 @@ class ImageProviderResource extends Resource
     {
         return $table->defaultSort('priority')->columns([
             TextColumn::make('name'),
-            TextColumn::make('driver')->formatStateUsing(fn ($state) => self::DRIVERS[$state] ?? $state),
+            TextColumn::make('driver')->formatStateUsing(fn ($state) => self::DRIVERS[$state][1] ?? $state),
+            TextColumn::make('usage')->label('Today')->state(function (ImageProvider $record) {
+                [$d] = app(BudgetGuard::class)->usage($record);
+
+                return $d['n'].($record->daily_quota ? ' / '.$record->daily_quota : '').' images';
+            }),
             TextColumn::make('model')->placeholder('—'),
             IconColumn::make('is_free')->boolean()->label('Free'),
-            TextColumn::make('cost_per_image')->money('usd')->placeholder('unknown'),
+            TextColumn::make('cost_per_image')->money('usd')->placeholder(fn (ImageProvider $record) => $record->is_free ? 'free' : 'unknown'),
             TextColumn::make('daily_quota')->placeholder('—'),
             IconColumn::make('enabled')->boolean(),
-        ])->recordActions([EditAction::make()]);
+        ])->recordActions([
+            Action::make('test')->label('Test')->icon(Heroicon::OutlinedBeaker)
+                ->requiresConfirmation()
+                ->modalDescription(fn (ImageProvider $record) => 'Sends ONE real image request'.($record->is_free ? '.' : ' ('.($record->cost_per_image !== null ? 'about $'.$record->cost_per_image : 'price unknown').').'))
+                ->action(function (ImageProvider $record) {
+                    try {
+                        $adapter = app(ProviderFactory::class)->make($record);
+                        $prompt = 'A brass compass on a dark charcoal desk under warm golden lamp light, cinematic, minimal. No text, no letters.';
+                        $started = microtime(true);
+                        $result = $adapter->generate(new ImageRequest($prompt, 'text, watermark', $record->model ?: $adapter->defaultModel(), 1024, 1024));
+                        $path = 'provider-tests/provider-'.$record->id.'-'.now()->format('His').'.jpg';
+                        Storage::disk('public')->put($path, app(ImageProcessor::class)->fit($result->bytes, 1080, 1080));
+                        AuditLog::record('images.provider_tested', $record, ['ok' => true]);
+                        Notification::make()->title($record->name.' works')->body('Image in '.round(microtime(true) - $started, 1).' s.')->success()
+                            ->actions([Action::make('open')->label('Open image')->url(Storage::disk('public')->url($path), shouldOpenInNewTab: true)])
+                            ->persistent()->send();
+                    } catch (Throwable $e) {
+                        AuditLog::record('images.provider_tested', $record, ['ok' => false, 'error' => mb_substr($e->getMessage(), 0, 300)]);
+                        Notification::make()->title('Test failed')->body($e->getMessage())->danger()->persistent()->send();
+                    }
+                }),
+            EditAction::make(),
+        ]);
     }
 
     public static function getPages(): array

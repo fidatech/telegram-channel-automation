@@ -6,8 +6,7 @@ later, one **shared base image per topic** (DP-000001-BASE.png) used by both Pas
 
 ## Ways to get images
 
-Available now (Phase 3): **upload** on any scheduled post, **export prompts** (Scheduled posts → Export image
-prompts) and **Import images** (files or a ZIP). The rest arrives with Phase 4.
+All of these work now except branded variants (Phase 4b).
 
 1. **Single post** — "Generate image" on a scheduled post (choose provider, model, size, variations).
 2. **Bulk, 1–100 posts** — next 10/25/50/100, tomorrow, next 7 days, missing images, filtered results.
@@ -50,3 +49,21 @@ with a small monthly budget (for example $2) as paid fallback → branded templa
 3. **Import images** → drop the files or a ZIP (≤100 images) → check the preview (matched / unmatched / duplicate /
    would replace an approved image) → type a post id for any unmatched file → Import.
 On cPanel, raise "upload_max_filesize" and "post_max_size" (MultiPHP INI Editor) to e.g. 200M for big ZIPs.
+
+## Setting up Cloudflare Workers AI (recommended free provider)
+1. Create a free account at dash.cloudflare.com → **Workers AI** → "Use REST API": copy the **Account ID** and
+   create an **API token** (template "Workers AI").
+2. Admin → Media & AI → **Image AI providers → New**: name "Cloudflare", driver *Cloudflare Workers AI*, paste the
+   token as API key and the Account ID, tick **Free tier**, daily quota **150**, priority **1**, **Enabled** → Save.
+3. Press **Test** — one image appears in a few seconds.
+4. Scheduled posts → **Generate images** → "Next 10 topics" to try it; then Settings → Images → turn on
+   **Generate images automatically every day**.
+
+## Controls and safety
+- Campaigns (Media & AI → Image campaigns): progress per task, pause, resume, cancel, retry failed, switch provider.
+- Every request passes the budget guard: emergency stop, provider enabled, paid providers only when allowed (the
+  daily run and fallbacks never use a paid provider unless "Allow paid image generation" is on), unknown prices need
+  explicit permission, daily/monthly quotas, provider/global/campaign budgets. Tasks blocked by quota or budget wait
+  and are re-queued hourly.
+- One worker slot per `max_concurrency` per provider; failures retry after 30 s, 2 min, 10 min; a task never sends a
+  second request once it has an image.

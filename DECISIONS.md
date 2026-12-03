@@ -19,3 +19,7 @@
 | 2026-12-03 | Pashto and Dari channels share the topic of each slot | One base image serves both; the calendar shows one topic per slot |
 | 2026-12-03 | Image import keeps file paths on the server and re-checks statuses | Livewire state is editable in the browser; never trust it for file paths or replace decisions |
 | 2026-12-03 | Prompt export/import built in Phase 3 rather than 4 | It needs no API and lets images be made externally right away |
+| 2026-12-03 | Image adapters call provider HTTP APIs directly (no SDKs) | Works on shared hosting, one consistent error model, easy to mock in tests |
+| 2026-12-03 | Fallback is checked as an "automatic" request | It can never move a task to a paid provider unless automatic paid generation is switched on |
+| 2026-12-03 | Images requested at ~1 MP and resized to the target in the app | 1080×1080 would cost 2 MP on per-megapixel providers; JPEG keeps files small for Telegram |
+| 2026-12-03 | Branded text on images postponed | GD cannot shape Pashto/Dari letters correctly; needs a headless browser or external renderer |

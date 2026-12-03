@@ -41,9 +41,11 @@ php artisan serve                                   # http://127.0.0.1:8000/admi
 | `content:import [path] [--force] [--dry-run]` | Import validated batches idempotently; approved text is protected |
 | `app:admin {email} [--name] [--password] [--telegram]` | Create/update a super administrator |
 | `content:schedule [--days=30] [--channel=] [--dry-run]` | Fill every channel's empty slots (runs hourly; idempotent) |
+| `images:generate-upcoming [--days=7] [--max=42] [--force]` | Daily run (03:00 Asia/Kabul when enabled): images for upcoming posts that have none |
+| `images:resume [--failed]` | Re-queue image tasks that waited for quota/budget (hourly) |
 
-The remaining commands from the specification (`images:*`, `publications:*`, `analytics:*`, `system:*`) arrive with
-their phases; see TASKS.md.
+The remaining commands from the specification (`publications:*`, `analytics:*`, `system:*`) arrive with their
+phases; see TASKS.md.
 
 ## Content tool
 
