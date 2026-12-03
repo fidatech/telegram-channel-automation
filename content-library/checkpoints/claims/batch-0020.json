@@ -1,0 +1,711 @@
+{
+ "batch": 20,
+ "first_number": 1851,
+ "last_number": 1950,
+ "size": 100,
+ "claimed_at": "2026-12-03T13:47:16Z",
+ "last_activity": "2026-12-03T13:47:16Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001851",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001852",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001853",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001854",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001855",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001856",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001857",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001858",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001859",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001860",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001861",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001862",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001863",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001864",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001865",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001866",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001867",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001868",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001869",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001870",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001871",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001872",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001873",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001874",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001875",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001876",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001877",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001878",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001879",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001880",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001881",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001882",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001883",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001884",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001885",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001886",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001887",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001888",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001889",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001890",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001891",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001892",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001893",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001894",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001895",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001896",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001897",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001898",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001899",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001900",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001901",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001902",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001903",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001904",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001905",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001906",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001907",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001908",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001909",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001910",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001911",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001912",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001913",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001914",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001915",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001916",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001917",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001918",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001919",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001920",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001921",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001922",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001923",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001924",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001925",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001926",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001927",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001928",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001929",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001930",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001931",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001932",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001933",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001934",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001935",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001936",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001937",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001938",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001939",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001940",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001941",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001942",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001943",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001944",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001945",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001946",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001947",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001948",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001949",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001950",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "short_fact",
+   "length": "short"
+  }
+ ]
+}
