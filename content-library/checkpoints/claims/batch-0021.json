@@ -1,0 +1,711 @@
+{
+ "batch": 21,
+ "first_number": 1951,
+ "last_number": 2050,
+ "size": 100,
+ "claimed_at": "2026-12-03T14:47:14Z",
+ "last_activity": "2026-12-03T14:47:14Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-001951",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001952",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001953",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001954",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001955",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001956",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001957",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001958",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001959",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001960",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001961",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001962",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001963",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001964",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001965",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001966",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001967",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001968",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001969",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001970",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001971",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001972",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001973",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001974",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001975",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001976",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001977",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-001978",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001979",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001980",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001981",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001982",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001983",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001984",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001985",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001986",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001987",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001988",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001989",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001990",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001991",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001992",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001993",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001994",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001995",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-001996",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-001997",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001998",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-001999",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002000",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002001",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002002",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002003",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002004",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002005",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002006",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002007",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002008",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002009",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002010",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002011",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002012",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002013",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002014",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002015",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002016",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002017",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002018",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002019",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002020",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002021",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002022",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002023",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002024",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002025",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002026",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002027",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002028",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002029",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002030",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002031",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002032",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002033",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002034",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002035",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002036",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002037",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002038",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002039",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002040",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002041",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002042",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002043",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002044",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002045",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002046",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002047",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002048",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002049",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002050",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "short_fact",
+   "length": "medium"
+  }
+ ]
+}
