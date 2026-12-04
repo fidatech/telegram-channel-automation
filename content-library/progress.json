@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 5150,
- "validated_topics": 5150,
+ "generated_topics": 5170,
+ "validated_topics": 5170,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 4850,
- "last_successful_batch": 52,
+ "remaining_topics": 4830,
+ "last_successful_batch": 53,
  "next_batch_number": 54,
  "next_content_number": 5251,
- "pashto_completed": 5150,
- "dari_completed": 5150,
- "image_prompts_completed": 5150,
- "claimed_batches_pending": [
-  53
- ],
+ "pashto_completed": 5170,
+ "dari_completed": 5170,
+ "image_prompts_completed": 5170,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 121,
@@ -128,7 +126,7 @@
    "target": 160
   },
   "relationship-psychology": {
-   "done": 121,
+   "done": 141,
    "target": 250
   },
   "toxic-relationship-patterns": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T22:46:47Z"
+ "updated_at": "2026-12-04T22:53:10Z"
 }
