@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 3550,
- "validated_topics": 3550,
+ "generated_topics": 3570,
+ "validated_topics": 3570,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6450,
- "last_successful_batch": 36,
+ "remaining_topics": 6430,
+ "last_successful_batch": 37,
  "next_batch_number": 38,
  "next_content_number": 3651,
- "pashto_completed": 3550,
- "dari_completed": 3550,
- "image_prompts_completed": 3550,
- "claimed_batches_pending": [
-  37
- ],
+ "pashto_completed": 3570,
+ "dari_completed": 3570,
+ "image_prompts_completed": 3570,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 81,
@@ -104,7 +102,7 @@
    "target": 160
   },
   "leadership-psychology": {
-   "done": 41,
+   "done": 61,
    "target": 160
   },
   "confidence": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T06:46:45Z"
+ "updated_at": "2026-12-04T06:52:39Z"
 }
