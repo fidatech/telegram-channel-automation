@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 4090,
- "validated_topics": 4090,
+ "generated_topics": 4110,
+ "validated_topics": 4110,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 5910,
+ "remaining_topics": 5890,
  "last_successful_batch": 42,
  "next_batch_number": 43,
  "next_content_number": 4151,
- "pashto_completed": 4090,
- "dari_completed": 4090,
- "image_prompts_completed": 4090,
+ "pashto_completed": 4110,
+ "dari_completed": 4110,
+ "image_prompts_completed": 4110,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -138,7 +138,7 @@
    "target": 250
   },
   "betrayal-and-trust": {
-   "done": 61,
+   "done": 81,
    "target": 160
   },
   "friendship-psychology": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T11:58:13Z"
+ "updated_at": "2026-12-04T12:02:55Z"
 }
