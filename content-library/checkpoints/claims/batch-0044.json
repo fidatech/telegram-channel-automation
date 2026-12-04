@@ -1,0 +1,711 @@
+{
+ "batch": 44,
+ "first_number": 4251,
+ "last_number": 4350,
+ "size": 100,
+ "claimed_at": "2026-12-04T13:46:48Z",
+ "last_activity": "2026-12-04T13:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004251",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004252",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004253",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004254",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004255",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004256",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004257",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004258",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004259",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004260",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004261",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004262",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004263",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004264",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004265",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004266",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004267",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004268",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004269",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004270",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004271",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004272",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004273",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004274",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004275",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004276",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004277",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004278",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004279",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004280",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004281",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004282",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004283",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004284",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004285",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004286",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004287",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004288",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004289",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004290",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004291",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004292",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004293",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004294",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004295",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004296",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004297",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004298",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004299",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004300",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004301",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004302",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004303",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004304",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004305",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004306",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004307",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004308",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004309",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004310",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004311",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004312",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004313",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004314",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004315",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004316",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004317",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004318",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004319",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004320",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004321",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004322",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004323",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004324",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004325",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004326",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004327",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004328",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004329",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004330",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004331",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004332",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004333",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004334",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004335",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004336",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004337",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004338",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004339",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004340",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004341",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004342",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004343",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004344",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004345",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004346",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004347",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004348",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004349",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004350",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "observation_list",
+   "length": "short"
+  }
+ ]
+}
