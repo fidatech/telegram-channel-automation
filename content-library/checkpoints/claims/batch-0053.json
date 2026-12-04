@@ -1,0 +1,711 @@
+{
+ "batch": 53,
+ "first_number": 5151,
+ "last_number": 5250,
+ "size": 100,
+ "claimed_at": "2026-12-04T22:46:47Z",
+ "last_activity": "2026-12-04T22:46:47Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005151",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005152",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005153",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005154",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005155",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005156",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005157",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005158",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005159",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005160",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005161",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005162",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005163",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005164",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005165",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005166",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005167",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005168",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005169",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005170",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005171",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005172",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005173",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005174",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005175",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005176",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005177",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005178",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005179",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005180",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005181",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005182",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005183",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005184",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005185",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005186",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005187",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005188",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005189",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005190",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005191",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005192",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005193",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005194",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005195",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005196",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005197",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005198",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005199",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005200",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005201",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005202",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005203",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005204",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005205",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005206",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005207",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005208",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005209",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005210",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005211",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005212",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005213",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005214",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005215",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005216",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005217",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005218",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005219",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005220",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005221",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005222",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005223",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005224",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005225",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005226",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005227",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005228",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005229",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005230",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005231",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005232",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005233",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005234",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005235",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005236",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005237",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005238",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005239",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005240",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005241",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005242",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005243",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005244",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005245",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005246",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005247",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005248",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005249",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005250",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "self_protection",
+   "length": "medium"
+  }
+ ]
+}
