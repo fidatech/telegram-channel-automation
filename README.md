@@ -1,7 +1,7 @@
 # Mind Studio
 
 AI-assisted multilingual content library and social-media automation platform. First brand: two psychology
-Telegram channels — **ورځنۍ ارواپوهنه** (Pashto) and **روان‌شناسی روزمره** (Dari), names final since 3 Dec 2026.
+Telegram channels — **ورځنۍ ارواپوهنه** (Pashto, [@arwapohana_af](https://t.me/arwapohana_af)) and **روان‌شناسی روزمره** (Dari, [@rawanshenasi_af](https://t.me/rawanshenasi_af)), published by @EverydayPsychologyPublisherBot.
 
 - **Admin panel:** https://automation.fida.af/admin
 - **Stack:** Laravel 13, PHP 8.3+, Filament 5 (Livewire, Alpine, Tailwind), MySQL/MariaDB, database or Redis queue.

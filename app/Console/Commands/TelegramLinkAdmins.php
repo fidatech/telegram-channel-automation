@@ -46,7 +46,7 @@ class TelegramLinkAdmins extends Command
                         $client->sendMessage((string) $msg['chat']['id'], '✅ '.e($user->name).' — you will receive Mind Studio alerts here.');
                         $this->info("Linked {$user->email} (@$username)");
                     } else {
-                        $client->sendMessage((string) $msg['chat']['id'], 'This bot publishes the channels «ورځنۍ ارواپوهنه» and «روان‌شناسی روزمره». 🧠');
+                        $client->sendMessage((string) $msg['chat']['id'], 'This bot publishes «ورځنۍ ارواپوهنه» @arwapohana_af and «روان‌شناسی روزمره» @rawanshenasi_af 🧠');
                     }
                 } catch (Throwable) {
                 }
