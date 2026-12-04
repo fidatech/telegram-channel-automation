@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 4530,
- "validated_topics": 4530,
+ "generated_topics": 4550,
+ "validated_topics": 4550,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 5470,
+ "remaining_topics": 5450,
  "last_successful_batch": 46,
  "next_batch_number": 47,
  "next_content_number": 4551,
- "pashto_completed": 4530,
- "dari_completed": 4530,
- "image_prompts_completed": 4530,
+ "pashto_completed": 4550,
+ "dari_completed": 4550,
+ "image_prompts_completed": 4550,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -34,7 +34,7 @@
    "target": 160
   },
   "narcissistic-traits": {
-   "done": 61,
+   "done": 81,
    "target": 160
   },
   "machiavellianism": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T16:11:59Z"
+ "updated_at": "2026-12-04T16:16:47Z"
 }
