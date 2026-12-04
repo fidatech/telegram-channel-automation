@@ -1,0 +1,711 @@
+{
+ "batch": 45,
+ "first_number": 4351,
+ "last_number": 4450,
+ "size": 100,
+ "claimed_at": "2026-12-04T14:46:41Z",
+ "last_activity": "2026-12-04T14:46:41Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004351",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004352",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004353",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004354",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004355",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004356",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004357",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004358",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004359",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004360",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004361",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004362",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004363",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004364",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004365",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004366",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004367",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004368",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004369",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004370",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004371",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004372",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004373",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004374",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004375",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004376",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004377",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004378",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004379",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004380",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004381",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004382",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004383",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004384",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004385",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004386",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004387",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004388",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004389",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004390",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004391",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004392",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004393",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004394",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004395",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004396",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004397",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004398",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004399",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004400",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004401",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004402",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004403",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004404",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004405",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004406",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004407",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004408",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004409",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004410",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004411",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004412",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004413",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004414",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004415",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004416",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004417",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004418",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004419",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004420",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004421",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004422",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004423",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004424",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004425",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004426",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004427",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004428",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004429",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004430",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004431",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004432",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004433",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004434",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004435",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004436",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004437",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004438",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004439",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004440",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004441",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004442",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004443",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004444",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004445",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004446",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004447",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004448",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004449",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004450",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "self_protection",
+   "length": "medium"
+  }
+ ]
+}
