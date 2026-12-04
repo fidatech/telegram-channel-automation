@@ -95,7 +95,8 @@ loans where a common Pashto word exists (ارواپوهنه, چلند, پرېک�
 singular («ته») for intimate advice, plural/polite («تاسو») for general lessons — be consistent within a post.
 
 **Terminology.** "Dark psychology" in Pashto is always **«توره ارواپوهنه»** (oblique: «تورې ارواپوهنې»), never
-«تیاره ارواپوهنه». «تیاره» stays only for literal darkness («په تیاره کې»). `content-library/plan/terms.json`
+«تیاره ارواپوهنه». This applies only to "dark psychology": keep «تیاره» everywhere else, e.g. «تیاره درېګونی»
+(Dark Triad), «تیاره ځانګړنې» (dark traits) and literal darkness («په تیاره کې»). `content-library/plan/terms.json`
 holds the required terms; `validate` applies them automatically — add new rules there when the owner corrects a term.
 
 **Dari.** Afghan Dari, not Iranian Farsi: «شریک ساختن» not «به اشتراک گذاشتن», «تشناب» not «دستشویی», «بسیار/زیاد»,
