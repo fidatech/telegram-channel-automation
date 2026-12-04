@@ -1,0 +1,711 @@
+{
+ "batch": 47,
+ "first_number": 4551,
+ "last_number": 4650,
+ "size": 100,
+ "claimed_at": "2026-12-04T16:46:55Z",
+ "last_activity": "2026-12-04T16:46:55Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004551",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004552",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004553",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004554",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004555",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004556",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004557",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004558",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004559",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004560",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004561",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004562",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004563",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004564",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004565",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004566",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004567",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004568",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004569",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004570",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004571",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004572",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004573",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004574",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004575",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004576",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004577",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004578",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004579",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004580",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004581",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004582",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004583",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004584",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004585",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004586",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004587",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004588",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004589",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004590",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004591",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004592",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004593",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004594",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004595",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004596",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004597",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004598",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004599",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004600",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004601",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004602",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004603",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004604",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004605",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004606",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004607",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004608",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004609",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004610",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004611",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004612",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004613",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004614",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004615",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004616",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004617",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004618",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004619",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004620",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004621",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004622",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004623",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004624",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004625",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004626",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004627",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004628",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004629",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004630",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004631",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004632",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004633",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004634",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004635",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004636",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004637",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004638",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004639",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004640",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004641",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004642",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004643",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004644",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004645",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004646",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004647",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004648",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004649",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004650",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "explanation",
+   "length": "micro"
+  }
+ ]
+}
