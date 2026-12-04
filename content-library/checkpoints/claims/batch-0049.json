@@ -1,0 +1,711 @@
+{
+ "batch": 49,
+ "first_number": 4751,
+ "last_number": 4850,
+ "size": 100,
+ "claimed_at": "2026-12-04T18:46:42Z",
+ "last_activity": "2026-12-04T18:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004751",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004752",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004753",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004754",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004755",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004756",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004757",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004758",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004759",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004760",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004761",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004762",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004763",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004764",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004765",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004766",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004767",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004768",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004769",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004770",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004771",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004772",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004773",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004774",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004775",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004776",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004777",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004778",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004779",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004780",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004781",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004782",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004783",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004784",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004785",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004786",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004787",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004788",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004789",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004790",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004791",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004792",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004793",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004794",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004795",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004796",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004797",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004798",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004799",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004800",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004801",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004802",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004803",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004804",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004805",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004806",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004807",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004808",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004809",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004810",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004811",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004812",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004813",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004814",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004815",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004816",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004817",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004818",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004819",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004820",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004821",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004822",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004823",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004824",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004825",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004826",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004827",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004828",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004829",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004830",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004831",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004832",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004833",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004834",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004835",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004836",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004837",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004838",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004839",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004840",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004841",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004842",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004843",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004844",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004845",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004846",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004847",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004848",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004849",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004850",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "research_summary",
+   "length": "short"
+  }
+ ]
+}
