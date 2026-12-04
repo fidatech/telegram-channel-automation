@@ -1,0 +1,711 @@
+{
+ "batch": 48,
+ "first_number": 4651,
+ "last_number": 4750,
+ "size": 100,
+ "claimed_at": "2026-12-04T17:46:52Z",
+ "last_activity": "2026-12-04T17:46:52Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004651",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004652",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004653",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004654",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004655",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004656",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004657",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004658",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004659",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004660",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004661",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004662",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004663",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004664",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004665",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004666",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004667",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004668",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004669",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004670",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004671",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004672",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004673",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004674",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004675",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004676",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004677",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004678",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004679",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004680",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004681",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004682",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004683",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004684",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004685",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004686",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004687",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004688",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004689",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004690",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004691",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004692",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004693",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004694",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004695",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004696",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004697",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004698",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004699",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004700",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004701",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004702",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004703",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004704",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004705",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004706",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004707",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004708",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004709",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004710",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004711",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004712",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004713",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004714",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004715",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004716",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004717",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004718",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004719",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004720",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004721",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004722",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004723",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004724",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004725",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004726",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004727",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004728",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004729",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004730",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004731",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004732",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004733",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004734",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004735",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004736",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004737",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004738",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004739",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004740",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004741",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004742",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004743",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004744",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004745",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004746",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004747",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004748",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004749",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004750",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "self_protection",
+   "length": "short"
+  }
+ ]
+}
