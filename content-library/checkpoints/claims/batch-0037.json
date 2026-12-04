@@ -1,0 +1,711 @@
+{
+ "batch": 37,
+ "first_number": 3551,
+ "last_number": 3650,
+ "size": 100,
+ "claimed_at": "2026-12-04T06:46:44Z",
+ "last_activity": "2026-12-04T06:46:44Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003551",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003552",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003553",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003554",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003555",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003556",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003557",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003558",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003559",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003560",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003561",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003562",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003563",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003564",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003565",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003566",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003567",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003568",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003569",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003570",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003571",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003572",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003573",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003574",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003575",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003576",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003577",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003578",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003579",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003580",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003581",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003582",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003583",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003584",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003585",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003586",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003587",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003588",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003589",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003590",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003591",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003592",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003593",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003594",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003595",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003596",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003597",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003598",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003599",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003600",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003601",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003602",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003603",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003604",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003605",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003606",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003607",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003608",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003609",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003610",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003611",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003612",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003613",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003614",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003615",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003616",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003617",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003618",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003619",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003620",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003621",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003622",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003623",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003624",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003625",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003626",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003627",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003628",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003629",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003630",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003631",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003632",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003633",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003634",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003635",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003636",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003637",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003638",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003639",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003640",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003641",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003642",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003643",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003644",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003645",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003646",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003647",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003648",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003649",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003650",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "educational_lesson",
+   "length": "medium"
+  }
+ ]
+}
