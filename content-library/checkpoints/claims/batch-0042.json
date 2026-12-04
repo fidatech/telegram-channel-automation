@@ -1,0 +1,711 @@
+{
+ "batch": 42,
+ "first_number": 4051,
+ "last_number": 4150,
+ "size": 100,
+ "claimed_at": "2026-12-04T11:46:49Z",
+ "last_activity": "2026-12-04T11:46:49Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004051",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004052",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004053",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004054",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004055",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004056",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004057",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004058",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004059",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004060",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004061",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004062",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004063",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004064",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004065",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004066",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004067",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004068",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004069",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004070",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004071",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004072",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004073",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004074",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004075",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004076",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004077",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004078",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004079",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004080",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004081",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004082",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004083",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004084",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004085",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004086",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004087",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004088",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004089",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004090",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004091",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004092",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004093",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004094",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004095",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004096",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004097",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004098",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004099",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004100",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004101",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004102",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004103",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004104",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004105",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004106",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004107",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004108",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004109",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004110",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004111",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004112",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004113",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004114",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004115",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004116",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004117",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004118",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004119",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004120",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004121",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004122",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004123",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004124",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004125",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004126",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004127",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004128",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004129",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004130",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004131",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004132",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004133",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004134",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004135",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004136",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004137",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004138",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004139",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004140",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004141",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004142",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004143",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004144",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004145",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004146",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004147",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004148",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004149",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004150",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "communication_technique",
+   "length": "short"
+  }
+ ]
+}
