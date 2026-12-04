@@ -1,0 +1,711 @@
+{
+ "batch": 39,
+ "first_number": 3751,
+ "last_number": 3850,
+ "size": 100,
+ "claimed_at": "2026-12-04T08:46:43Z",
+ "last_activity": "2026-12-04T08:46:43Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003751",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003752",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003753",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003754",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003755",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003756",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003757",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003758",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003759",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003760",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003761",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003762",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003763",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003764",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003765",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003766",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003767",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003768",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003769",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003770",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003771",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003772",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003773",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003774",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003775",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003776",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003777",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003778",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003779",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003780",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003781",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003782",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003783",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003784",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003785",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003786",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003787",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003788",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003789",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003790",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003791",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003792",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003793",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003794",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003795",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003796",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003797",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003798",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003799",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003800",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003801",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003802",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003803",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003804",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003805",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003806",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003807",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003808",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003809",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003810",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003811",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003812",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003813",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003814",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003815",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003816",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003817",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003818",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003819",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003820",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003821",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003822",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003823",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003824",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003825",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003826",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003827",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003828",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003829",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003830",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003831",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003832",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003833",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003834",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003835",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003836",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003837",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003838",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003839",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003840",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003841",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003842",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003843",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003844",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003845",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003846",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003847",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003848",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003849",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003850",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "hypothetical",
+   "length": "detailed"
+  }
+ ]
+}
