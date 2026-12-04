@@ -1,0 +1,711 @@
+{
+ "batch": 34,
+ "first_number": 3251,
+ "last_number": 3350,
+ "size": 100,
+ "claimed_at": "2026-12-04T03:46:42Z",
+ "last_activity": "2026-12-04T03:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003251",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003252",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003253",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003254",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003255",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003256",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003257",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003258",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003259",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003260",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003261",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003262",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003263",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003264",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003265",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003266",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003267",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003268",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003269",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003270",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003271",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003272",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003273",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003274",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003275",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003276",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003277",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003278",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003279",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003280",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003281",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003282",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003283",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003284",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003285",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003286",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003287",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003288",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003289",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003290",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003291",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003292",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003293",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003294",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003295",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003296",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003297",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003298",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003299",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003300",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003301",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003302",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003303",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003304",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003305",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003306",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003307",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003308",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003309",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003310",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003311",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003312",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003313",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003314",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003315",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003316",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003317",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003318",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003319",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003320",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003321",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003322",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003323",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003324",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003325",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003326",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003327",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003328",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003329",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003330",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003331",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003332",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003333",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003334",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003335",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003336",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003337",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003338",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003339",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003340",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003341",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003342",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003343",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003344",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003345",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003346",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003347",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003348",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003349",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003350",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "communication_technique",
+   "length": "micro"
+  }
+ ]
+}
