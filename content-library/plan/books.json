@@ -188,6 +188,12 @@
    "match": "getting to yes"
   },
   {
+   "title": "Give and Take",
+   "author": "Adam Grant",
+   "tag": "Give_and_Take",
+   "match": "give and take"
+  },
+  {
    "title": "Good Habits, Bad Habits",
    "author": "Wendy Wood",
    "tag": "Good_Habits_Bad_Habits",
@@ -656,6 +662,12 @@
    "match": "the pomodoro technique"
   },
   {
+   "title": "The Power of a Positive No",
+   "author": "William Ury",
+   "tag": "Power_of_a_Positive_No",
+   "match": "the power of a positive no"
+  },
+  {
    "title": "The Power of Apology",
    "author": "Beverly Engel",
    "tag": "The_Power_of_Apology",
@@ -672,12 +684,6 @@
    "author": "Dacher Keltner",
    "tag": "The_Power_Paradox",
    "match": "the power paradox"
-  },
-  {
-   "title": "The Power of a Positive No",
-   "author": "William Ury",
-   "tag": "Power_of_a_Positive_No",
-   "match": "the power of a positive no"
   },
   {
    "title": "The Prince",
