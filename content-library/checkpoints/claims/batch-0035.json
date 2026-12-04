@@ -1,0 +1,711 @@
+{
+ "batch": 35,
+ "first_number": 3351,
+ "last_number": 3450,
+ "size": 100,
+ "claimed_at": "2026-12-04T04:46:35Z",
+ "last_activity": "2026-12-04T04:46:35Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003351",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003352",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003353",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003354",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003355",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003356",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003357",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003358",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003359",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003360",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003361",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003362",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003363",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003364",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003365",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003366",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003367",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003368",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003369",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003370",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003371",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003372",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003373",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003374",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003375",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003376",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003377",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003378",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003379",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003380",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003381",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003382",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003383",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003384",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003385",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003386",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003387",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003388",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003389",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003390",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003391",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003392",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003393",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003394",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003395",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003396",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003397",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003398",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003399",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003400",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003401",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003402",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003403",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003404",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003405",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003406",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003407",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003408",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003409",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003410",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003411",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003412",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003413",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003414",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003415",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003416",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003417",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003418",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003419",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003420",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003421",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003422",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003423",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003424",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003425",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003426",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003427",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003428",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003429",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003430",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003431",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003432",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003433",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003434",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003435",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003436",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003437",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003438",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003439",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003440",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003441",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003442",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003443",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003444",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003445",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003446",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003447",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003448",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003449",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003450",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "myth_fact",
+   "length": "short"
+  }
+ ]
+}
