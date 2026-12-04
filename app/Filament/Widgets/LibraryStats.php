@@ -50,8 +50,8 @@ class LibraryStats extends StatsOverviewWidget
                 ->description(number_format($images).' topics have an approved image'),
             Stat::make('Approved inventory', number_format($approvedBoth))
                 ->description('≈ '.number_format(intdiv($approvedBoth, $perDay)).' days at '.$perDay.'/day'),
-            Stat::make('Active channels', Channel::where('is_active', true)->where('is_paused', false)->count().' / '.Channel::count())
-                ->description('Telegram publishing arrives in Phase 5'),
+            Stat::make('Active channels', Channel::where('is_active', true)->where('is_paused', false)->whereNotNull('verified_at')->count().' / '.Channel::count())
+                ->description(\App\Models\Publication::where('status', 'published')->where('published_at', '>=', now()->subDay())->count().' posts published in the last 24 h'),
         ];
     }
 

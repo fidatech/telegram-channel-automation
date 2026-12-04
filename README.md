@@ -43,8 +43,10 @@ php artisan serve                                   # http://127.0.0.1:8000/admi
 | `content:schedule [--days=30] [--channel=] [--dry-run]` | Fill every channel's empty slots (runs hourly; idempotent) |
 | `images:generate-upcoming [--days=7] [--max=42] [--force]` | Daily run (03:00 Asia/Kabul when enabled): images for upcoming posts that have none |
 | `images:resume [--failed]` | Re-queue image tasks that waited for quota/budget (hourly) |
+| `content:publish-due` | Every minute: send due posts, mark missed ones, flag interrupted sends |
+| `telegram:link-admins` | Every 5 minutes: link admins who pressed Start in the bot (for alerts) |
 
-The remaining commands from the specification (`publications:*`, `analytics:*`, `system:*`) arrive with their
+The remaining commands from the specification (`analytics:*`, `system:*`) arrive with their
 phases; see TASKS.md.
 
 ## Content tool

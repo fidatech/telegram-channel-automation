@@ -7,6 +7,9 @@ use App\Enums\PublicationStatus;
 use App\Filament\Concerns\GuardedByPermission;
 use App\Filament\Resources\ContentItems\ContentItemResource;
 use App\Filament\Support\ImageGenerationForm;
+use App\Jobs\PublishTelegramPostJob;
+use App\Services\Publishing\PublicationGate;
+use App\Services\Publishing\TelegramPublisher;
 use App\Filament\Resources\Publications\Pages\ListPublications;
 use App\Models\AuditLog;
 use App\Models\Category;
@@ -116,7 +119,9 @@ class PublicationResource extends Resource
                     ->color(fn ($state) => $state?->color() ?? 'gray'),
                 TextColumn::make('status')->label('Publication')->badge()
                     ->formatStateUsing(fn (PublicationStatus $state) => $state->label())
-                    ->color(fn (PublicationStatus $state) => $state->color()),
+                    ->color(fn (PublicationStatus $state) => $state->color())
+                    ->description(fn (Publication $record) => $record->hold_reason ?? ($record->status === PublicationStatus::Failed || $record->status === PublicationStatus::Uncertain ? str($record->last_error)->limit(80) : null))
+                    ->url(fn (Publication $record) => $record->telegramUrl(), shouldOpenInNewTab: true),
                 TextColumn::make('provider')->label('AI provider')->toggleable(isToggledHiddenByDefault: true)
                     ->state(fn (Publication $record) => $record->contentItem?->baseImage?->provider?->name ?? $record->contentItem?->baseImage?->source)
                     ->placeholder('—'),
@@ -161,6 +166,61 @@ class PublicationResource extends Resource
                     ->modalWidth('5xl')->modalSubmitAction(false)->modalCancelActionLabel('Close')
                     ->schema(fn (Publication $record) => ContentItemResource::previewSchema($record->contentItem)),
                 ActionGroup::make([
+                    Action::make('publishNow')->label('Publish now')->icon(Heroicon::OutlinedPaperAirplane)->color('success')
+                        ->visible(fn (Publication $record) => in_array($record->status, [PublicationStatus::Scheduled, PublicationStatus::Held, PublicationStatus::Failed], true) && auth()->user()->can('publishing.manage'))
+                        ->requiresConfirmation()
+                        ->modalDescription(fn (Publication $record) => self::readiness($record))
+                        ->action(function (Publication $record) {
+                            if ($record->status === PublicationStatus::Failed) {
+                                $record->update(['status' => PublicationStatus::Scheduled, 'attempts' => 0]);
+                            }
+                            PublishTelegramPostJob::dispatchSync($record->id, true);
+                            $record->refresh();
+                            $record->status === PublicationStatus::Published
+                                ? Notification::make()->title('Published')->success()->actions([Action::make('open')->label('Open in Telegram')->url($record->telegramUrl(), shouldOpenInNewTab: true)])->send()
+                                : Notification::make()->title('Not published: '.$record->status->label())->body($record->hold_reason ?? $record->last_error)->warning()->persistent()->send();
+                        }),
+                    Action::make('markPublished')->label('It was published')->icon(Heroicon::OutlinedCheck)
+                        ->visible(fn (Publication $record) => $record->status === PublicationStatus::Uncertain && auth()->user()->can('publishing.manage'))
+                        ->modalDescription('Use this when the post did appear in the channel. Paste its link (right-click the post → Copy link).')
+                        ->schema([TextInput::make('link')->label('Post link')->placeholder('https://t.me/channel/123')->required()->regex('#/(\d+)/?$#')])
+                        ->action(function (Publication $record, array $data) {
+                            preg_match('#/(\d+)/?$#', $data['link'], $m);
+                            $record->update(['status' => PublicationStatus::Published, 'external_id' => $m[1], 'published_at' => $record->publishing_started_at ?? now(), 'last_error' => null]);
+                            AuditLog::record('publication.marked_published', $record, ['link' => $data['link']]);
+                            Notification::make()->title('Marked as published')->success()->send();
+                        }),
+                    Action::make('sendAgain')->label('It was not published — send again')->icon(Heroicon::OutlinedArrowPath)
+                        ->visible(fn (Publication $record) => $record->status === PublicationStatus::Uncertain && auth()->user()->can('publishing.manage'))
+                        ->requiresConfirmation()->modalDescription('Only use this after checking the channel: if the post is there, it would appear twice.')
+                        ->action(function (Publication $record) {
+                            $record->update(['status' => PublicationStatus::Scheduled, 'attempts' => 0]);
+                            AuditLog::record('publication.resend_after_uncertain', $record);
+                            PublishTelegramPostJob::dispatchSync($record->id, true);
+                            Notification::make()->title('Status: '.$record->fresh()->status->label())->send();
+                        }),
+                    Action::make('updateOnTelegram')->label('Update on Telegram')->icon(Heroicon::OutlinedPencil)
+                        ->visible(fn (Publication $record) => $record->status === PublicationStatus::Published && auth()->user()->can('publishing.manage'))
+                        ->requiresConfirmation()->modalDescription('Replaces the text of the published post with the current text of this post.')
+                        ->action(function (Publication $record) {
+                            try {
+                                app(TelegramPublisher::class)->edit($record);
+                                Notification::make()->title('Updated on Telegram')->success()->send();
+                            } catch (Throwable $e) {
+                                Notification::make()->title('Not updated')->body($e->getMessage())->danger()->send();
+                            }
+                        }),
+                    Action::make('deleteFromTelegram')->label('Delete from Telegram')->icon(Heroicon::OutlinedTrash)->color('danger')
+                        ->visible(fn (Publication $record) => $record->status === PublicationStatus::Published && auth()->user()->can('publishing.manage'))
+                        ->requiresConfirmation()->modalDescription('Deletes the message from the channel (Telegram allows this for 48 hours after posting).')
+                        ->action(function (Publication $record) {
+                            try {
+                                app(TelegramPublisher::class)->delete($record);
+                                Notification::make()->title('Deleted from the channel')->success()->send();
+                            } catch (Throwable $e) {
+                                Notification::make()->title('Not deleted')->body($e->getMessage())->danger()->send();
+                            }
+                        }),
                     Action::make('edit')->label('Edit post')->icon(Heroicon::OutlinedPencilSquare)
                         ->url(fn (Publication $record) => ContentItemResource::getUrl('edit', ['record' => $record->content_item_id])),
                     Action::make('generate')
@@ -232,6 +292,18 @@ class PublicationResource extends Resource
             ])
             ->checkIfRecordIsSelectableUsing(fn () => true)
             ->selectCurrentPageOnly();
+    }
+
+    /** Plain-language readiness check shown before "Publish now". */
+    public static function readiness(Publication $record): string
+    {
+        [$decision, $detail] = app(PublicationGate::class)->check($record, true);
+
+        return match ($decision) {
+            'send' => $detail ? 'Ready: text approved, image approved. It will be posted right away.' : 'Ready: it will be posted as text only (this channel allows posts without an image).',
+            'reschedule' => 'No approved image: the channel is set to move such posts by one day.',
+            default => 'Not ready: '.$detail.'. Fix this first.',
+        };
     }
 
     public static function editPromptAction(): Action

@@ -17,6 +17,8 @@ class Publication extends Model
         return [
             'scheduled_at' => 'datetime',
             'published_at' => 'datetime',
+            'publishing_started_at' => 'datetime',
+            'edited_at' => 'datetime',
             'status' => PublicationStatus::class,
         ];
     }
@@ -39,6 +41,14 @@ class Publication extends Model
     public function translation(): BelongsTo
     {
         return $this->belongsTo(ContentTranslation::class, 'content_translation_id');
+    }
+
+    /** Public link to the post, when the channel has a username. */
+    public function telegramUrl(): ?string
+    {
+        $handle = ltrim((string) $this->channel?->handle, '@');
+
+        return $this->external_id && $handle ? "https://t.me/$handle/{$this->external_id}" : null;
     }
 
     public function attemptsLog(): HasMany

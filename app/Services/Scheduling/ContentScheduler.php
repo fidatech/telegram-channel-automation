@@ -195,7 +195,7 @@ class ContentScheduler
             ->whereIn('status', $allowed)
             ->whereHas('translations', fn ($t) => $t->where('language_id', $channel->language_id)->whereIn('status', $allowed))
             ->whereDoesntHave('publications', fn ($p) => $p->where('channel_id', $channel->id)
-                ->where('status', '!=', PublicationStatus::Cancelled->value))
+                ->whereNotIn('status', [PublicationStatus::Cancelled->value, PublicationStatus::Missed->value]))
             ->with(['translations' => fn ($t) => $t->where('language_id', $channel->language_id)]);
     }
 }

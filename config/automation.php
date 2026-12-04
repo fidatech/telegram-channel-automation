@@ -29,6 +29,8 @@ return [
         'telegram_caption_limit' => 1024,
         'telegram_message_limit' => 4096,
         'min_minutes_between_posts' => 60,
+        'publishing_paused' => false,                  // pause every channel (no posts go out; nothing is lost)
+        'publish_grace_minutes' => 30,                 // a post more than this late (e.g. after downtime) is not sent; its topic returns to the library
         'admin_telegram_usernames' => ['mastaankhan'],
         'notification_email' => 'coderxboy@gmail.com',
     ],

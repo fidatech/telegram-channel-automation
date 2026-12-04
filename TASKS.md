@@ -35,7 +35,9 @@
 - [x] Daily 03:00 run (`images:generate-upcoming`), hourly `images:resume`; media library (grid, approve, restore, ZIP)
 
 ## Next
-- [ ] Phase 5: Telegram publishing (jobs, outbox, readiness gate, missing-image policy, reconciliation, alerts)
+- [x] Phase 5: Telegram publishing (readiness gate, exactly-once claim, photo/preview/text, retries, uncertain
+      reconciliation, missed after downtime, edit/delete, pause, test message, admin alerts in Telegram)
+- [ ] Phase 6: subscriber analytics, reports, experiments
 - [ ] Phase 4b: branded Pashto/Dari image variants with correct Arabic-script shaping
 - [ ] Live test of Cloudflare Workers AI once the account is added
 - [ ] Native-speaker review queue per language

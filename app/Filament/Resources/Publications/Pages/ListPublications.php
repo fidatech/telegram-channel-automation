@@ -6,6 +6,8 @@ use App\Filament\Pages\ImportImages;
 use App\Filament\Resources\Publications\PublicationResource;
 use App\Filament\Resources\Publications\Widgets\ScheduledPostsStats;
 use App\Filament\Support\ImageGenerationForm;
+use App\Models\AuditLog;
+use App\Models\Setting;
 use App\Services\Media\PromptExporter;
 use App\Services\Scheduling\UpcomingSelector;
 use Filament\Actions\Action;
@@ -46,6 +48,18 @@ class ListPublications extends ListRecords
         );
 
         return [
+            Action::make('pauseAll')
+                ->label(fn () => Setting::get('publishing_paused', false) ? 'Resume publishing' : 'Pause all publishing')
+                ->icon(fn () => Setting::get('publishing_paused', false) ? Heroicon::OutlinedPlay : Heroicon::OutlinedPause)
+                ->color(fn () => Setting::get('publishing_paused', false) ? 'success' : 'warning')
+                ->visible(fn () => auth()->user()->can('publishing.manage'))
+                ->requiresConfirmation()
+                ->action(function () {
+                    $paused = ! Setting::get('publishing_paused', false);
+                    Setting::put('publishing_paused', $paused, 'publishing');
+                    AuditLog::record('publishing.'.($paused ? 'paused' : 'resumed'));
+                    Notification::make()->title($paused ? 'Publishing paused on every channel' : 'Publishing resumed')->success()->send();
+                }),
             Action::make('generateImages')->label('Generate images')->icon(Heroicon::OutlinedSparkles)
                 ->visible(fn () => auth()->user()->can('media.manage'))
                 ->modalWidth('2xl')

@@ -11,6 +11,7 @@ enum PublicationStatus: string
     case Uncertain = 'uncertain';
     case Failed = 'failed';
     case Cancelled = 'cancelled';
+    case Missed = 'missed';
 
     public function label(): string
     {
@@ -23,7 +24,7 @@ enum PublicationStatus: string
             self::Published => 'success',
             self::Failed => 'danger',
             self::Uncertain, self::Held => 'warning',
-            self::Cancelled => 'gray',
+            self::Cancelled, self::Missed => 'gray',
             default => 'info',
         };
     }

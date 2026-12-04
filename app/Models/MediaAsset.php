@@ -15,7 +15,7 @@ class MediaAsset extends Model
 
     protected function casts(): array
     {
-        return ['approved_at' => 'datetime', 'cost' => 'decimal:4'];
+        return ['approved_at' => 'datetime', 'cost' => 'decimal:4', 'telegram_file_ids' => 'array'];
     }
 
     public function contentItem(): BelongsTo

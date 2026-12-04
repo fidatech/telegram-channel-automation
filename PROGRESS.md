@@ -10,10 +10,13 @@ _Updated 3 December 2026._
 | Logo | ✅ `public/brand/` — mark, avatar, Pashto and Dari cards. |
 | Phase 3 — scheduling | ✅ Scheduler, Scheduled Posts page, calendar, image upload, prompt export, ZIP image import. 30 tests pass. |
 | Phase 4 — image engine | ✅ Built; 45 tests pass; tested in the browser with the offline test provider. Real providers are tested with mocked APIs only until a key is added. |
-| Phase 5 — Telegram publishing | Next. |
+| Deployment | ✅ Live at https://automation.fida.af since 4 Dec 2026 (3,890 posts imported, 366 scheduled). |
+| Phase 5 — Telegram publishing | ✅ Built; 54 tests pass (Telegram simulated). First real post after approving content. |
+| Phase 6 — growth analytics | Next. |
 
 ## Known limitations
-- Publishing and analytics are not built yet (Phases 5–6); channels stay inactive until then.
+- Analytics are not built yet (Phase 6).
+- Only **approved** posts are published; everything imported starts as "waiting for review".
 - No real image API has been called yet: adapters follow each provider's documented API and are tested against mocked responses. Use the provider's **Test** button after adding a key.
 - Branded Pashto/Dari text on images is not built yet (Phase 4b).
 - The calendar is filled with posts still waiting for review (setting "Schedule posts still waiting for review"), so reviewers can work in publishing order; only approved posts will ever be published.

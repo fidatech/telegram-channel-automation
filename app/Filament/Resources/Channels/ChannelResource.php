@@ -103,6 +103,19 @@ class ChannelResource extends Resource
                         Notification::make()->title('Verification failed')->body($e->getMessage())->danger()->send();
                     }
                 }),
+            Action::make('testMessage')->label('Test message')->icon(Heroicon::OutlinedChatBubbleLeftEllipsis)
+                ->visible(fn (Channel $record) => $record->platform === 'telegram' && $record->verified_at && $record->bot)
+                ->requiresConfirmation()
+                ->modalDescription('Posts a short visible test message in the channel. You can delete it in Telegram afterwards.')
+                ->action(function (Channel $record) {
+                    try {
+                        $r = (new TelegramClient($record->bot->token))->sendMessage($record->external_id, '🧪 Test — Mind Studio is connected. This message can be deleted.', ['disable_notification' => true]);
+                        AuditLog::record('telegram.test_message', $record, ['message_id' => $r['message_id'] ?? null]);
+                        Notification::make()->title('Test message sent')->success()->send();
+                    } catch (Throwable $e) {
+                        Notification::make()->title('Not sent')->body($e->getMessage())->danger()->send();
+                    }
+                }),
             EditAction::make(),
         ]);
     }
