@@ -1,10 +1,8 @@
 # Batch 44 validation
 
-- Items in file: 70 (claimed 100)
-- Accepted: 70
+- Items in file: 80 (claimed 100)
+- Accepted: 80
 - Rejected: 0
-- Not written yet: 30 (DP-004321…DP-004350)
+- Not written yet: 20 (DP-004331…DP-004350)
 - Unreadable lines: 0
 
-## DP-004316
-- ⚠️ pashto: 1046 characters, over the 1024-character photo caption
