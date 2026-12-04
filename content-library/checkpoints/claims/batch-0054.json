@@ -1,0 +1,711 @@
+{
+ "batch": 54,
+ "first_number": 5251,
+ "last_number": 5350,
+ "size": 100,
+ "claimed_at": "2026-12-04T23:46:44Z",
+ "last_activity": "2026-12-04T23:46:44Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005251",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005252",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005253",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005254",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005255",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005256",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005257",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005258",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005259",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005260",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005261",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005262",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005263",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005264",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005265",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005266",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005267",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005268",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005269",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005270",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005271",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005272",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005273",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005274",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005275",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005276",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005277",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005278",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005279",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005280",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005281",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005282",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005283",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005284",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005285",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005286",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005287",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005288",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005289",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005290",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005291",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005292",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005293",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005294",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005295",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005296",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005297",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005298",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005299",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005300",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005301",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005302",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005303",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005304",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005305",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005306",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005307",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005308",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005309",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005310",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005311",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005312",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005313",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005314",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005315",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005316",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005317",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005318",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005319",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005320",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005321",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005322",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005323",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005324",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005325",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005326",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005327",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005328",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005329",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005330",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005331",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005332",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005333",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005334",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005335",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005336",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005337",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005338",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005339",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005340",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005341",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005342",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005343",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005344",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005345",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005346",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005347",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005348",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005349",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005350",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "explanation",
+   "length": "short"
+  }
+ ]
+}
