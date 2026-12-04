@@ -1,0 +1,711 @@
+{
+ "batch": 43,
+ "first_number": 4151,
+ "last_number": 4250,
+ "size": 100,
+ "claimed_at": "2026-12-04T12:46:55Z",
+ "last_activity": "2026-12-04T12:46:55Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004151",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004152",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004153",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004154",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004155",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004156",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004157",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004158",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004159",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004160",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004161",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004162",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004163",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004164",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004165",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004166",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004167",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004168",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004169",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004170",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004171",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004172",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004173",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004174",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004175",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004176",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004177",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004178",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004179",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004180",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004181",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004182",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004183",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004184",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004185",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004186",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004187",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004188",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004189",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004190",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004191",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004192",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004193",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004194",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004195",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004196",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004197",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004198",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004199",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004200",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004201",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004202",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004203",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004204",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004205",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004206",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004207",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004208",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004209",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004210",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004211",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004212",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004213",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004214",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004215",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004216",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004217",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004218",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004219",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004220",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004221",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004222",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004223",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004224",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004225",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004226",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004227",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004228",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004229",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004230",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004231",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004232",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004233",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004234",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004235",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004236",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004237",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004238",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004239",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004240",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004241",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004242",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004243",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004244",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004245",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004246",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004247",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004248",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004249",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004250",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "warning",
+   "length": "micro"
+  }
+ ]
+}
