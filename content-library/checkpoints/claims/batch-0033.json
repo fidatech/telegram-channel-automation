@@ -1,0 +1,711 @@
+{
+ "batch": 33,
+ "first_number": 3151,
+ "last_number": 3250,
+ "size": 100,
+ "claimed_at": "2026-12-04T02:46:35Z",
+ "last_activity": "2026-12-04T02:46:35Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003151",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003152",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003153",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003154",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003155",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003156",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003157",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003158",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003159",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003160",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003161",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003162",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003163",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003164",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003165",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003166",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003167",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003168",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003169",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003170",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003171",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003172",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003173",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003174",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003175",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003176",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003177",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003178",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003179",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003180",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003181",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003182",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003183",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003184",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003185",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003186",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003187",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003188",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003189",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003190",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003191",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003192",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003193",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003194",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003195",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003196",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003197",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003198",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003199",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003200",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003201",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003202",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003203",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003204",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003205",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003206",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003207",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003208",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003209",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003210",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003211",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003212",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003213",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003214",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003215",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003216",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003217",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003218",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003219",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003220",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003221",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003222",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003223",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003224",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003225",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003226",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003227",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003228",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003229",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003230",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003231",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003232",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003233",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003234",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003235",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003236",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003237",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003238",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003239",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003240",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003241",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003242",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003243",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003244",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003245",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003246",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003247",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003248",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003249",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003250",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "practical_lesson",
+   "length": "micro"
+  }
+ ]
+}
