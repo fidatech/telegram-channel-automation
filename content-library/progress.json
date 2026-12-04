@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 4910,
- "validated_topics": 4910,
+ "generated_topics": 4930,
+ "validated_topics": 4930,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 5090,
+ "remaining_topics": 5070,
  "last_successful_batch": 50,
  "next_batch_number": 51,
  "next_content_number": 4951,
- "pashto_completed": 4910,
- "dari_completed": 4910,
- "image_prompts_completed": 4910,
+ "pashto_completed": 4930,
+ "dari_completed": 4930,
+ "image_prompts_completed": 4930,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -50,7 +50,7 @@
    "target": 160
   },
   "psychological-self-defence": {
-   "done": 101,
+   "done": 121,
    "target": 250
   },
   "emotional-intelligence": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T20:04:37Z"
+ "updated_at": "2026-12-04T20:12:34Z"
 }
