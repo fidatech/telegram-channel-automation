@@ -1,0 +1,711 @@
+{
+ "batch": 36,
+ "first_number": 3451,
+ "last_number": 3550,
+ "size": 100,
+ "claimed_at": "2026-12-04T05:46:48Z",
+ "last_activity": "2026-12-04T05:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003451",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003452",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003453",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003454",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003455",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003456",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003457",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003458",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003459",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003460",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003461",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003462",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003463",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003464",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003465",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003466",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003467",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003468",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003469",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003470",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003471",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003472",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003473",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003474",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003475",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003476",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003477",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003478",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003479",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003480",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003481",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003482",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003483",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003484",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003485",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003486",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003487",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003488",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003489",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003490",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003491",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003492",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003493",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003494",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003495",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003496",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003497",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003498",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003499",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003500",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003501",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003502",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003503",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003504",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003505",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003506",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003507",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003508",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003509",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003510",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003511",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003512",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003513",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003514",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003515",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003516",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003517",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003518",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003519",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003520",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003521",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003522",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003523",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003524",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003525",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003526",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003527",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003528",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003529",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003530",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003531",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003532",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003533",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003534",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003535",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003536",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003537",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003538",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003539",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003540",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003541",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003542",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003543",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003544",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003545",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003546",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003547",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003548",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003549",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003550",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  }
+ ]
+}
