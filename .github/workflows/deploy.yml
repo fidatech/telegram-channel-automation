@@ -112,6 +112,10 @@ jobs:
       - name: Content only — upload and import
         if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only == 'true'
         run: |
+          if ! $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME\" && test -f '$D_PATH/artisan' && test -f '$D_PATH/.env'"; then
+            echo "::warning::The app is not installed on the server yet. Run the deploy workflow by hand (Actions → deploy → Run workflow) or push a code change for the first full deploy."
+            exit 0
+          fi
           tar czf /tmp/content.tgz content-library/plan content-library/validated content-library/progress.json
           $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME\" && cd '$D_PATH' && test -f artisan && test -f .env && tar xzf - && $D_PHP artisan content:import" < /tmp/content.tgz
 
