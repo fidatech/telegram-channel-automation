@@ -1,0 +1,711 @@
+{
+ "batch": 41,
+ "first_number": 3951,
+ "last_number": 4050,
+ "size": 100,
+ "claimed_at": "2026-12-04T10:46:42Z",
+ "last_activity": "2026-12-04T10:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003951",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003952",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003953",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003954",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003955",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003956",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003957",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003958",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003959",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003960",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003961",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003962",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003963",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003964",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003965",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003966",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003967",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003968",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003969",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003970",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003971",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003972",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003973",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003974",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003975",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003976",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003977",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003978",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003979",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003980",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003981",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003982",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003983",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003984",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003985",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003986",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003987",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003988",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003989",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003990",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003991",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003992",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003993",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003994",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003995",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003996",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003997",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003998",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003999",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004000",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004001",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004002",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004003",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004004",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004005",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004006",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004007",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004008",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004009",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004010",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004011",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004012",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004013",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004014",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004015",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004016",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004017",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004018",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004019",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004020",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004021",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004022",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004023",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004024",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004025",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004026",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004027",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004028",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004029",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004030",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004031",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004032",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004033",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004034",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004035",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004036",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004037",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004038",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004039",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004040",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004041",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004042",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004043",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004044",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004045",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004046",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004047",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004048",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004049",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004050",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "educational_lesson",
+   "length": "micro"
+  }
+ ]
+}
