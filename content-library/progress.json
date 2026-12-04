@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 5210,
- "validated_topics": 5210,
+ "generated_topics": 5230,
+ "validated_topics": 5230,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 4790,
+ "remaining_topics": 4770,
  "last_successful_batch": 53,
  "next_batch_number": 54,
  "next_content_number": 5251,
- "pashto_completed": 5210,
- "dari_completed": 5210,
- "image_prompts_completed": 5210,
+ "pashto_completed": 5230,
+ "dari_completed": 5230,
+ "image_prompts_completed": 5230,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -54,7 +54,7 @@
    "target": 250
   },
   "emotional-intelligence": {
-   "done": 121,
+   "done": 141,
    "target": 250
   },
   "cognitive-biases": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T23:03:56Z"
+ "updated_at": "2026-12-04T23:09:56Z"
 }
