@@ -1,0 +1,711 @@
+{
+ "batch": 40,
+ "first_number": 3851,
+ "last_number": 3950,
+ "size": 100,
+ "claimed_at": "2026-12-04T09:46:50Z",
+ "last_activity": "2026-12-04T09:46:50Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003851",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003852",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003853",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003854",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003855",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003856",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003857",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003858",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003859",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003860",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003861",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003862",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003863",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003864",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003865",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003866",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003867",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003868",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003869",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003870",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003871",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003872",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003873",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003874",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003875",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003876",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003877",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003878",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003879",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003880",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003881",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003882",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003883",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003884",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003885",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003886",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003887",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003888",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003889",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003890",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003891",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003892",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003893",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003894",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003895",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003896",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003897",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003898",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003899",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003900",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003901",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003902",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003903",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003904",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003905",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003906",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003907",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003908",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003909",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003910",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003911",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003912",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003913",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003914",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003915",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003916",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003917",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003918",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003919",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003920",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003921",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003922",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003923",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003924",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003925",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003926",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003927",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003928",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003929",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003930",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003931",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003932",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003933",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003934",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003935",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003936",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003937",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003938",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003939",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003940",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003941",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003942",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003943",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003944",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003945",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003946",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003947",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003948",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003949",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003950",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "short_fact",
+   "length": "short"
+  }
+ ]
+}
