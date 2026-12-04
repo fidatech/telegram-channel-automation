@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 3150,
- "validated_topics": 3150,
+ "generated_topics": 3170,
+ "validated_topics": 3170,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6850,
- "last_successful_batch": 32,
+ "remaining_topics": 6830,
+ "last_successful_batch": 33,
  "next_batch_number": 34,
  "next_content_number": 3251,
- "pashto_completed": 3150,
- "dari_completed": 3150,
- "image_prompts_completed": 3150,
- "claimed_batches_pending": [
-  33
- ],
+ "pashto_completed": 3170,
+ "dari_completed": 3170,
+ "image_prompts_completed": 3170,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 81,
@@ -124,7 +122,7 @@
    "target": 160
   },
   "critical-thinking": {
-   "done": 41,
+   "done": 61,
    "target": 160
   },
   "relationship-psychology": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T02:46:36Z"
+ "updated_at": "2026-12-04T02:54:38Z"
 }
