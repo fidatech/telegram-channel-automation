@@ -8,6 +8,7 @@ use App\Filament\Resources\Channels\RelationManagers\SlotsRelationManager;
 use App\Models\AuditLog;
 use App\Models\Brand;
 use App\Models\Channel;
+use App\Models\TelegramBot;
 use App\Services\Telegram\TelegramClient;
 use BackedEnum;
 use Filament\Actions\Action;
@@ -85,7 +86,15 @@ class ChannelResource extends Resource
                 ->visible(fn (Channel $record) => $record->platform === 'telegram')
                 ->action(function (Channel $channel) {
                     try {
-                        throw_unless($channel->bot, \RuntimeException::class, 'Choose a bot for this channel first.');
+                        if (! $channel->bot) {
+                            // One active bot is the normal setup: use it instead of making the admin pick it on every channel.
+                            $bots = TelegramBot::where('is_active', true)->get();
+                            throw_unless($bots->count() === 1, \RuntimeException::class, $bots->isEmpty()
+                                ? 'Add the bot first: Publishing → Telegram bots → New, paste the token from @BotFather, then press Test.'
+                                : 'Several bots exist: edit this channel and choose its bot.');
+                            $channel->update(['telegram_bot_id' => $bots->first()->id]);
+                            $channel->load('bot');
+                        }
                         throw_unless($channel->handle || $channel->external_id, \RuntimeException::class, 'Enter the channel @username or chat ID first.');
                         $chat = $channel->external_id ?: '@'.ltrim($channel->handle, '@');
                         $info = (new TelegramClient($channel->bot->token))->verifyChannel($chat);
