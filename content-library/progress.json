@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 3630,
- "validated_topics": 3630,
+ "generated_topics": 3650,
+ "validated_topics": 3650,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6370,
+ "remaining_topics": 6350,
  "last_successful_batch": 37,
  "next_batch_number": 38,
  "next_content_number": 3651,
- "pashto_completed": 3630,
- "dari_completed": 3630,
- "image_prompts_completed": 3630,
+ "pashto_completed": 3650,
+ "dari_completed": 3650,
+ "image_prompts_completed": 3650,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -90,7 +90,7 @@
    "target": 160
   },
   "influence-and-persuasion": {
-   "done": 81,
+   "done": 101,
    "target": 250
   },
   "ethical-negotiation": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T07:10:11Z"
+ "updated_at": "2026-12-04T07:16:25Z"
 }
