@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 3030,
- "validated_topics": 3030,
+ "generated_topics": 3050,
+ "validated_topics": 3050,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6970,
+ "remaining_topics": 6950,
  "last_successful_batch": 31,
  "next_batch_number": 32,
  "next_content_number": 3051,
- "pashto_completed": 3030,
- "dari_completed": 3030,
- "image_prompts_completed": 3030,
+ "pashto_completed": 3050,
+ "dari_completed": 3050,
+ "image_prompts_completed": 3050,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -174,7 +174,7 @@
    "target": 160
   },
   "psychological-resilience": {
-   "done": 41,
+   "done": 61,
    "target": 160
   },
   "social-pressure": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T01:11:29Z"
+ "updated_at": "2026-12-04T01:17:10Z"
 }
