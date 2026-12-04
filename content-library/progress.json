@@ -1,24 +1,24 @@
 {
  "target_topics": 10000,
- "generated_topics": 3720,
- "validated_topics": 3720,
+ "generated_topics": 3740,
+ "validated_topics": 3740,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6280,
+ "remaining_topics": 6260,
  "last_successful_batch": 38,
  "next_batch_number": 39,
  "next_content_number": 3751,
- "pashto_completed": 3720,
- "dari_completed": 3720,
- "image_prompts_completed": 3720,
+ "pashto_completed": 3740,
+ "dari_completed": 3740,
+ "image_prompts_completed": 3740,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
-   "done": 81,
+   "done": 91,
    "target": 250
   },
   "human-behaviour": {
-   "done": 91,
+   "done": 101,
    "target": 250
   },
   "psychological-manipulation": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T08:07:20Z"
+ "updated_at": "2026-12-04T08:12:43Z"
 }
