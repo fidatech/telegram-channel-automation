@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 3570,
- "validated_topics": 3570,
+ "generated_topics": 3590,
+ "validated_topics": 3590,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6430,
+ "remaining_topics": 6410,
  "last_successful_batch": 37,
  "next_batch_number": 38,
  "next_content_number": 3651,
- "pashto_completed": 3570,
- "dari_completed": 3570,
- "image_prompts_completed": 3570,
+ "pashto_completed": 3590,
+ "dari_completed": 3590,
+ "image_prompts_completed": 3590,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -186,7 +186,7 @@
    "target": 160
   },
   "habit-formation": {
-   "done": 41,
+   "done": 61,
    "target": 160
   },
   "memory-and-attention": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T06:52:39Z"
+ "updated_at": "2026-12-04T06:58:02Z"
 }
