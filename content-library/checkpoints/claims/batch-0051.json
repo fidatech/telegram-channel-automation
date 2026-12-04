@@ -1,0 +1,711 @@
+{
+ "batch": 51,
+ "first_number": 4951,
+ "last_number": 5050,
+ "size": 100,
+ "claimed_at": "2026-12-04T20:46:42Z",
+ "last_activity": "2026-12-04T20:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004951",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004952",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004953",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004954",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004955",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004956",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004957",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004958",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004959",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004960",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004961",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004962",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004963",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004964",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004965",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004966",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004967",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004968",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004969",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004970",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004971",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004972",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004973",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004974",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004975",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004976",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004977",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004978",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004979",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004980",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004981",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004982",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004983",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004984",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004985",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004986",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004987",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004988",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004989",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004990",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004991",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004992",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004993",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004994",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004995",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004996",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004997",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004998",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004999",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005000",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005001",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005002",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005003",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005004",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005005",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005006",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005007",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005008",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005009",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005010",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005011",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005012",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005013",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005014",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005015",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005016",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005017",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005018",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005019",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005020",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005021",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005022",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005023",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005024",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005025",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005026",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005027",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005028",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005029",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005030",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005031",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005032",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005033",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005034",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005035",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005036",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005037",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005038",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005039",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005040",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005041",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005042",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005043",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005044",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005045",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005046",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005047",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005048",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005049",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005050",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "educational_lesson",
+   "length": "medium"
+  }
+ ]
+}
