@@ -1,0 +1,711 @@
+{
+ "batch": 52,
+ "first_number": 5051,
+ "last_number": 5150,
+ "size": 100,
+ "claimed_at": "2026-12-04T21:46:55Z",
+ "last_activity": "2026-12-04T21:46:55Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005051",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005052",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005053",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005054",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005055",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005056",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005057",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005058",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005059",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005060",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005061",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005062",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005063",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005064",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005065",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005066",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005067",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005068",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005069",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005070",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005071",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005072",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005073",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005074",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005075",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005076",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005077",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005078",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005079",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005080",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005081",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005082",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005083",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005084",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005085",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005086",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005087",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005088",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005089",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005090",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005091",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005092",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005093",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005094",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005095",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005096",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005097",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005098",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005099",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005100",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005101",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005102",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005103",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005104",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005105",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005106",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005107",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005108",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005109",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005110",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005111",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005112",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005113",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005114",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005115",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005116",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005117",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005118",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005119",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005120",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005121",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005122",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005123",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005124",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005125",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005126",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005127",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005128",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005129",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005130",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005131",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005132",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005133",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005134",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005135",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005136",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005137",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005138",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005139",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005140",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005141",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005142",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005143",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005144",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005145",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005146",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005147",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005148",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005149",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005150",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "explanation",
+   "length": "short"
+  }
+ ]
+}
