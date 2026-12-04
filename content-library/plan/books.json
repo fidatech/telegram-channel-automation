@@ -230,6 +230,12 @@
    "match": "how to win friends and influence people"
   },
   {
+   "title": "In Defense of Troublemakers",
+   "author": "Charlan Nemeth",
+   "tag": "In_Defense_of_Troublemakers",
+   "match": "in defense of troublemakers"
+  },
+  {
    "title": "In Sheep's Clothing",
    "author": "George K. Simon",
    "tag": "In_Sheeps_Clothing",
@@ -612,6 +618,12 @@
    "author": "Gordon W. Allport",
    "tag": "The_Nature_of_Prejudice",
    "match": "the nature of prejudice"
+  },
+  {
+   "title": "The New Psychology of Leadership: Identity, Influence and Power",
+   "author": "S. Alexander Haslam, Stephen D. Reicher and Michael J. Platow",
+   "tag": "New_Psychology_of_Leadership",
+   "match": "the new psychology of leadership"
   },
   {
    "title": "The Optimism Bias",
