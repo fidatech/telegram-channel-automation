@@ -6,12 +6,14 @@
  "rejected_topics": 0,
  "remaining_topics": 7050,
  "last_successful_batch": 30,
- "next_batch_number": 31,
- "next_content_number": 2951,
+ "next_batch_number": 32,
+ "next_content_number": 3051,
  "pashto_completed": 2950,
  "dari_completed": 2950,
  "image_prompts_completed": 2950,
- "claimed_batches_pending": [],
+ "claimed_batches_pending": [
+  31
+ ],
  "by_category": {
   "dark-psychology": {
    "done": 81,
@@ -254,5 +256,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T00:23:13Z"
+ "updated_at": "2026-12-04T00:46:47Z"
 }

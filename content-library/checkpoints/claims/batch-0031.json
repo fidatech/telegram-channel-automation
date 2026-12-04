@@ -1,0 +1,711 @@
+{
+ "batch": 31,
+ "first_number": 2951,
+ "last_number": 3050,
+ "size": 100,
+ "claimed_at": "2026-12-04T00:46:47Z",
+ "last_activity": "2026-12-04T00:46:47Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-002951",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002952",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002953",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002954",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002955",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002956",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002957",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002958",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002959",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002960",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002961",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002962",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002963",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002964",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002965",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002966",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002967",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002968",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002969",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002970",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002971",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002972",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002973",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002974",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002975",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002976",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002977",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002978",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-002979",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002980",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002981",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002982",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002983",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002984",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002985",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002986",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002987",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002988",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002989",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002990",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002991",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002992",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002993",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-002994",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002995",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-002996",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002997",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002998",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-002999",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003000",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003001",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003002",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003003",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003004",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003005",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003006",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003007",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003008",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003009",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003010",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003011",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003012",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003013",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003014",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003015",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003016",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003017",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003018",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003019",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003020",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003021",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003022",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003023",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003024",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003025",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003026",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003027",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003028",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003029",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003030",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003031",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003032",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003033",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003034",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003035",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003036",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003037",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003038",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003039",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003040",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003041",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003042",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003043",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003044",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003045",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003046",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003047",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003048",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003049",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003050",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "observation_list",
+   "length": "short"
+  }
+ ]
+}
