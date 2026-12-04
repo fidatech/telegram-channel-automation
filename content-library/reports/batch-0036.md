@@ -1,8 +1,10 @@
 # Batch 36 validation
 
-- Items in file: 40 (claimed 100)
-- Accepted: 40
+- Items in file: 60 (claimed 100)
+- Accepted: 60
 - Rejected: 0
-- Not written yet: 60 (DP-003491…DP-003550)
+- Not written yet: 40 (DP-003511…DP-003550)
 - Unreadable lines: 0
 
+## DP-003501
+- ⚠️ similar to DP-002960 (similarity 0.62)
