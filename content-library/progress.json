@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 4010,
- "validated_topics": 4010,
+ "generated_topics": 4030,
+ "validated_topics": 4030,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 5990,
+ "remaining_topics": 5970,
  "last_successful_batch": 41,
  "next_batch_number": 42,
  "next_content_number": 4051,
- "pashto_completed": 4010,
- "dari_completed": 4010,
- "image_prompts_completed": 4010,
+ "pashto_completed": 4030,
+ "dari_completed": 4030,
+ "image_prompts_completed": 4030,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -190,7 +190,7 @@
    "target": 160
   },
   "memory-and-attention": {
-   "done": 61,
+   "done": 81,
    "target": 160
   },
   "psychological-misconceptions": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T11:03:22Z"
+ "updated_at": "2026-12-04T11:08:41Z"
 }
