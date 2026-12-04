@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 3230,
- "validated_topics": 3230,
+ "generated_topics": 3250,
+ "validated_topics": 3250,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 6770,
+ "remaining_topics": 6750,
  "last_successful_batch": 33,
  "next_batch_number": 34,
  "next_content_number": 3251,
- "pashto_completed": 3230,
- "dari_completed": 3230,
- "image_prompts_completed": 3230,
+ "pashto_completed": 3250,
+ "dari_completed": 3250,
+ "image_prompts_completed": 3250,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -166,7 +166,7 @@
    "target": 160
   },
   "fear-and-anxiety": {
-   "done": 41,
+   "done": 61,
    "target": 160
   },
   "anger-management": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-04T03:17:03Z"
+ "updated_at": "2026-12-04T03:22:53Z"
 }
