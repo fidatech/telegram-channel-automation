@@ -148,6 +148,39 @@ def book_tags():
     return {b["match"]: b["tag"] for b in data["books"]}
 
 
+def terms():
+    """Required terminology per language (plan/terms.json): {"pashto": {"avoid": "use"}, ...}."""
+    return load_json(P("plan", "terms.json"), {})
+
+
+def apply_terms(it, table):
+    """Rewrites avoided terms in an item's localized text and hashtags. Returns the number of replacements."""
+    n = 0
+    for key in LANG_KEYS:
+        loc = it.get(key)
+        rules = table.get(key) or {}
+        if not isinstance(loc, dict) or not rules:
+            continue
+        for field in ("title", "hook", "body", "takeaway", "call_to_action"):
+            text = loc.get(field)
+            if isinstance(text, str):
+                for avoid, use in rules.items():
+                    if avoid in text:
+                        n += text.count(avoid)
+                        text = text.replace(avoid, use)
+                loc[field] = text
+        if isinstance(loc.get("hashtags"), list):
+            new = []
+            for h in loc["hashtags"]:
+                for avoid, use in rules.items():
+                    if avoid.replace(" ", "_") in str(h):
+                        n += 1
+                        h = str(h).replace(avoid.replace(" ", "_"), use.replace(" ", "_"))
+                new.append(h)
+            loc["hashtags"] = new
+    return n
+
+
 def book_key(title):
     return re.sub(r"[^a-z0-9]+", " ", str(title).lower().split(":")[0]).strip()
 
@@ -444,7 +477,10 @@ def cmd_validate(a):
     ok, bad, report = [], [], []
     batch_tokens = []
     canon = book_tags()
+    term_table = terms()
+    term_fixes = 0
     for it in items:
+        term_fixes += apply_terms(it, term_table)
         for r in it.get("references") or []:
             if isinstance(r, dict) and book_key(r.get("title")) in canon:
                 r["tag"] = canon[book_key(r["title"])]
@@ -492,6 +528,8 @@ def cmd_validate(a):
             word, hits = max(((w, firsts.count(w)) for w in set(firsts)), key=lambda x: x[1])
             if hits / len(firsts) > 0.15:
                 batch_notes.append(f"⚠️ {key}: {hits} of {len(firsts)} opening lines start with «{word}» — vary the openings")
+    if term_fixes:
+        batch_notes.append(f"ℹ️ {term_fixes} terminology fixes applied from plan/terms.json")
     new_books = sorted({r["title"] for i in ok for r in i.get("references") or [] if book_key(r["title"]) not in canon})
     if new_books:
         batch_notes.append("ℹ️ new books (check they are real, then add them to plan/books.json): " + "; ".join(new_books))

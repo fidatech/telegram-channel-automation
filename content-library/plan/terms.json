@@ -1,0 +1,10 @@
+{
+ "note": "Required terminology. cl.py validate rewrites these in the listed language (text and hashtags) before checking. Keys are what to avoid, values what to use.",
+ "pashto": {
+  "تیاره ارواپوهنه": "توره ارواپوهنه",
+  "تیارې ارواپوهنې": "تورې ارواپوهنې",
+  "تیاره ارواپوهنې": "تورې ارواپوهنې",
+  "تیاره_ارواپوهنه": "توره_ارواپوهنه"
+ },
+ "dari": {}
+}

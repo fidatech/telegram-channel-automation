@@ -6,3 +6,5 @@
 - Not written yet: 0
 - Unreadable lines: 0
 
+ℹ️ 5 terminology fixes applied from plan/terms.json
+

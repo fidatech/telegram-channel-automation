@@ -94,6 +94,10 @@ Quetta all understand. Use Pashto letters correctly (ټ ډ ړ ښ ږ ځ څ ګ ڼ 
 loans where a common Pashto word exists (ارواپوهنه, چلند, پرېکړه, احساس is fine). Short sentences. Second person
 singular («ته») for intimate advice, plural/polite («تاسو») for general lessons — be consistent within a post.
 
+**Terminology.** "Dark psychology" in Pashto is always **«توره ارواپوهنه»** (oblique: «تورې ارواپوهنې»), never
+«تیاره ارواپوهنه». «تیاره» stays only for literal darkness («په تیاره کې»). `content-library/plan/terms.json`
+holds the required terms; `validate` applies them automatically — add new rules there when the owner corrects a term.
+
 **Dari.** Afghan Dari, not Iranian Farsi: «شریک ساختن» not «به اشتراک گذاشتن», «تشناب» not «دستشویی», «بسیار/زیاد»,
 «روان‌شناسی», «گپ» where natural, «پوهنتون» not «دانشگاه», «مکتب» not «مدرسه». Polite «شما». Use ZWNJ (‌) in
 «می‌کنند»، «روان‌شناسی». Use ی/ک (never ي/ك).
