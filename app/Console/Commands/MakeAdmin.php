@@ -8,12 +8,17 @@ use Illuminate\Support\Str;
 
 class MakeAdmin extends Command
 {
-    protected $signature = 'app:admin {email} {--name=MASTAAN} {--password= : Leave empty to generate one} {--telegram=}';
+    protected $signature = 'app:admin {email} {--name=MASTAAN} {--password= : Leave empty to generate one} {--telegram=} {--only-if-none : Do nothing if a super administrator already exists}';
 
     protected $description = 'Create or update a super administrator';
 
     public function handle(): int
     {
+        if ($this->option('only-if-none') && User::role('super_admin')->exists()) {
+            $this->line('A super administrator already exists; nothing changed.');
+
+            return self::SUCCESS;
+        }
         $password = $this->option('password') ?: Str::password(20, symbols: false);
         $user = User::updateOrCreate(['email' => strtolower($this->argument('email'))], [
             'name' => $this->option('name'),

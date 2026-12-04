@@ -90,17 +90,16 @@ grep -qE '^APP_KEY=.+' .env || "$PHP_BIN" artisan key:generate --force
 "$PHP_BIN" artisan content:import || echo "::warning::Some content lines failed to import; see Admin → Imports."
 "$PHP_BIN" artisan content:schedule || echo "::warning::Scheduling failed; see storage/logs."
 
-# ---------- 4. First deploy: admin account ----------
-if [ "$FIRST_DEPLOY" = yes ]; then
-    ADMIN_PASS="$("$PHP_BIN" -r 'echo substr(strtr(base64_encode(random_bytes(18)), "+/", "xy"), 0, 20);')"
-    "$PHP_BIN" artisan app:admin "$ADMIN_EMAIL" --name="$ADMIN_NAME" --telegram="$ADMIN_TELEGRAM" --password="$ADMIN_PASS" >/dev/null
+# ---------- 4. Admin account (created once, when no super administrator exists) ----------
+ADMIN_PASS="$("$PHP_BIN" -r 'echo substr(strtr(base64_encode(random_bytes(18)), "+/", "xy"), 0, 20);')"
+if "$PHP_BIN" artisan app:admin "$ADMIN_EMAIL" --name="$ADMIN_NAME" --telegram="$ADMIN_TELEGRAM" --password="$ADMIN_PASS" --only-if-none | grep -q 'is ready'; then
     umask 077
     printf 'Mind Studio admin login\n\nURL:      https://%s/admin\nEmail:    %s\nPassword: %s\n\nChange the password and turn on two-factor authentication after logging in, then delete this file.\n' \
         "$DOMAIN" "$ADMIN_EMAIL" "$ADMIN_PASS" > "$HOME/automation-admin-login.txt"
     umask 022
-    unset ADMIN_PASS
     echo "Created the admin account ${ADMIN_EMAIL}; its password is in ~/automation-admin-login.txt (readable only by the cPanel user)."
 fi
+unset ADMIN_PASS
 
 # ---------- 5. Cron job (scheduler + bounded queue worker) ----------
 CRON_LINE="* * * * * cd ${APP_DIR} && ${PHP_BIN} artisan schedule:run >> /dev/null 2>&1"

@@ -29,6 +29,14 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: production
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_ROOT_PASSWORD: root
+          MYSQL_DATABASE: ci
+        ports: ['3306:3306']
+        options: --health-cmd="mysqladmin ping -proot" --health-interval=5s --health-timeout=5s --health-retries=20
     env:
       D_HOST: ${{ secrets.CPANEL_SSH_HOST || secrets.SSH_HOST }}
       D_USER: ${{ secrets.CPANEL_SSH_USER || secrets.SSH_USER }}
@@ -80,7 +88,7 @@ jobs:
         if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
         with:
           php-version: '8.3'
-          extensions: mbstring, intl, pdo_sqlite, gd, zip
+          extensions: mbstring, intl, pdo_sqlite, pdo_mysql, gd, zip
 
       - name: Run tests
         if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'
@@ -88,6 +96,8 @@ jobs:
           composer install --no-interaction --prefer-dist --no-progress
           cp .env.example .env && php artisan key:generate
           php artisan test
+          echo "Migrations and seeders on MySQL 8 (the server's database):"
+          DB_CONNECTION=mysql DB_HOST=127.0.0.1 DB_PORT=3306 DB_DATABASE=ci DB_USERNAME=root DB_PASSWORD=root php artisan migrate:fresh --seed --force
 
       - name: Build the production bundle
         if: steps.check.outputs.ready == 'true' && steps.changes.outputs.content_only != 'true'

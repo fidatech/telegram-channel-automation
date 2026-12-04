@@ -9,6 +9,11 @@ return new class extends Migration
 {
     public function up(): void
     {
+        // A first MySQL deploy failed half-way through this migration (index name too long); start clean.
+        Schema::dropIfExists('image_generation_attempts');
+        Schema::dropIfExists('image_generation_tasks');
+        Schema::dropIfExists('image_generation_campaigns');
+
         Schema::create('image_generation_campaigns', function (Blueprint $table) {
             $table->id();
             $table->foreignId('brand_id')->constrained()->cascadeOnDelete();
@@ -45,7 +50,7 @@ return new class extends Migration
             $table->foreignId('media_asset_id')->nullable()->constrained()->nullOnDelete();
             $table->text('last_error')->nullable();
             $table->timestamps();
-            $table->unique(['image_generation_campaign_id', 'content_item_id']);
+            $table->unique(['image_generation_campaign_id', 'content_item_id'], 'img_tasks_campaign_item_unique');
         });
 
         Schema::create('image_generation_attempts', function (Blueprint $table) {
