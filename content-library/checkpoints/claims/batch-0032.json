@@ -1,0 +1,711 @@
+{
+ "batch": 32,
+ "first_number": 3051,
+ "last_number": 3150,
+ "size": 100,
+ "claimed_at": "2026-12-04T01:46:50Z",
+ "last_activity": "2026-12-04T01:46:50Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-003051",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003052",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003053",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003054",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003055",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003056",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003057",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003058",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003059",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003060",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003061",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003062",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003063",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003064",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003065",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003066",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003067",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003068",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003069",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003070",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003071",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003072",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003073",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003074",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003075",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003076",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003077",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003078",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003079",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003080",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003081",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003082",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003083",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003084",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003085",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003086",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003087",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003088",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003089",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003090",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003091",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003092",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-003093",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003094",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003095",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003096",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003097",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003098",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003099",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003100",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003101",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003102",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003103",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003104",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003105",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003106",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003107",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003108",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003109",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003110",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003111",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003112",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003113",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003114",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003115",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003116",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003117",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003118",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003119",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003120",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003121",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003122",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003123",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003124",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003125",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003126",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003127",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003128",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003129",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003130",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003131",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003132",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003133",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003134",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003135",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003136",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003137",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003138",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003139",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003140",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003141",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003142",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003143",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-003144",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003145",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003146",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-003147",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003148",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003149",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-003150",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "observation_list",
+   "length": "micro"
+  }
+ ]
+}
