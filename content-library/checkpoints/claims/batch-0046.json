@@ -1,0 +1,711 @@
+{
+ "batch": 46,
+ "first_number": 4451,
+ "last_number": 4550,
+ "size": 100,
+ "claimed_at": "2026-12-04T15:46:51Z",
+ "last_activity": "2026-12-04T15:46:51Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-004451",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004452",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004453",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004454",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004455",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004456",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004457",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004458",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004459",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004460",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004461",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004462",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004463",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004464",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004465",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004466",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004467",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004468",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004469",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004470",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004471",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004472",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004473",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004474",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004475",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004476",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004477",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004478",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004479",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004480",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004481",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004482",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004483",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004484",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004485",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004486",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004487",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004488",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004489",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004490",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004491",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004492",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004493",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004494",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004495",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004496",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004497",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004498",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004499",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004500",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004501",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004502",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004503",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004504",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004505",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004506",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004507",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004508",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004509",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004510",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004511",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004512",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004513",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004514",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004515",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004516",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004517",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004518",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004519",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004520",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004521",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-004522",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004523",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004524",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004525",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004526",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004527",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004528",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004529",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004530",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004531",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004532",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-004533",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004534",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004535",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004536",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004537",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004538",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004539",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004540",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-004541",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004542",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004543",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004544",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004545",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004546",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004547",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004548",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004549",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-004550",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "reflection",
+   "length": "short"
+  }
+ ]
+}
