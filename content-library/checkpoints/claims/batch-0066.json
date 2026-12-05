@@ -1,0 +1,711 @@
+{
+ "batch": 66,
+ "first_number": 6451,
+ "last_number": 6550,
+ "size": 100,
+ "claimed_at": "2026-12-05T11:46:39Z",
+ "last_activity": "2026-12-05T11:46:39Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006451",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006452",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006453",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006454",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006455",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006456",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006457",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006458",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006459",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006460",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006461",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006462",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006463",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006464",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006465",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006466",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006467",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006468",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006469",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006470",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006471",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006472",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006473",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006474",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006475",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006476",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006477",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006478",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006479",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006480",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006481",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006482",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006483",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006484",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006485",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006486",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006487",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006488",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006489",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006490",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006491",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006492",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006493",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006494",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006495",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006496",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006497",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006498",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006499",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006500",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006501",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006502",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006503",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006504",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006505",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006506",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006507",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006508",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006509",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006510",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006511",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006512",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006513",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006514",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006515",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006516",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006517",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006518",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006519",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006520",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006521",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006522",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006523",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006524",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006525",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006526",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006527",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006528",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006529",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006530",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006531",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006532",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006533",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006534",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006535",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006536",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006537",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006538",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006539",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006540",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006541",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006542",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006543",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006544",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006545",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006546",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006547",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006548",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006549",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006550",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "self_protection",
+   "length": "medium"
+  }
+ ]
+}
