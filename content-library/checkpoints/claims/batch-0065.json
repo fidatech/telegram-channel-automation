@@ -1,0 +1,711 @@
+{
+ "batch": 65,
+ "first_number": 6351,
+ "last_number": 6450,
+ "size": 100,
+ "claimed_at": "2026-12-05T10:46:43Z",
+ "last_activity": "2026-12-05T10:46:43Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006351",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006352",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006353",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006354",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006355",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006356",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006357",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006358",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006359",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006360",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006361",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006362",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006363",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006364",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006365",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006366",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006367",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006368",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006369",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006370",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006371",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006372",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006373",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006374",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006375",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006376",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006377",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006378",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006379",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006380",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006381",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006382",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006383",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006384",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006385",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006386",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006387",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006388",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006389",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006390",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006391",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006392",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006393",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006394",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006395",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006396",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006397",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006398",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006399",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006400",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006401",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006402",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006403",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006404",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006405",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006406",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006407",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006408",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006409",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006410",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006411",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006412",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006413",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006414",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006415",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006416",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006417",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006418",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006419",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006420",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006421",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006422",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006423",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006424",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006425",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006426",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006427",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006428",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006429",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006430",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006431",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006432",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006433",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006434",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006435",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006436",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006437",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006438",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006439",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006440",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006441",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006442",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006443",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006444",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006445",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006446",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006447",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006448",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006449",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006450",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "educational_lesson",
+   "length": "short"
+  }
+ ]
+}
