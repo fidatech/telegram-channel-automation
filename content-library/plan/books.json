@@ -248,16 +248,16 @@
    "match": "in sheep s clothing"
   },
   {
-   "title": "Influence: The Psychology of Persuasion",
-   "author": "Robert B. Cialdini",
-   "tag": "Influence",
-   "match": "influence"
-  },
-  {
    "title": "Indistractable",
    "author": "Nir Eyal",
    "tag": "Indistractable",
    "match": "indistractable"
+  },
+  {
+   "title": "Influence: The Psychology of Persuasion",
+   "author": "Robert B. Cialdini",
+   "tag": "Influence",
+   "match": "influence"
   },
   {
    "title": "Insight",
@@ -672,6 +672,12 @@
    "author": "Barry Schwartz",
    "tag": "Paradox_of_Choice",
    "match": "the paradox of choice"
+  },
+  {
+   "title": "The Perception of Risk",
+   "author": "Paul Slovic",
+   "tag": "The_Perception_of_Risk",
+   "match": "the perception of risk"
   },
   {
    "title": "The Pomodoro Technique",
