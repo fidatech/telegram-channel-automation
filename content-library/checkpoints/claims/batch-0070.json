@@ -1,0 +1,711 @@
+{
+ "batch": 70,
+ "first_number": 6851,
+ "last_number": 6950,
+ "size": 100,
+ "claimed_at": "2026-12-05T15:46:49Z",
+ "last_activity": "2026-12-05T15:46:49Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006851",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006852",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006853",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006854",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006855",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006856",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006857",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006858",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006859",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006860",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006861",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006862",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006863",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006864",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006865",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006866",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006867",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006868",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006869",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006870",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006871",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006872",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006873",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006874",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006875",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006876",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006877",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006878",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006879",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006880",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006881",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006882",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006883",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006884",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006885",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006886",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006887",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006888",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006889",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006890",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006891",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006892",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006893",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006894",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006895",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006896",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006897",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006898",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006899",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006900",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006901",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006902",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006903",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006904",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006905",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006906",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006907",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006908",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006909",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006910",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006911",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006912",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006913",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006914",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006915",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006916",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006917",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006918",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006919",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006920",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006921",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006922",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006923",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006924",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006925",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006926",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006927",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006928",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006929",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006930",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006931",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006932",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006933",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006934",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006935",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006936",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006937",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006938",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006939",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006940",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006941",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006942",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006943",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006944",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006945",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006946",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006947",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006948",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006949",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006950",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "observation",
+   "length": "medium"
+  }
+ ]
+}
