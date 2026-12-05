@@ -1,0 +1,711 @@
+{
+ "batch": 56,
+ "first_number": 5451,
+ "last_number": 5550,
+ "size": 100,
+ "claimed_at": "2026-12-05T01:46:50Z",
+ "last_activity": "2026-12-05T01:46:50Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005451",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005452",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005453",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005454",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005455",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005456",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005457",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005458",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005459",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005460",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005461",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005462",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005463",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005464",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005465",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005466",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005467",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005468",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005469",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005470",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005471",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005472",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005473",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005474",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005475",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005476",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005477",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005478",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005479",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005480",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005481",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005482",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005483",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005484",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005485",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005486",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005487",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005488",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005489",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005490",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005491",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005492",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005493",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005494",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005495",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005496",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005497",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005498",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005499",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005500",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005501",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005502",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005503",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005504",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005505",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005506",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005507",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005508",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005509",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005510",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005511",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005512",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005513",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005514",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005515",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005516",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005517",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005518",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005519",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005520",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005521",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005522",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005523",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005524",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005525",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005526",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005527",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005528",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005529",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005530",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005531",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005532",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005533",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005534",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005535",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005536",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005537",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005538",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005539",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005540",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005541",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005542",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005543",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005544",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005545",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005546",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005547",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005548",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005549",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005550",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "warning",
+   "length": "short"
+  }
+ ]
+}
