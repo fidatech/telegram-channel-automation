@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 6000,
- "validated_topics": 6000,
+ "generated_topics": 6010,
+ "validated_topics": 6010,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 4000,
+ "remaining_topics": 3990,
  "last_successful_batch": 61,
  "next_batch_number": 62,
  "next_content_number": 6051,
- "pashto_completed": 6000,
- "dari_completed": 6000,
- "image_prompts_completed": 6000,
+ "pashto_completed": 6010,
+ "dari_completed": 6010,
+ "image_prompts_completed": 6010,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -226,7 +226,7 @@
    "target": 38
   },
   "passive-aggressive-behaviour": {
-   "done": 32,
+   "done": 38,
    "target": 38
   },
   "psychological-conditioning": {
@@ -250,9 +250,9 @@
    "target": 250
   },
   "case-studies": {
-   "done": 20,
+   "done": 24,
    "target": 38
   }
  },
- "updated_at": "2026-12-05T07:04:55Z"
+ "updated_at": "2026-12-05T07:07:36Z"
 }
