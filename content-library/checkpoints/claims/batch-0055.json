@@ -1,0 +1,711 @@
+{
+ "batch": 55,
+ "first_number": 5351,
+ "last_number": 5450,
+ "size": 100,
+ "claimed_at": "2026-12-05T00:46:44Z",
+ "last_activity": "2026-12-05T00:46:44Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005351",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005352",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005353",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005354",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005355",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005356",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005357",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005358",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005359",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005360",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005361",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005362",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005363",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005364",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005365",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005366",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005367",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005368",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005369",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005370",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005371",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005372",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005373",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005374",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005375",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005376",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005377",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005378",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005379",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005380",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005381",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005382",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005383",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005384",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005385",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005386",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005387",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005388",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005389",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005390",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005391",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005392",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005393",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005394",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005395",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005396",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005397",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005398",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005399",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005400",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005401",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005402",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005403",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005404",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005405",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005406",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005407",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005408",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005409",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005410",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005411",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005412",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005413",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005414",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005415",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005416",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005417",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005418",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005419",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005420",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005421",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005422",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005423",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005424",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005425",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005426",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005427",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005428",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005429",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005430",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005431",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005432",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005433",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005434",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005435",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005436",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005437",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005438",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005439",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005440",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005441",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005442",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005443",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005444",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005445",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005446",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005447",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005448",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005449",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005450",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "explanation",
+   "length": "medium"
+  }
+ ]
+}
