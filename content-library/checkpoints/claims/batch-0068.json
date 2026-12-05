@@ -1,0 +1,711 @@
+{
+ "batch": 68,
+ "first_number": 6651,
+ "last_number": 6750,
+ "size": 100,
+ "claimed_at": "2026-12-05T13:46:35Z",
+ "last_activity": "2026-12-05T13:46:35Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006651",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006652",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006653",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006654",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006655",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006656",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006657",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006658",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006659",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006660",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006661",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006662",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006663",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006664",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006665",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006666",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006667",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006668",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006669",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006670",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006671",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006672",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006673",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006674",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006675",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006676",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006677",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006678",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006679",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006680",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006681",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006682",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006683",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006684",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006685",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006686",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006687",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006688",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006689",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006690",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006691",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006692",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006693",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006694",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006695",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006696",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006697",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006698",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006699",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006700",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006701",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006702",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006703",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006704",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006705",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006706",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006707",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006708",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006709",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006710",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006711",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006712",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006713",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006714",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006715",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006716",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006717",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006718",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006719",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006720",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006721",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006722",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006723",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006724",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006725",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006726",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006727",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006728",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006729",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006730",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006731",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006732",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006733",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006734",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006735",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006736",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006737",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006738",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006739",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006740",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006741",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006742",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006743",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006744",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006745",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006746",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006747",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006748",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006749",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006750",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "practical_lesson",
+   "length": "micro"
+  }
+ ]
+}
