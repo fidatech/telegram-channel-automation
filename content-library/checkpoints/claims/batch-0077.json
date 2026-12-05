@@ -1,0 +1,711 @@
+{
+ "batch": 77,
+ "first_number": 7551,
+ "last_number": 7650,
+ "size": 100,
+ "claimed_at": "2026-12-05T22:46:48Z",
+ "last_activity": "2026-12-05T22:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-007551",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007552",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007553",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007554",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007555",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007556",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007557",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007558",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007559",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007560",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007561",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007562",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007563",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007564",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007565",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007566",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007567",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007568",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007569",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007570",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007571",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007572",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007573",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007574",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007575",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007576",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007577",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007578",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007579",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007580",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007581",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007582",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007583",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007584",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007585",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007586",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007587",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007588",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007589",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007590",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007591",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007592",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007593",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007594",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007595",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007596",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007597",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007598",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007599",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007600",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007601",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007602",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007603",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007604",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007605",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007606",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007607",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007608",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007609",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007610",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007611",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007612",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007613",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007614",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007615",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007616",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007617",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007618",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007619",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007620",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007621",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007622",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007623",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007624",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007625",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007626",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007627",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007628",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007629",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007630",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007631",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007632",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007633",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007634",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007635",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007636",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007637",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007638",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007639",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007640",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007641",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007642",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007643",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007644",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007645",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007646",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007647",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007648",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007649",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007650",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "scenario",
+   "length": "short"
+  }
+ ]
+}
