@@ -1,0 +1,711 @@
+{
+ "batch": 62,
+ "first_number": 6051,
+ "last_number": 6150,
+ "size": 100,
+ "claimed_at": "2026-12-05T07:46:44Z",
+ "last_activity": "2026-12-05T07:46:44Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006051",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006052",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006053",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006054",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006055",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006056",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006057",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006058",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006059",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006060",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006061",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006062",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006063",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006064",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006065",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Building independence",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006066",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Healthy closeness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006067",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Signs of dependency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006068",
+   "category": "emotional-dependency",
+   "subcategory_hint": "Fear of abandonment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006069",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006070",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006071",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006072",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006073",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006074",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006075",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006076",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006077",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006078",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006079",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006080",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006081",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006082",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006083",
+   "category": "social-influence",
+   "subcategory_hint": "Minority influence",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006084",
+   "category": "social-influence",
+   "subcategory_hint": "Role models",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006085",
+   "category": "social-influence",
+   "subcategory_hint": "Norms",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006086",
+   "category": "social-influence",
+   "subcategory_hint": "Compliance",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006087",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006088",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006089",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006090",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006091",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006092",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006093",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006094",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006095",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006096",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006097",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006098",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006099",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006100",
+   "category": "machiavellianism",
+   "subcategory_hint": "Long-term scheming",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006101",
+   "category": "machiavellianism",
+   "subcategory_hint": "Protecting yourself",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006102",
+   "category": "machiavellianism",
+   "subcategory_hint": "Origins of the term",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006103",
+   "category": "machiavellianism",
+   "subcategory_hint": "Cynical worldview",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006104",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006105",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006106",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006107",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006108",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006109",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006110",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006111",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006112",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006113",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006114",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006115",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006116",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006117",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Win-win thinking",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006118",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Walking away",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006119",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Preparation",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006120",
+   "category": "ethical-negotiation",
+   "subcategory_hint": "Anchors in negotiation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006121",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006122",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006123",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006124",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006125",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006126",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006127",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006128",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006129",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006130",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006131",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006132",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006133",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006134",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Myths about psychopaths",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006135",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Superficial charm",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006136",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Shallow emotion",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006137",
+   "category": "psychopathic-traits",
+   "subcategory_hint": "Impulsivity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006138",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006139",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006140",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006141",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006142",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006143",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006144",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006145",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006146",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006147",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006148",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006149",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006150",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "communication_technique",
+   "length": "short"
+  }
+ ]
+}
