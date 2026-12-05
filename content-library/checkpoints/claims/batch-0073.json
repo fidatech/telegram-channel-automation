@@ -1,0 +1,711 @@
+{
+ "batch": 73,
+ "first_number": 7151,
+ "last_number": 7250,
+ "size": 100,
+ "claimed_at": "2026-12-05T18:46:47Z",
+ "last_activity": "2026-12-05T18:46:47Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-007151",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007152",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007153",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007154",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007155",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007156",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007157",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007158",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007159",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007160",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007161",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007162",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007163",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Dunning-Kruger effect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007164",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Loss aversion",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007165",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Hindsight bias",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007166",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Confirmation bias",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007167",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Anchoring",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007168",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Availability heuristic",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007169",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Sunk cost",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007170",
+   "category": "cognitive-biases",
+   "subcategory_hint": "Halo effect",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007171",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007172",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007173",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007174",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007175",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007176",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007177",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007178",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007179",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007180",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007181",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007182",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007183",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007184",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007185",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007186",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007187",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007188",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007189",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007190",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007191",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007192",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007193",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007194",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007195",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007196",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007197",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007198",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007199",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007200",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007201",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007202",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007203",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007204",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007205",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007206",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007207",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007208",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007209",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007210",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007211",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007212",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007213",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007214",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007215",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007216",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007217",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007218",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007219",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007220",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007221",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007222",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007223",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007224",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007225",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007226",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007227",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007228",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007229",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007230",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007231",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007232",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007233",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007234",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007235",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007236",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007237",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007238",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007239",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007240",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007241",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007242",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007243",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007244",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007245",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007246",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007247",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007248",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007249",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007250",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "reflection",
+   "length": "medium"
+  }
+ ]
+}
