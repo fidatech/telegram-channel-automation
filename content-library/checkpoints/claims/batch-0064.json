@@ -1,0 +1,711 @@
+{
+ "batch": 64,
+ "first_number": 6251,
+ "last_number": 6350,
+ "size": 100,
+ "claimed_at": "2026-12-05T09:46:40Z",
+ "last_activity": "2026-12-05T09:46:40Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006251",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006252",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006253",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006254",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006255",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006256",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006257",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006258",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006259",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006260",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006261",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006262",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006263",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006264",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006265",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006266",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006267",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006268",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006269",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006270",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006271",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006272",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006273",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006274",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006275",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006276",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006277",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006278",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006279",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006280",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006281",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006282",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006283",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006284",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006285",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006286",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006287",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006288",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006289",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006290",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006291",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006292",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006293",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006294",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006295",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006296",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006297",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006298",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006299",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006300",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006301",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006302",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006303",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006304",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006305",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006306",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006307",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006308",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006309",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006310",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006311",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006312",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006313",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006314",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006315",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006316",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006317",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006318",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006319",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006320",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006321",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006322",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006323",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006324",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006325",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006326",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006327",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006328",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006329",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006330",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006331",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006332",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006333",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006334",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006335",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006336",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006337",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006338",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006339",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006340",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006341",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006342",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006343",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006344",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006345",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006346",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006347",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006348",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006349",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006350",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "quiz",
+   "length": "medium"
+  }
+ ]
+}
