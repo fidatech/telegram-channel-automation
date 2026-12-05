@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 7010,
- "validated_topics": 7010,
+ "generated_topics": 7030,
+ "validated_topics": 7030,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 2990,
+ "remaining_topics": 2970,
  "last_successful_batch": 71,
  "next_batch_number": 72,
  "next_content_number": 7051,
- "pashto_completed": 7010,
- "dari_completed": 7010,
- "image_prompts_completed": 7010,
+ "pashto_completed": 7030,
+ "dari_completed": 7030,
+ "image_prompts_completed": 7030,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -30,7 +30,7 @@
    "target": 250
   },
   "gaslighting": {
-   "done": 101,
+   "done": 121,
    "target": 160
   },
   "narcissistic-traits": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T17:06:22Z"
+ "updated_at": "2026-12-05T17:11:48Z"
 }
