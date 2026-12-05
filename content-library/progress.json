@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 6100,
- "validated_topics": 6100,
+ "generated_topics": 6110,
+ "validated_topics": 6110,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 3900,
+ "remaining_topics": 3890,
  "last_successful_batch": 62,
  "next_batch_number": 63,
  "next_content_number": 6151,
- "pashto_completed": 6100,
- "dari_completed": 6100,
- "image_prompts_completed": 6100,
+ "pashto_completed": 6110,
+ "dari_completed": 6110,
+ "image_prompts_completed": 6110,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -38,7 +38,7 @@
    "target": 160
   },
   "machiavellianism": {
-   "done": 35,
+   "done": 38,
    "target": 38
   },
   "psychopathic-traits": {
@@ -94,7 +94,7 @@
    "target": 250
   },
   "ethical-negotiation": {
-   "done": 21,
+   "done": 28,
    "target": 38
   },
   "power-dynamics": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T08:05:11Z"
+ "updated_at": "2026-12-05T08:08:01Z"
 }
