@@ -212,6 +212,12 @@
    "match": "happy money"
   },
   {
+   "title": "Hearing Gesture",
+   "author": "Susan Goldin-Meadow",
+   "tag": "Hearing_Gesture",
+   "match": "hearing gesture"
+  },
+  {
    "title": "Hold Me Tight",
    "author": "Sue Johnson",
    "tag": "Hold_Me_Tight",
@@ -626,6 +632,12 @@
    "match": "the lucifer effect"
   },
   {
+   "title": "The Managed Heart",
+   "author": "Arlie Russell Hochschild",
+   "tag": "The_Managed_Heart",
+   "match": "the managed heart"
+  },
+  {
    "title": "The Marshmallow Test: Mastering Self-Control",
    "author": "Walter Mischel",
    "tag": "The_Marshmallow_Test",
@@ -750,6 +762,12 @@
    "author": "John M. Gottman and Nan Silver",
    "tag": "Seven_Principles_Gottman",
    "match": "the seven principles for making marriage work"
+  },
+  {
+   "title": "The Silent Language",
+   "author": "Edward T. Hall",
+   "tag": "The_Silent_Language",
+   "match": "the silent language"
   },
   {
    "title": "The Six Pillars of Self-Esteem",
