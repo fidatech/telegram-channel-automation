@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 6120,
- "validated_topics": 6120,
+ "generated_topics": 6130,
+ "validated_topics": 6130,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 3880,
+ "remaining_topics": 3870,
  "last_successful_batch": 62,
  "next_batch_number": 63,
  "next_content_number": 6151,
- "pashto_completed": 6120,
- "dari_completed": 6120,
- "image_prompts_completed": 6120,
+ "pashto_completed": 6130,
+ "dari_completed": 6130,
+ "image_prompts_completed": 6130,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -42,7 +42,7 @@
    "target": 38
   },
   "psychopathic-traits": {
-   "done": 21,
+   "done": 31,
    "target": 38
   },
   "dark-triad": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T08:11:22Z"
+ "updated_at": "2026-12-05T08:14:39Z"
 }
