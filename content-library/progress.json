@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 5350,
- "validated_topics": 5350,
+ "generated_topics": 5370,
+ "validated_topics": 5370,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 4650,
- "last_successful_batch": 54,
+ "remaining_topics": 4630,
+ "last_successful_batch": 55,
  "next_batch_number": 56,
  "next_content_number": 5451,
- "pashto_completed": 5350,
- "dari_completed": 5350,
- "image_prompts_completed": 5350,
- "claimed_batches_pending": [
-  55
- ],
+ "pashto_completed": 5370,
+ "dari_completed": 5370,
+ "image_prompts_completed": 5370,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 141,
@@ -216,7 +214,7 @@
    "target": 160
   },
   "online-scams": {
-   "done": 80,
+   "done": 100,
    "target": 160
   },
   "emotional-dependency": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T00:46:45Z"
+ "updated_at": "2026-12-05T00:53:05Z"
 }
