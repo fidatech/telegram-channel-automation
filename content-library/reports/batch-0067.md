@@ -6,5 +6,3 @@
 - Not written yet: 60 (DP-006591…DP-006650)
 - Unreadable lines: 0
 
-## DP-006584
-- ⚠️ similar to DP-000524 (similarity 0.64)
