@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 6050,
- "validated_topics": 6050,
+ "generated_topics": 6070,
+ "validated_topics": 6070,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 3950,
- "last_successful_batch": 61,
+ "remaining_topics": 3930,
+ "last_successful_batch": 62,
  "next_batch_number": 63,
  "next_content_number": 6151,
- "pashto_completed": 6050,
- "dari_completed": 6050,
- "image_prompts_completed": 6050,
- "claimed_batches_pending": [
-  62
- ],
+ "pashto_completed": 6070,
+ "dari_completed": 6070,
+ "image_prompts_completed": 6070,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 141,
@@ -220,7 +218,7 @@
    "target": 160
   },
   "emotional-dependency": {
-   "done": 20,
+   "done": 38,
    "target": 38
   },
   "psychological-projection": {
@@ -240,7 +238,7 @@
    "target": 38
   },
   "social-influence": {
-   "done": 20,
+   "done": 22,
    "target": 38
   },
   "cognitive-distortions": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T07:46:44Z"
+ "updated_at": "2026-12-05T07:54:33Z"
 }
