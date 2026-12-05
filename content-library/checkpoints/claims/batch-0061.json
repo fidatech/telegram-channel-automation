@@ -1,0 +1,711 @@
+{
+ "batch": 61,
+ "first_number": 5951,
+ "last_number": 6050,
+ "size": 100,
+ "claimed_at": "2026-12-05T06:46:47Z",
+ "last_activity": "2026-12-05T06:46:47Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005951",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005952",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005953",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005954",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005955",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005956",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005957",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005958",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005959",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005960",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005961",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005962",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005963",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005964",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005965",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005966",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005967",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005968",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005969",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005970",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005971",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005972",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005973",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005974",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005975",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005976",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005977",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005978",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005979",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005980",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005981",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005982",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005983",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005984",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005985",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Intermittent reinforcement",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005986",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Unlearning",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005987",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Classical conditioning",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005988",
+   "category": "psychological-conditioning",
+   "subcategory_hint": "Rewards and punishments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005989",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005990",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005991",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005992",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005993",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005994",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005995",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005996",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005997",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005998",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005999",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006000",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006001",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006002",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006003",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Backhanded compliments",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006004",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Responding directly",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006005",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Sarcasm",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006006",
+   "category": "passive-aggressive-behaviour",
+   "subcategory_hint": "Silent resistance",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006007",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006008",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006009",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006010",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006011",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006012",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006013",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006014",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006015",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006016",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006017",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006018",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006019",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006020",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006021",
+   "category": "case-studies",
+   "subcategory_hint": "Historical cases",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006022",
+   "category": "case-studies",
+   "subcategory_hint": "Lessons learned",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006023",
+   "category": "case-studies",
+   "subcategory_hint": "Famous experiments",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006024",
+   "category": "case-studies",
+   "subcategory_hint": "Illustrative scenarios",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006025",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006026",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006027",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006028",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006029",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006030",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006031",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006032",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006033",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006034",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006035",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006036",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006037",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006038",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006039",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accepting criticism",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006040",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Handling disappointment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006041",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Accountability",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006042",
+   "category": "emotional-maturity",
+   "subcategory_hint": "Patience",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006043",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006044",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006045",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006046",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006047",
+   "category": "psychological-projection",
+   "subcategory_hint": "What projection is",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006048",
+   "category": "psychological-projection",
+   "subcategory_hint": "Projection in arguments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006049",
+   "category": "psychological-projection",
+   "subcategory_hint": "Recognising your own",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006050",
+   "category": "psychological-projection",
+   "subcategory_hint": "Responding calmly",
+   "format": "explanation",
+   "length": "short"
+  }
+ ]
+}
