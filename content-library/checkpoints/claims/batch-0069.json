@@ -1,0 +1,711 @@
+{
+ "batch": 69,
+ "first_number": 6751,
+ "last_number": 6850,
+ "size": 100,
+ "claimed_at": "2026-12-05T14:46:39Z",
+ "last_activity": "2026-12-05T14:46:39Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006751",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006752",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006753",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006754",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006755",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006756",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006757",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006758",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006759",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006760",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006761",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006762",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006763",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006764",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006765",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006766",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006767",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006768",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006769",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006770",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006771",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006772",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006773",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006774",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006775",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006776",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006777",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006778",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006779",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006780",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006781",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006782",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006783",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006784",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006785",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006786",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006787",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006788",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006789",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006790",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006791",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006792",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006793",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006794",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006795",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006796",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006797",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006798",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006799",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006800",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006801",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006802",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006803",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006804",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006805",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006806",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006807",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006808",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006809",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006810",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006811",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006812",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006813",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006814",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006815",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006816",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006817",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006818",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006819",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006820",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006821",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006822",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006823",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006824",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006825",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006826",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006827",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006828",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006829",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006830",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006831",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006832",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006833",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006834",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006835",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006836",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006837",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006838",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006839",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006840",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006841",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006842",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006843",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006844",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006845",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006846",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006847",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006848",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006849",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006850",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "scenario",
+   "length": "medium"
+  }
+ ]
+}
