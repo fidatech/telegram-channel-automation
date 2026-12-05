@@ -1,0 +1,711 @@
+{
+ "batch": 57,
+ "first_number": 5551,
+ "last_number": 5650,
+ "size": 100,
+ "claimed_at": "2026-12-05T02:46:40Z",
+ "last_activity": "2026-12-05T02:46:40Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005551",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005552",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005553",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005554",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005555",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005556",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005557",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005558",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005559",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005560",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005561",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005562",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005563",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005564",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005565",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005566",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005567",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005568",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005569",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005570",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005571",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005572",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005573",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005574",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005575",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005576",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005577",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005578",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005579",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005580",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005581",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005582",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005583",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005584",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005585",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005586",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005587",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005588",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005589",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005590",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005591",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005592",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005593",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005594",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005595",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005596",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005597",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005598",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005599",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005600",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005601",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005602",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005603",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005604",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005605",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005606",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005607",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005608",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005609",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005610",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005611",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005612",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005613",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005614",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005615",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005616",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005617",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005618",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005619",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005620",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005621",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005622",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005623",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005624",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005625",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005626",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005627",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005628",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005629",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005630",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005631",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005632",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005633",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005634",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005635",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005636",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005637",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005638",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005639",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005640",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005641",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005642",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005643",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005644",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005645",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005646",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005647",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005648",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005649",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005650",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "educational_story",
+   "length": "short"
+  }
+ ]
+}
