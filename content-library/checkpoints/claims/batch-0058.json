@@ -1,0 +1,711 @@
+{
+ "batch": 58,
+ "first_number": 5651,
+ "last_number": 5750,
+ "size": 100,
+ "claimed_at": "2026-12-05T03:46:43Z",
+ "last_activity": "2026-12-05T03:46:43Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005651",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005652",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005653",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005654",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005655",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005656",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005657",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005658",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005659",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005660",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005661",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005662",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005663",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005664",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005665",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005666",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005667",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005668",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005669",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005670",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005671",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005672",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005673",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005674",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005675",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005676",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005677",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005678",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005679",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005680",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005681",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005682",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005683",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005684",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005685",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005686",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005687",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005688",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005689",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005690",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005691",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005692",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005693",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005694",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005695",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005696",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005697",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005698",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005699",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005700",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005701",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005702",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005703",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005704",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005705",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005706",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005707",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005708",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005709",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005710",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005711",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005712",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005713",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005714",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005715",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005716",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005717",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005718",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005719",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005720",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005721",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005722",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005723",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005724",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005725",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005726",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005727",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005728",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005729",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005730",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005731",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005732",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005733",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005734",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005735",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005736",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005737",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005738",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005739",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005740",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005741",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005742",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005743",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005744",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005745",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005746",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005747",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005748",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005749",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005750",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "medium"
+  }
+ ]
+}
