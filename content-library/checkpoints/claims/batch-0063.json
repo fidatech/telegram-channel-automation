@@ -1,0 +1,711 @@
+{
+ "batch": 63,
+ "first_number": 6151,
+ "last_number": 6250,
+ "size": 100,
+ "claimed_at": "2026-12-05T08:46:46Z",
+ "last_activity": "2026-12-05T08:46:46Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006151",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006152",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006153",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006154",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006155",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006156",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006157",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006158",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006159",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006160",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006161",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006162",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006163",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006164",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006165",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006166",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006167",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006168",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006169",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006170",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006171",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006172",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006173",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006174",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006175",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006176",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006177",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006178",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006179",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006180",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006181",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006182",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006183",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006184",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006185",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006186",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006187",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006188",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006189",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006190",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006191",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006192",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006193",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006194",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006195",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006196",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006197",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006198",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006199",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006200",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006201",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006202",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006203",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006204",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006205",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006206",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006207",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006208",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006209",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006210",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006211",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006212",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006213",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006214",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006215",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006216",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006217",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006218",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006219",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006220",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006221",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006222",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006223",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006224",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006225",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006226",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006227",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006228",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006229",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006230",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006231",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006232",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006233",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006234",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006235",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006236",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006237",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006238",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006239",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006240",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006241",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006242",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006243",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006244",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006245",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006246",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006247",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006248",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006249",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006250",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "short_fact",
+   "length": "short"
+  }
+ ]
+}
