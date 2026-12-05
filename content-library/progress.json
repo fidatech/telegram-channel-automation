@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 7050,
- "validated_topics": 7050,
+ "generated_topics": 7070,
+ "validated_topics": 7070,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 2950,
- "last_successful_batch": 71,
+ "remaining_topics": 2930,
+ "last_successful_batch": 72,
  "next_batch_number": 73,
  "next_content_number": 7151,
- "pashto_completed": 7050,
- "dari_completed": 7050,
- "image_prompts_completed": 7050,
- "claimed_batches_pending": [
-  72
- ],
+ "pashto_completed": 7070,
+ "dari_completed": 7070,
+ "image_prompts_completed": 7070,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 161,
@@ -48,7 +46,7 @@
    "target": 38
   },
   "dark-triad": {
-   "done": 101,
+   "done": 121,
    "target": 160
   },
   "psychological-self-defence": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T17:46:39Z"
+ "updated_at": "2026-12-05T17:53:17Z"
 }
