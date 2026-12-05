@@ -1,0 +1,711 @@
+{
+ "batch": 60,
+ "first_number": 5851,
+ "last_number": 5950,
+ "size": 100,
+ "claimed_at": "2026-12-05T05:46:48Z",
+ "last_activity": "2026-12-05T05:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-005851",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005852",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005853",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005854",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005855",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005856",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005857",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005858",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005859",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005860",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005861",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005862",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005863",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005864",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005865",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005866",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005867",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005868",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005869",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005870",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005871",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005872",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005873",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005874",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005875",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005876",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005877",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005878",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005879",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005880",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005881",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005882",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005883",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005884",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005885",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005886",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005887",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005888",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005889",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005890",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005891",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-005892",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005893",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005894",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005895",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005896",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005897",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005898",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005899",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005900",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005901",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005902",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005903",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005904",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005905",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005906",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005907",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005908",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005909",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005910",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005911",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005912",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005913",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005914",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005915",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005916",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005917",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005918",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005919",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005920",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005921",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005922",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005923",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005924",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005925",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005926",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005927",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005928",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005929",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005930",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005931",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005932",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005933",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005934",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005935",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005936",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005937",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005938",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005939",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005940",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005941",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005942",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-005943",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005944",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005945",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-005946",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005947",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005948",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005949",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-005950",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "medium"
+  }
+ ]
+}
