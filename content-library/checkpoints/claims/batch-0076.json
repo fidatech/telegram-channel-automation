@@ -1,0 +1,711 @@
+{
+ "batch": 76,
+ "first_number": 7451,
+ "last_number": 7550,
+ "size": 100,
+ "claimed_at": "2026-12-05T21:46:50Z",
+ "last_activity": "2026-12-05T21:46:50Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-007451",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007452",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007453",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007454",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007455",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007456",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007457",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007458",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007459",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007460",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007461",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007462",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007463",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007464",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007465",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007466",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007467",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007468",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007469",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007470",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007471",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007472",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007473",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007474",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007475",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007476",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007477",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007478",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007479",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007480",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007481",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007482",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007483",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007484",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007485",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007486",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007487",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007488",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007489",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007490",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007491",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007492",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007493",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007494",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007495",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007496",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007497",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007498",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007499",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007500",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007501",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007502",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007503",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007504",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007505",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007506",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007507",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007508",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007509",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007510",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007511",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007512",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007513",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007514",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007515",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007516",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007517",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007518",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007519",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007520",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007521",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007522",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007523",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007524",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007525",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007526",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007527",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007528",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007529",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007530",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007531",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007532",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007533",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007534",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007535",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007536",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007537",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007538",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007539",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007540",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007541",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007542",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007543",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007544",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007545",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007546",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007547",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007548",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007549",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007550",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "observation",
+   "length": "medium"
+  }
+ ]
+}
