@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 5950,
- "validated_topics": 5950,
+ "generated_topics": 5970,
+ "validated_topics": 5970,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 4050,
- "last_successful_batch": 60,
+ "remaining_topics": 4030,
+ "last_successful_batch": 61,
  "next_batch_number": 62,
  "next_content_number": 6051,
- "pashto_completed": 5950,
- "dari_completed": 5950,
- "image_prompts_completed": 5950,
- "claimed_batches_pending": [
-  61
- ],
+ "pashto_completed": 5970,
+ "dari_completed": 5970,
+ "image_prompts_completed": 5970,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 141,
@@ -100,7 +98,7 @@
    "target": 38
   },
   "power-dynamics": {
-   "done": 81,
+   "done": 101,
    "target": 160
   },
   "leadership-psychology": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-05T06:46:48Z"
+ "updated_at": "2026-12-05T06:55:41Z"
 }
