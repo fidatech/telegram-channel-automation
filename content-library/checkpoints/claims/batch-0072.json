@@ -1,0 +1,711 @@
+{
+ "batch": 72,
+ "first_number": 7051,
+ "last_number": 7150,
+ "size": 100,
+ "claimed_at": "2026-12-05T17:46:39Z",
+ "last_activity": "2026-12-05T17:46:39Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-007051",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007052",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007053",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007054",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007055",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007056",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007057",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007058",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007059",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007060",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007061",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007062",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007063",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007064",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007065",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007066",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007067",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007068",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007069",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007070",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007071",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007072",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007073",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007074",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007075",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007076",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007077",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007078",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007079",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007080",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007081",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007082",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007083",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007084",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007085",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007086",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007087",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007088",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007089",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007090",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007091",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007092",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007093",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007094",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007095",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007096",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007097",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007098",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007099",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007100",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007101",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007102",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007103",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007104",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007105",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007106",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007107",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007108",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007109",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007110",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007111",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007112",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007113",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007114",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007115",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007116",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007117",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007118",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007119",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007120",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007121",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007122",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007123",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007124",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007125",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007126",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007127",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007128",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007129",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007130",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007131",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007132",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007133",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007134",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007135",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007136",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007137",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007138",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007139",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007140",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007141",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007142",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007143",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007144",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007145",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007146",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007147",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007148",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007149",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007150",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "observation",
+   "length": "short"
+  }
+ ]
+}
