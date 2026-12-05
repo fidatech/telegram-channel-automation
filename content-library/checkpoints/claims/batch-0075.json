@@ -1,0 +1,711 @@
+{
+ "batch": 75,
+ "first_number": 7351,
+ "last_number": 7450,
+ "size": 100,
+ "claimed_at": "2026-12-05T20:46:36Z",
+ "last_activity": "2026-12-05T20:46:36Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-007351",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007352",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007353",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007354",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007355",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007356",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007357",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007358",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007359",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007360",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007361",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007362",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007363",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007364",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007365",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007366",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007367",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007368",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007369",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007370",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007371",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007372",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007373",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007374",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007375",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007376",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007377",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007378",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007379",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007380",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007381",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007382",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007383",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007384",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007385",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007386",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007387",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007388",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007389",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007390",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007391",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007392",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007393",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007394",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007395",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007396",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007397",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007398",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007399",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007400",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007401",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007402",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007403",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007404",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007405",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007406",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007407",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007408",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007409",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007410",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007411",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007412",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007413",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007414",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007415",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007416",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007417",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007418",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007419",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007420",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007421",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007422",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007423",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007424",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007425",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007426",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007427",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007428",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007429",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007430",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007431",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007432",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "hypothetical",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007433",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007434",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007435",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007436",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007437",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007438",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007439",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007440",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007441",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007442",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007443",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007444",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007445",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007446",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007447",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007448",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007449",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007450",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "question_answer",
+   "length": "medium"
+  }
+ ]
+}
