@@ -1,0 +1,711 @@
+{
+ "batch": 71,
+ "first_number": 6951,
+ "last_number": 7050,
+ "size": 100,
+ "claimed_at": "2026-12-05T16:46:48Z",
+ "last_activity": "2026-12-05T16:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006951",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006952",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006953",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006954",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006955",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006956",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006957",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006958",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006959",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006960",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006961",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006962",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006963",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006964",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006965",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006966",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006967",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006968",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006969",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006970",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006971",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006972",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006973",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006974",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006975",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006976",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006977",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006978",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006979",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006980",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006981",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006982",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006983",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006984",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006985",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006986",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006987",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006988",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006989",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006990",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006991",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006992",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006993",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006994",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006995",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006996",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006997",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006998",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006999",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007000",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007001",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007002",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007003",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007004",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007005",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007006",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007007",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007008",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007009",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007010",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007011",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007012",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007013",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007014",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007015",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007016",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007017",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007018",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007019",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007020",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007021",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007022",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007023",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007024",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007025",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007026",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007027",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007028",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007029",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007030",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007031",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007032",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007033",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007034",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007035",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007036",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007037",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007038",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007039",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007040",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007041",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007042",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007043",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007044",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007045",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007046",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007047",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007048",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007049",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007050",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "short_fact",
+   "length": "medium"
+  }
+ ]
+}
