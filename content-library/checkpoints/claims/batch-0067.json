@@ -1,0 +1,711 @@
+{
+ "batch": 67,
+ "first_number": 6551,
+ "last_number": 6650,
+ "size": 100,
+ "claimed_at": "2026-12-05T12:46:40Z",
+ "last_activity": "2026-12-05T12:46:40Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-006551",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006552",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006553",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006554",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006555",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006556",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006557",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006558",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006559",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006560",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006561",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006562",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006563",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006564",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006565",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006566",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006567",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006568",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006569",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006570",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006571",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006572",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006573",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006574",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006575",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006576",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006577",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006578",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006579",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006580",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006581",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006582",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006583",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006584",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006585",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-006586",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006587",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006588",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006589",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006590",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006591",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006592",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006593",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006594",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006595",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006596",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006597",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006598",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006599",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006600",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006601",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006602",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006603",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006604",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006605",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006606",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006607",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006608",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006609",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006610",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006611",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006612",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006613",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006614",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006615",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006616",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006617",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006618",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006619",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006620",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006621",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006622",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006623",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006624",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006625",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006626",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006627",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006628",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006629",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006630",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006631",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006632",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006633",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006634",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006635",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-006636",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006637",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006638",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006639",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006640",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006641",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006642",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006643",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006644",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006645",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006646",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006647",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-006648",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006649",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-006650",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "observation_list",
+   "length": "short"
+  }
+ ]
+}
