@@ -1,0 +1,711 @@
+{
+ "batch": 81,
+ "first_number": 7951,
+ "last_number": 8050,
+ "size": 100,
+ "claimed_at": "2026-12-06T02:46:37Z",
+ "last_activity": "2026-12-06T02:46:37Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-007951",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007952",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007953",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007954",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007955",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007956",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007957",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007958",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007959",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007960",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007961",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007962",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007963",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007964",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007965",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007966",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007967",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007968",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007969",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007970",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007971",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007972",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007973",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007974",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007975",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007976",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007977",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007978",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007979",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007980",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007981",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007982",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007983",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007984",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007985",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007986",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007987",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007988",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007989",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007990",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-007991",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-007992",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007993",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007994",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007995",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007996",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007997",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-007998",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-007999",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008000",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008001",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008002",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008003",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008004",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008005",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008006",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008007",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008008",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008009",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008010",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008011",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008012",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008013",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008014",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008015",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008016",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008017",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008018",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008019",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008020",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008021",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008022",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008023",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008024",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008025",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008026",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008027",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008028",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008029",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008030",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008031",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008032",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008033",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008034",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008035",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008036",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008037",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008038",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008039",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008040",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008041",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008042",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008043",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008044",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008045",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008046",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008047",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008048",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008049",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008050",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "practical_lesson",
+   "length": "short"
+  }
+ ]
+}
