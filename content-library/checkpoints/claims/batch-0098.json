@@ -1,0 +1,711 @@
+{
+ "batch": 98,
+ "first_number": 9651,
+ "last_number": 9750,
+ "size": 100,
+ "claimed_at": "2026-12-06T19:46:40Z",
+ "last_activity": "2026-12-06T19:46:40Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009651",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009652",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009653",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009654",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009655",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009656",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009657",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009658",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009659",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009660",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009661",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009662",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009663",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009664",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009665",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009666",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009667",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009668",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009669",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009670",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009671",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009672",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009673",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009674",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009675",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009676",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009677",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009678",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009679",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009680",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009681",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009682",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009683",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009684",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009685",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009686",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009687",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009688",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009689",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009690",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009691",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009692",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009693",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009694",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009695",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009696",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009697",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009698",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009699",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009700",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009701",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009702",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009703",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009704",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009705",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009706",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009707",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009708",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009709",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009710",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009711",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009712",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009713",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009714",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009715",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009716",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009717",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009718",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009719",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009720",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009721",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009722",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009723",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009724",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009725",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009726",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009727",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009728",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009729",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009730",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009731",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009732",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009733",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009734",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009735",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009736",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009737",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009738",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009739",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009740",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009741",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009742",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009743",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009744",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009745",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009746",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009747",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009748",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009749",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009750",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "explanation",
+   "length": "micro"
+  }
+ ]
+}
