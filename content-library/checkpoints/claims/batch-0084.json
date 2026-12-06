@@ -1,0 +1,711 @@
+{
+ "batch": 84,
+ "first_number": 8251,
+ "last_number": 8350,
+ "size": 100,
+ "claimed_at": "2026-12-06T05:46:50Z",
+ "last_activity": "2026-12-06T05:46:50Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008251",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008252",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008253",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008254",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008255",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008256",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008257",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008258",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008259",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008260",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008261",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008262",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008263",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008264",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008265",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008266",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008267",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008268",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008269",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008270",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008271",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008272",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008273",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008274",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008275",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008276",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008277",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008278",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008279",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008280",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008281",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008282",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008283",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008284",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008285",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008286",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008287",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008288",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008289",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008290",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008291",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008292",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008293",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008294",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008295",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008296",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008297",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008298",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008299",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008300",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008301",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008302",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008303",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008304",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008305",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008306",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008307",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008308",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008309",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008310",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008311",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008312",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008313",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008314",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008315",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008316",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008317",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008318",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008319",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008320",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008321",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008322",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008323",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008324",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008325",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008326",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008327",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008328",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008329",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008330",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008331",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008332",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008333",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008334",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008335",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008336",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008337",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008338",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008339",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008340",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008341",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008342",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008343",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008344",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008345",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008346",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008347",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008348",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008349",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008350",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "observation_list",
+   "length": "medium"
+  }
+ ]
+}
