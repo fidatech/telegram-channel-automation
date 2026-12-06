@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9030,
- "validated_topics": 9030,
+ "generated_topics": 9050,
+ "validated_topics": 9050,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 970,
+ "remaining_topics": 950,
  "last_successful_batch": 91,
  "next_batch_number": 92,
  "next_content_number": 9051,
- "pashto_completed": 9030,
- "dari_completed": 9030,
- "image_prompts_completed": 9030,
+ "pashto_completed": 9050,
+ "dari_completed": 9050,
+ "image_prompts_completed": 9050,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -138,7 +138,7 @@
    "target": 250
   },
   "betrayal-and-trust": {
-   "done": 141,
+   "done": 146,
    "target": 160
   },
   "friendship-psychology": {
@@ -206,7 +206,7 @@
    "target": 160
   },
   "self-awareness": {
-   "done": 145,
+   "done": 160,
    "target": 160
   },
   "digital-manipulation": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T13:10:22Z"
+ "updated_at": "2026-12-06T13:16:07Z"
 }
