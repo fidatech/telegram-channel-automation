@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 7930,
- "validated_topics": 7930,
+ "generated_topics": 7950,
+ "validated_topics": 7950,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 2070,
+ "remaining_topics": 2050,
  "last_successful_batch": 80,
  "next_batch_number": 81,
  "next_content_number": 7951,
- "pashto_completed": 7930,
- "dari_completed": 7930,
- "image_prompts_completed": 7930,
+ "pashto_completed": 7950,
+ "dari_completed": 7950,
+ "image_prompts_completed": 7950,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -62,7 +62,7 @@
    "target": 250
   },
   "human-motivation": {
-   "done": 121,
+   "done": 131,
    "target": 160
   },
   "decision-making": {
@@ -190,7 +190,7 @@
    "target": 160
   },
   "memory-and-attention": {
-   "done": 131,
+   "done": 141,
    "target": 160
   },
   "psychological-misconceptions": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T02:13:10Z"
+ "updated_at": "2026-12-06T02:19:23Z"
 }
