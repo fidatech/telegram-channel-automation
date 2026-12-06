@@ -1,0 +1,711 @@
+{
+ "batch": 100,
+ "first_number": 9851,
+ "last_number": 9950,
+ "size": 100,
+ "claimed_at": "2026-12-06T21:46:43Z",
+ "last_activity": "2026-12-06T21:46:43Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009851",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009852",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009853",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009854",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Family dynamics",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009855",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Long-term commitment",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009856",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Trust",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009857",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Communication in couples",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009858",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Respect",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009859",
+   "category": "relationship-psychology",
+   "subcategory_hint": "Conflict in relationships",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009860",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009861",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009862",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009863",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009864",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009865",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009866",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009867",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009868",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009869",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009870",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009871",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009872",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009873",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009874",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009875",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009876",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009877",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009878",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009879",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009880",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009881",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009882",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009883",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009884",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009885",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009886",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009887",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009888",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009889",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009890",
+   "category": "decision-making",
+   "subcategory_hint": "Framing",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009891",
+   "category": "decision-making",
+   "subcategory_hint": "Regret",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009892",
+   "category": "decision-making",
+   "subcategory_hint": "Decision fatigue",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009893",
+   "category": "decision-making",
+   "subcategory_hint": "Choice overload",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009894",
+   "category": "decision-making",
+   "subcategory_hint": "Intuition vs analysis",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009895",
+   "category": "decision-making",
+   "subcategory_hint": "Risk perception",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009896",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009897",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009898",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009899",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009900",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009901",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009902",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009903",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009904",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009905",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009906",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009907",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009908",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009909",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009910",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009911",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009912",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009913",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009914",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009915",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009916",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009917",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009918",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009919",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009920",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009921",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009922",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009923",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009924",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009925",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009926",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009927",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009928",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009929",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009930",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009931",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009932",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009933",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009934",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009935",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Commitment and consistency",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009936",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Liking",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009937",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009938",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Social proof",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009939",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Authority",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009940",
+   "category": "influence-and-persuasion",
+   "subcategory_hint": "Scarcity",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009941",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009942",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009943",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009944",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009945",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009946",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009947",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009948",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009949",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009950",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "observation",
+   "length": "micro"
+  }
+ ]
+}
