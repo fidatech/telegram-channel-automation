@@ -1,0 +1,711 @@
+{
+ "batch": 82,
+ "first_number": 8051,
+ "last_number": 8150,
+ "size": 100,
+ "claimed_at": "2026-12-06T03:46:42Z",
+ "last_activity": "2026-12-06T03:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008051",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008052",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008053",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008054",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008055",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008056",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008057",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008058",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008059",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008060",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008061",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008062",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008063",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008064",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008065",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008066",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008067",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008068",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008069",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008070",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008071",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008072",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008073",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008074",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008075",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008076",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008077",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008078",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008079",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008080",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008081",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008082",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008083",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008084",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008085",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008086",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008087",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008088",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008089",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008090",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008091",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008092",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008093",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008094",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008095",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008096",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008097",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008098",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008099",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008100",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008101",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008102",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008103",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008104",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008105",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008106",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008107",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008108",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008109",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008110",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008111",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008112",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008113",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008114",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008115",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008116",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008117",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008118",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008119",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008120",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008121",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008122",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008123",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008124",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008125",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008126",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008127",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008128",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008129",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008130",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008131",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008132",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008133",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008134",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008135",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008136",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008137",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008138",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008139",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008140",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008141",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008142",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008143",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008144",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008145",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008146",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008147",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008148",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008149",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008150",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "short"
+  }
+ ]
+}
