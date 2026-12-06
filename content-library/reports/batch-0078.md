@@ -1,9 +1,9 @@
 # Batch 78 validation
 
-- Items in file: 80 (claimed 100)
-- Accepted: 80
+- Items in file: 100 (claimed 100)
+- Accepted: 100
 - Rejected: 0
-- Not written yet: 20 (DP-007731…DP-007750)
+- Not written yet: 0
 - Unreadable lines: 0
 
 ## DP-007691
@@ -15,3 +15,7 @@
 - ⚠️ dari: 1042 characters, over the 1024-character photo caption
 ## DP-007729
 - ⚠️ dari: 1042 characters, over the 1024-character photo caption
+## DP-007736
+- ⚠️ dari: 1036 characters, over the 1024-character photo caption
+## DP-007750
+- ⚠️ dari: 1055 characters, over the 1024-character photo caption
