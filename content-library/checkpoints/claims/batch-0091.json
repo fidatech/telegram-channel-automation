@@ -1,0 +1,711 @@
+{
+ "batch": 91,
+ "first_number": 8951,
+ "last_number": 9050,
+ "size": 100,
+ "claimed_at": "2026-12-06T12:46:44Z",
+ "last_activity": "2026-12-06T12:46:44Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008951",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008952",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008953",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008954",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008955",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008956",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008957",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008958",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008959",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008960",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008961",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008962",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008963",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008964",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008965",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit loop",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008966",
+   "category": "habit-formation",
+   "subcategory_hint": "Breaking bad habits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008967",
+   "category": "habit-formation",
+   "subcategory_hint": "Tiny habits",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008968",
+   "category": "habit-formation",
+   "subcategory_hint": "Habit stacking",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008969",
+   "category": "habit-formation",
+   "subcategory_hint": "Relapse",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008970",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008971",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008972",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008973",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008974",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008975",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008976",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008977",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008978",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008979",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008980",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008981",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008982",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008983",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008984",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008985",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008986",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008987",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008988",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008989",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008990",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008991",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008992",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008993",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008994",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008995",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008996",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008997",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008998",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008999",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009000",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009001",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009002",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009003",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009004",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009005",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009006",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009007",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009008",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009009",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009010",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009011",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009012",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009013",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009014",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009015",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009016",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009017",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009018",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009019",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009020",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009021",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009022",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Trust in leaders",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009023",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Toxic leadership",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009024",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Motivating teams",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009025",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Feedback",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009026",
+   "category": "leadership-psychology",
+   "subcategory_hint": "Decision responsibility",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009027",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009028",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009029",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009030",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009031",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009032",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009033",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009034",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009035",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009036",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009037",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009038",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009039",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009040",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009041",
+   "category": "self-awareness",
+   "subcategory_hint": "Blind spots",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009042",
+   "category": "self-awareness",
+   "subcategory_hint": "Values",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009043",
+   "category": "self-awareness",
+   "subcategory_hint": "Self-reflection",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009044",
+   "category": "self-awareness",
+   "subcategory_hint": "Feedback from others",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009045",
+   "category": "self-awareness",
+   "subcategory_hint": "Inner critic",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009046",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009047",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009048",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009049",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009050",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "self_protection",
+   "length": "medium"
+  }
+ ]
+}
