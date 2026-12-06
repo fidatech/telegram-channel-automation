@@ -1,10 +1,8 @@
 # Batch 83 validation
 
-- Items in file: 29 (claimed 100)
-- Accepted: 29
+- Items in file: 39 (claimed 100)
+- Accepted: 39
 - Rejected: 0
-- Not written yet: 71 (DP-008180…DP-008250)
+- Not written yet: 61 (DP-008190…DP-008250)
 - Unreadable lines: 0
-
-⚠️ dari: 5 of 29 opening lines start with «در» — vary the openings
 
