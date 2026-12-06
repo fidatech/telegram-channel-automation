@@ -1,0 +1,711 @@
+{
+ "batch": 99,
+ "first_number": 9751,
+ "last_number": 9850,
+ "size": 100,
+ "claimed_at": "2026-12-06T20:46:52Z",
+ "last_activity": "2026-12-06T20:46:52Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009751",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009752",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009753",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009754",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009755",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009756",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009757",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009758",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009759",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009760",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009761",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009762",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009763",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009764",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009765",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009766",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009767",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Moving the goalposts",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009768",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Divide and conquer",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009769",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "False urgency",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009770",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009771",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009772",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009773",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009774",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009775",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009776",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009777",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009778",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009779",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009780",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009781",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009782",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009783",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009784",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009785",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009786",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009787",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009788",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009789",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009790",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009791",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009792",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009793",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009794",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009795",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009796",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009797",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009798",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009799",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009800",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009801",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009802",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009803",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009804",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009805",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009806",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009807",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009808",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009809",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009810",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009811",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009812",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009813",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009814",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009815",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009816",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009817",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009818",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009819",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009820",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009821",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009822",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009823",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009824",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009825",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009826",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009827",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009828",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009829",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009830",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009831",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009832",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009833",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009834",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009835",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009836",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009837",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009838",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009839",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009840",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009841",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009842",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009843",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009844",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009845",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009846",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009847",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009848",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009849",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009850",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "reflection",
+   "length": "medium"
+  }
+ ]
+}
