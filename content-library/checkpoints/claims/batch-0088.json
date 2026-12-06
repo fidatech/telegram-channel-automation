@@ -1,0 +1,711 @@
+{
+ "batch": 88,
+ "first_number": 8651,
+ "last_number": 8750,
+ "size": 100,
+ "claimed_at": "2026-12-06T09:46:40Z",
+ "last_activity": "2026-12-06T09:46:40Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008651",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008652",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008653",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008654",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008655",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008656",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008657",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008658",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008659",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008660",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008661",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008662",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008663",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008664",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008665",
+   "category": "body-language",
+   "subcategory_hint": "Context and clusters",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008666",
+   "category": "body-language",
+   "subcategory_hint": "Facial expressions",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008667",
+   "category": "body-language",
+   "subcategory_hint": "Posture",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008668",
+   "category": "body-language",
+   "subcategory_hint": "Eye contact myths",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008669",
+   "category": "body-language",
+   "subcategory_hint": "Hands and gestures",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008670",
+   "category": "body-language",
+   "subcategory_hint": "Personal space",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008671",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008672",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008673",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008674",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008675",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008676",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008677",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008678",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008679",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008680",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008681",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008682",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008683",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008684",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008685",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Digital boundaries",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008686",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Types of boundaries",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008687",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Saying no without guilt",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008688",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Family boundaries",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008689",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundaries at work",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008690",
+   "category": "personal-boundaries",
+   "subcategory_hint": "Boundary violations",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008691",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008692",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008693",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008694",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008695",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008696",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008697",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008698",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008699",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008700",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008701",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008702",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008703",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008704",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008705",
+   "category": "social-psychology",
+   "subcategory_hint": "Social roles",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008706",
+   "category": "social-psychology",
+   "subcategory_hint": "Conformity",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008707",
+   "category": "social-psychology",
+   "subcategory_hint": "Obedience",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008708",
+   "category": "social-psychology",
+   "subcategory_hint": "Bystander effect",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008709",
+   "category": "social-psychology",
+   "subcategory_hint": "First impressions",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008710",
+   "category": "social-psychology",
+   "subcategory_hint": "In-groups and out-groups",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008711",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008712",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008713",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008714",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008715",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008716",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008717",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008718",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008719",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008720",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008721",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008722",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008723",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008724",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008725",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Emotional blackmail",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008726",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Guilt-based pressure",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008727",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Fear and threats",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008728",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Shame tactics",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008729",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Love bombing",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008730",
+   "category": "emotional-manipulation",
+   "subcategory_hint": "Playing the victim",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008731",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008732",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008733",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008734",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008735",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008736",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008737",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008738",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008739",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008740",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008741",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008742",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008743",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008744",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008745",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Trauma bonding",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008746",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Control",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008747",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Jealousy",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008748",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Isolation",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008749",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Constant criticism",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008750",
+   "category": "toxic-relationship-patterns",
+   "subcategory_hint": "Hot and cold behaviour",
+   "format": "research_summary",
+   "length": "short"
+  }
+ ]
+}
