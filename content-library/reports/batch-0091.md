@@ -1,10 +1,10 @@
 # Batch 91 validation
 
-- Items in file: 40 (claimed 100)
-- Accepted: 40
+- Items in file: 60 (claimed 100)
+- Accepted: 60
 - Rejected: 0
-- Not written yet: 60 (DP-008991…DP-009050)
+- Not written yet: 40 (DP-009011…DP-009050)
 - Unreadable lines: 0
 
-⚠️ dari: 7 of 40 opening lines start with «در» — vary the openings
+⚠️ dari: 10 of 60 opening lines start with «در» — vary the openings
 
