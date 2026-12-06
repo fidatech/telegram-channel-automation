@@ -1,0 +1,711 @@
+{
+ "batch": 90,
+ "first_number": 8851,
+ "last_number": 8950,
+ "size": 100,
+ "claimed_at": "2026-12-06T11:46:43Z",
+ "last_activity": "2026-12-06T11:46:43Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008851",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008852",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008853",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008854",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008855",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008856",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008857",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008858",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008859",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008860",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008861",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008862",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008863",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008864",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008865",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008866",
+   "category": "human-motivation",
+   "subcategory_hint": "Goals",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008867",
+   "category": "human-motivation",
+   "subcategory_hint": "Rewards",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008868",
+   "category": "human-motivation",
+   "subcategory_hint": "Autonomy and mastery",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008869",
+   "category": "human-motivation",
+   "subcategory_hint": "Procrastination",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008870",
+   "category": "human-motivation",
+   "subcategory_hint": "Intrinsic vs extrinsic",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008871",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008872",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008873",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008874",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008875",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008876",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008877",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008878",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008879",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008880",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008881",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008882",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008883",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008884",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008885",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008886",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008887",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008888",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008889",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008890",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008891",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008892",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008893",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008894",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008895",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008896",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008897",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008898",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008899",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008900",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008901",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008902",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008903",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008904",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008905",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008906",
+   "category": "online-scams",
+   "subcategory_hint": "Phishing",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008907",
+   "category": "online-scams",
+   "subcategory_hint": "Fake relatives",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008908",
+   "category": "online-scams",
+   "subcategory_hint": "Romance scams",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008909",
+   "category": "online-scams",
+   "subcategory_hint": "Fake investments",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008910",
+   "category": "online-scams",
+   "subcategory_hint": "Urgency in scams",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008911",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "case_study",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008912",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008913",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008914",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008915",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008916",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008917",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008918",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008919",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008920",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008921",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008922",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008923",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008924",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008925",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008926",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "All-or-nothing thinking",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008927",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Catastrophising",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008928",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Mind reading",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008929",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Personalisation",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008930",
+   "category": "cognitive-distortions",
+   "subcategory_hint": "Overgeneralisation",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008931",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008932",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008933",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008934",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008935",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008936",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008937",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008938",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008939",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008940",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008941",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008942",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008943",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008944",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008945",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Left brain vs right brain",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008946",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "10 percent of the brain",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008947",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Venting anger",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008948",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Learning styles",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008949",
+   "category": "psychological-misconceptions",
+   "subcategory_hint": "Lie detection myths",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008950",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "observation_list",
+   "length": "short"
+  }
+ ]
+}
