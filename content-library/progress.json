@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 8150,
- "validated_topics": 8150,
+ "generated_topics": 8179,
+ "validated_topics": 8179,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 1850,
- "last_successful_batch": 82,
+ "remaining_topics": 1821,
+ "last_successful_batch": 83,
  "next_batch_number": 84,
  "next_content_number": 8251,
- "pashto_completed": 8150,
- "dari_completed": 8150,
- "image_prompts_completed": 8150,
- "claimed_batches_pending": [
-  83
- ],
+ "pashto_completed": 8179,
+ "dari_completed": 8179,
+ "image_prompts_completed": 8179,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 201,
@@ -112,7 +110,7 @@
    "target": 250
   },
   "self-respect": {
-   "done": 121,
+   "done": 130,
    "target": 160
   },
   "self-discipline": {
@@ -156,7 +154,7 @@
    "target": 160
   },
   "consumer-psychology": {
-   "done": 121,
+   "done": 141,
    "target": 160
   },
   "financial-behaviour": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T04:46:38Z"
+ "updated_at": "2026-12-06T05:01:56Z"
 }
