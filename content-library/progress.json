@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 7990,
- "validated_topics": 7990,
+ "generated_topics": 8010,
+ "validated_topics": 8010,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 2010,
+ "remaining_topics": 1990,
  "last_successful_batch": 81,
  "next_batch_number": 82,
  "next_content_number": 8051,
- "pashto_completed": 7990,
- "dari_completed": 7990,
- "image_prompts_completed": 7990,
+ "pashto_completed": 8010,
+ "dari_completed": 8010,
+ "image_prompts_completed": 8010,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -142,7 +142,7 @@
    "target": 160
   },
   "friendship-psychology": {
-   "done": 121,
+   "done": 141,
    "target": 160
   },
   "workplace-psychology": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T03:06:44Z"
+ "updated_at": "2026-12-06T03:14:39Z"
 }
