@@ -930,6 +930,12 @@
    "author": "Nicholas A. Christakis and James H. Fowler",
    "tag": "Connected_Christakis_Fowler",
    "match": "connected"
+  },
+  {
+   "title": "Foolproof: Why Misinformation Infects Our Minds and How to Build Immunity",
+   "author": "Sander van der Linden",
+   "tag": "Foolproof",
+   "match": "foolproof"
   }
  ]
 }
