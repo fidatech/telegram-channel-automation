@@ -1,0 +1,711 @@
+{
+ "batch": 83,
+ "first_number": 8151,
+ "last_number": 8250,
+ "size": 100,
+ "claimed_at": "2026-12-06T04:46:37Z",
+ "last_activity": "2026-12-06T04:46:37Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008151",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008152",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008153",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008154",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008155",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008156",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008157",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008158",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008159",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008160",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008161",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008162",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008163",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008164",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008165",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008166",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008167",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008168",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008169",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008170",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008171",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008172",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008173",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008174",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008175",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008176",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008177",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008178",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008179",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008180",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008181",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008182",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008183",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008184",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008185",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008186",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008187",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008188",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008189",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008190",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008191",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008192",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008193",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008194",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008195",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008196",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008197",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008198",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008199",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008200",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008201",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008202",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008203",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008204",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008205",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008206",
+   "category": "social-pressure",
+   "subcategory_hint": "What will people say",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008207",
+   "category": "social-pressure",
+   "subcategory_hint": "Family expectations",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008208",
+   "category": "social-pressure",
+   "subcategory_hint": "Standing alone",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008209",
+   "category": "social-pressure",
+   "subcategory_hint": "Pressure online",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008210",
+   "category": "social-pressure",
+   "subcategory_hint": "Peer pressure",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008211",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008212",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008213",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008214",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008215",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008216",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008217",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008218",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008219",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008220",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008221",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008222",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008223",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008224",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008225",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008226",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad in relationships",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008227",
+   "category": "dark-triad",
+   "subcategory_hint": "Dark Triad at work",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008228",
+   "category": "dark-triad",
+   "subcategory_hint": "Light Triad",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008229",
+   "category": "dark-triad",
+   "subcategory_hint": "Measuring traits",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008230",
+   "category": "dark-triad",
+   "subcategory_hint": "What the Dark Triad is",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008231",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008232",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008233",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008234",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008235",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008236",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008237",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008238",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008239",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008240",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008241",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008242",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008243",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008244",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008245",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008246",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008247",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008248",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008249",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008250",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "short_fact",
+   "length": "short"
+  }
+ ]
+}
