@@ -1,0 +1,711 @@
+{
+ "batch": 85,
+ "first_number": 8351,
+ "last_number": 8450,
+ "size": 100,
+ "claimed_at": "2026-12-06T06:46:37Z",
+ "last_activity": "2026-12-06T06:46:37Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008351",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008352",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008353",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008354",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008355",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008356",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008357",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008358",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008359",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008360",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008361",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008362",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008363",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008364",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008365",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008366",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008367",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008368",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008369",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008370",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008371",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008372",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008373",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008374",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008375",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008376",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008377",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008378",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008379",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008380",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008381",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008382",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008383",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008384",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008385",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008386",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "After betrayal",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008387",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Forgiveness",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008388",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Rebuilding trust",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008389",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Trusting again",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008390",
+   "category": "betrayal-and-trust",
+   "subcategory_hint": "Signs of fading trust",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008391",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008392",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008393",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008394",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008395",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008396",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008397",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008398",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008399",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008400",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008401",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008402",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008403",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008404",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008405",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008406",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008407",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008408",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008409",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008410",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008411",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008412",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008413",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008414",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008415",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008416",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008417",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008418",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008419",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008420",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008421",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008422",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008423",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008424",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008425",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008426",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008427",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008428",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008429",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008430",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008431",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008432",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008433",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008434",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008435",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008436",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008437",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008438",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008439",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008440",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008441",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008442",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008443",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008444",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008445",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008446",
+   "category": "power-dynamics",
+   "subcategory_hint": "Hidden power",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008447",
+   "category": "power-dynamics",
+   "subcategory_hint": "Dependence",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008448",
+   "category": "power-dynamics",
+   "subcategory_hint": "Status games",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008449",
+   "category": "power-dynamics",
+   "subcategory_hint": "Balancing power",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008450",
+   "category": "power-dynamics",
+   "subcategory_hint": "Power and empathy",
+   "format": "scenario",
+   "length": "medium"
+  }
+ ]
+}
