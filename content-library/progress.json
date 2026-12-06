@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9130,
- "validated_topics": 9130,
+ "generated_topics": 9150,
+ "validated_topics": 9150,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 870,
+ "remaining_topics": 850,
  "last_successful_batch": 92,
  "next_batch_number": 93,
  "next_content_number": 9151,
- "pashto_completed": 9130,
- "dari_completed": 9130,
- "image_prompts_completed": 9130,
+ "pashto_completed": 9150,
+ "dari_completed": 9150,
+ "image_prompts_completed": 9150,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -150,7 +150,7 @@
    "target": 160
   },
   "business-psychology": {
-   "done": 145,
+   "done": 160,
    "target": 160
   },
   "consumer-psychology": {
@@ -162,7 +162,7 @@
    "target": 160
   },
   "attachment-patterns": {
-   "done": 141,
+   "done": 146,
    "target": 160
   },
   "fear-and-anxiety": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T14:10:35Z"
+ "updated_at": "2026-12-06T14:16:07Z"
 }
