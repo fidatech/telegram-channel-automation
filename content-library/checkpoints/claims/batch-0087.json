@@ -1,0 +1,711 @@
+{
+ "batch": 87,
+ "first_number": 8551,
+ "last_number": 8650,
+ "size": 100,
+ "claimed_at": "2026-12-06T08:46:39Z",
+ "last_activity": "2026-12-06T08:46:39Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008551",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008552",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008553",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008554",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008555",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008556",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008557",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008558",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008559",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008560",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008561",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008562",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008563",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008564",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008565",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Spotting red flags early",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008566",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Saying no",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008567",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Delaying decisions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008568",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Grey rock",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008569",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Documenting facts",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008570",
+   "category": "psychological-self-defence",
+   "subcategory_hint": "Getting outside perspective",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008571",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008572",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008573",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008574",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008575",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008576",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008577",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008578",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008579",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008580",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008581",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008582",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008583",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008584",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008585",
+   "category": "communication-psychology",
+   "subcategory_hint": "Silence",
+   "format": "warning",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008586",
+   "category": "communication-psychology",
+   "subcategory_hint": "Active listening",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008587",
+   "category": "communication-psychology",
+   "subcategory_hint": "Tone of voice",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008588",
+   "category": "communication-psychology",
+   "subcategory_hint": "Asking good questions",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008589",
+   "category": "communication-psychology",
+   "subcategory_hint": "Difficult conversations",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008590",
+   "category": "communication-psychology",
+   "subcategory_hint": "Misunderstandings",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008591",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008592",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008593",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008594",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008595",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008596",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008597",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008598",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008599",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008600",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008601",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008602",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008603",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008604",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008605",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Emotional vocabulary",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008606",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Self-awareness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008607",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Empathy",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008608",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Reading emotions",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008609",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Managing emotions",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008610",
+   "category": "emotional-intelligence",
+   "subcategory_hint": "Social skills",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008611",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008612",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008613",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008614",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008615",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008616",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008617",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008618",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008619",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008620",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008621",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "myth_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008622",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008623",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008624",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008625",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008626",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008627",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008628",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008629",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008630",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008631",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008632",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008633",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008634",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008635",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008636",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008637",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008638",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008639",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008640",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008641",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008642",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008643",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008644",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008645",
+   "category": "human-behaviour",
+   "subcategory_hint": "Behaviour under stress",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008646",
+   "category": "human-behaviour",
+   "subcategory_hint": "Everyday habits",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008647",
+   "category": "human-behaviour",
+   "subcategory_hint": "Status and respect",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008648",
+   "category": "human-behaviour",
+   "subcategory_hint": "Reciprocity",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008649",
+   "category": "human-behaviour",
+   "subcategory_hint": "Curiosity",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008650",
+   "category": "human-behaviour",
+   "subcategory_hint": "Self-interest and fairness",
+   "format": "explanation",
+   "length": "medium"
+  }
+ ]
+}
