@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 8410,
- "validated_topics": 8410,
+ "generated_topics": 8430,
+ "validated_topics": 8430,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 1590,
+ "remaining_topics": 1570,
  "last_successful_batch": 85,
  "next_batch_number": 86,
  "next_content_number": 8451,
- "pashto_completed": 8410,
- "dari_completed": 8410,
- "image_prompts_completed": 8410,
+ "pashto_completed": 8430,
+ "dari_completed": 8430,
+ "image_prompts_completed": 8430,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -146,7 +146,7 @@
    "target": 160
   },
   "workplace-psychology": {
-   "done": 121,
+   "done": 141,
    "target": 160
   },
   "business-psychology": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T07:06:00Z"
+ "updated_at": "2026-12-06T07:11:46Z"
 }
