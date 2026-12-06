@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9970,
- "validated_topics": 9970,
+ "generated_topics": 9990,
+ "validated_topics": 9990,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 30,
+ "remaining_topics": 10,
  "last_successful_batch": 101,
  "next_batch_number": 102,
  "next_content_number": 10001,
- "pashto_completed": 9970,
- "dari_completed": 9970,
- "image_prompts_completed": 9970,
+ "pashto_completed": 9990,
+ "dari_completed": 9990,
+ "image_prompts_completed": 9990,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -78,7 +78,7 @@
    "target": 160
   },
   "body-language": {
-   "done": 243,
+   "done": 250,
    "target": 250
   },
   "communication-psychology": {
@@ -114,7 +114,7 @@
    "target": 160
   },
   "self-discipline": {
-   "done": 242,
+   "done": 246,
    "target": 250
   },
   "emotional-control": {
@@ -130,7 +130,7 @@
    "target": 250
   },
   "toxic-relationship-patterns": {
-   "done": 241,
+   "done": 250,
    "target": 250
   },
   "personal-boundaries": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T22:56:19Z"
+ "updated_at": "2026-12-06T23:00:53Z"
 }
