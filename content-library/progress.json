@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9190,
- "validated_topics": 9190,
+ "generated_topics": 9200,
+ "validated_topics": 9200,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 810,
+ "remaining_topics": 800,
  "last_successful_batch": 93,
  "next_batch_number": 94,
  "next_content_number": 9251,
- "pashto_completed": 9190,
- "dari_completed": 9190,
- "image_prompts_completed": 9190,
+ "pashto_completed": 9200,
+ "dari_completed": 9200,
+ "image_prompts_completed": 9200,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -170,7 +170,7 @@
    "target": 160
   },
   "anger-management": {
-   "done": 143,
+   "done": 153,
    "target": 160
   },
   "psychological-resilience": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T14:59:14Z"
+ "updated_at": "2026-12-06T15:02:27Z"
 }
