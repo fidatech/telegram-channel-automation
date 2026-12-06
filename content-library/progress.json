@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 9150,
- "validated_topics": 9150,
+ "generated_topics": 9170,
+ "validated_topics": 9170,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 850,
- "last_successful_batch": 92,
+ "remaining_topics": 830,
+ "last_successful_batch": 93,
  "next_batch_number": 94,
  "next_content_number": 9251,
- "pashto_completed": 9150,
- "dari_completed": 9150,
- "image_prompts_completed": 9150,
- "claimed_batches_pending": [
-  93
- ],
+ "pashto_completed": 9170,
+ "dari_completed": 9170,
+ "image_prompts_completed": 9170,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 221,
@@ -120,7 +118,7 @@
    "target": 250
   },
   "emotional-control": {
-   "done": 141,
+   "done": 142,
    "target": 160
   },
   "critical-thinking": {
@@ -144,7 +142,7 @@
    "target": 160
   },
   "friendship-psychology": {
-   "done": 141,
+   "done": 160,
    "target": 160
   },
   "workplace-psychology": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T14:46:49Z"
+ "updated_at": "2026-12-06T14:53:19Z"
 }
