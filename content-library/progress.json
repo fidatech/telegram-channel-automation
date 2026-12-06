@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 8690,
- "validated_topics": 8690,
+ "generated_topics": 8710,
+ "validated_topics": 8710,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 1310,
+ "remaining_topics": 1290,
  "last_successful_batch": 88,
  "next_batch_number": 89,
  "next_content_number": 8751,
- "pashto_completed": 8690,
- "dari_completed": 8690,
- "image_prompts_completed": 8690,
+ "pashto_completed": 8710,
+ "dari_completed": 8710,
+ "image_prompts_completed": 8710,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -70,7 +70,7 @@
    "target": 250
   },
   "social-psychology": {
-   "done": 201,
+   "done": 221,
    "target": 250
   },
   "personality-psychology": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T10:00:10Z"
+ "updated_at": "2026-12-06T10:08:39Z"
 }
