@@ -1,10 +1,10 @@
 # Batch 85 validation
 
-- Items in file: 20 (claimed 100)
-- Accepted: 20
+- Items in file: 40 (claimed 100)
+- Accepted: 40
 - Rejected: 0
-- Not written yet: 80 (DP-008371…DP-008450)
+- Not written yet: 60 (DP-008391…DP-008450)
 - Unreadable lines: 0
 
-⚠️ pashto: 5 of 20 opening lines start with «د» — vary the openings
-
+## DP-008388
+- ⚠️ similar to DP-005605 (similarity 0.64)
