@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9570,
- "validated_topics": 9570,
+ "generated_topics": 9590,
+ "validated_topics": 9590,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 430,
+ "remaining_topics": 410,
  "last_successful_batch": 97,
  "next_batch_number": 98,
  "next_content_number": 9651,
- "pashto_completed": 9570,
- "dari_completed": 9570,
- "image_prompts_completed": 9570,
+ "pashto_completed": 9590,
+ "dari_completed": 9590,
+ "image_prompts_completed": 9590,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -78,7 +78,7 @@
    "target": 160
   },
   "body-language": {
-   "done": 221,
+   "done": 241,
    "target": 250
   },
   "communication-psychology": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T18:54:37Z"
+ "updated_at": "2026-12-06T19:00:54Z"
 }
