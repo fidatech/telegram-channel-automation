@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9890,
- "validated_topics": 9890,
+ "generated_topics": 9910,
+ "validated_topics": 9910,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 110,
+ "remaining_topics": 90,
  "last_successful_batch": 100,
  "next_batch_number": 101,
  "next_content_number": 9951,
- "pashto_completed": 9890,
- "dari_completed": 9890,
- "image_prompts_completed": 9890,
+ "pashto_completed": 9910,
+ "dari_completed": 9910,
+ "image_prompts_completed": 9910,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -26,7 +26,7 @@
    "target": 250
   },
   "emotional-manipulation": {
-   "done": 241,
+   "done": 250,
    "target": 250
   },
   "gaslighting": {
@@ -50,7 +50,7 @@
    "target": 160
   },
   "psychological-self-defence": {
-   "done": 241,
+   "done": 247,
    "target": 250
   },
   "emotional-intelligence": {
@@ -66,7 +66,7 @@
    "target": 160
   },
   "decision-making": {
-   "done": 245,
+   "done": 250,
    "target": 250
   },
   "social-psychology": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T22:05:10Z"
+ "updated_at": "2026-12-06T22:13:44Z"
 }
