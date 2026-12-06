@@ -1,0 +1,711 @@
+{
+ "batch": 92,
+ "first_number": 9051,
+ "last_number": 9150,
+ "size": 100,
+ "claimed_at": "2026-12-06T13:46:42Z",
+ "last_activity": "2026-12-06T13:46:42Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009051",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009052",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009053",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009054",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009055",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009056",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009057",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009058",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009059",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009060",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009061",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009062",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009063",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009064",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009065",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Listening first",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009066",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Calm language",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009067",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Finding common ground",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009068",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Apologising",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009069",
+   "category": "conflict-resolution",
+   "subcategory_hint": "Mediation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009070",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "observation_list",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009071",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009072",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009073",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009074",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009075",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009076",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009077",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009078",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009079",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009080",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009081",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009082",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009083",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009084",
+   "category": "critical-thinking",
+   "subcategory_hint": "Evidence",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009085",
+   "category": "critical-thinking",
+   "subcategory_hint": "Logical fallacies",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009086",
+   "category": "critical-thinking",
+   "subcategory_hint": "Questioning sources",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009087",
+   "category": "critical-thinking",
+   "subcategory_hint": "Rumours",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009088",
+   "category": "critical-thinking",
+   "subcategory_hint": "Changing your mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009089",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009090",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009091",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009092",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009093",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009094",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009095",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009096",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009097",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009098",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009099",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009100",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009101",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009102",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009103",
+   "category": "self-respect",
+   "subcategory_hint": "Self-worth",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009104",
+   "category": "self-respect",
+   "subcategory_hint": "People-pleasing",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009105",
+   "category": "self-respect",
+   "subcategory_hint": "Keeping promises to yourself",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009106",
+   "category": "self-respect",
+   "subcategory_hint": "Dignity in conflict",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009107",
+   "category": "self-respect",
+   "subcategory_hint": "Accepting respect",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009108",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009109",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009110",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009111",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009112",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009113",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009114",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009115",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009116",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009117",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009118",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009119",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009120",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009121",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009122",
+   "category": "personality-psychology",
+   "subcategory_hint": "Big Five traits",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009123",
+   "category": "personality-psychology",
+   "subcategory_hint": "Introversion and extraversion",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009124",
+   "category": "personality-psychology",
+   "subcategory_hint": "Stability of personality",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009125",
+   "category": "personality-psychology",
+   "subcategory_hint": "Myths about personality tests",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009126",
+   "category": "personality-psychology",
+   "subcategory_hint": "Character and values",
+   "format": "self_protection",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009127",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009128",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009129",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009130",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009131",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009132",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009133",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009134",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009135",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009136",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009137",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009138",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009139",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009140",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009141",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009142",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009143",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009144",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009145",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009146",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Anxious attachment",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009147",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Avoidant attachment",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009148",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Changing patterns",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009149",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Attachment myths",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009150",
+   "category": "attachment-patterns",
+   "subcategory_hint": "Secure attachment",
+   "format": "educational_lesson",
+   "length": "micro"
+  }
+ ]
+}
