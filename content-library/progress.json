@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9930,
- "validated_topics": 9930,
+ "generated_topics": 9950,
+ "validated_topics": 9950,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 70,
+ "remaining_topics": 50,
  "last_successful_batch": 100,
  "next_batch_number": 101,
  "next_content_number": 9951,
- "pashto_completed": 9930,
- "dari_completed": 9930,
- "image_prompts_completed": 9930,
+ "pashto_completed": 9950,
+ "dari_completed": 9950,
+ "image_prompts_completed": 9950,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -18,7 +18,7 @@
    "target": 250
   },
   "human-behaviour": {
-   "done": 249,
+   "done": 250,
    "target": 250
   },
   "psychological-manipulation": {
@@ -54,7 +54,7 @@
    "target": 250
   },
   "emotional-intelligence": {
-   "done": 241,
+   "done": 250,
    "target": 250
   },
   "cognitive-biases": {
@@ -90,7 +90,7 @@
    "target": 160
   },
   "influence-and-persuasion": {
-   "done": 241,
+   "done": 250,
    "target": 250
   },
   "ethical-negotiation": {
@@ -114,7 +114,7 @@
    "target": 160
   },
   "self-discipline": {
-   "done": 241,
+   "done": 242,
    "target": 250
   },
   "emotional-control": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T22:21:08Z"
+ "updated_at": "2026-12-06T22:29:34Z"
 }
