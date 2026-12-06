@@ -1,19 +1,17 @@
 {
  "target_topics": 10000,
- "generated_topics": 8450,
- "validated_topics": 8450,
+ "generated_topics": 8470,
+ "validated_topics": 8470,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 1550,
- "last_successful_batch": 85,
+ "remaining_topics": 1530,
+ "last_successful_batch": 86,
  "next_batch_number": 87,
  "next_content_number": 8551,
- "pashto_completed": 8450,
- "dari_completed": 8450,
- "image_prompts_completed": 8450,
- "claimed_batches_pending": [
-  86
- ],
+ "pashto_completed": 8470,
+ "dari_completed": 8470,
+ "image_prompts_completed": 8470,
+ "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
    "done": 201,
@@ -152,7 +150,7 @@
    "target": 160
   },
   "business-psychology": {
-   "done": 121,
+   "done": 141,
    "target": 160
   },
   "consumer-psychology": {
@@ -256,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T07:46:31Z"
+ "updated_at": "2026-12-06T07:54:06Z"
 }
