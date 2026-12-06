@@ -1,0 +1,711 @@
+{
+ "batch": 95,
+ "first_number": 9351,
+ "last_number": 9450,
+ "size": 100,
+ "claimed_at": "2026-12-06T16:46:53Z",
+ "last_activity": "2026-12-06T16:46:53Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009351",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009352",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009353",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009354",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009355",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009356",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009357",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009358",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009359",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009360",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009361",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009362",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009363",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009364",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009365",
+   "category": "group-behaviour",
+   "subcategory_hint": "Groupthink",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009366",
+   "category": "group-behaviour",
+   "subcategory_hint": "Crowd behaviour",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009367",
+   "category": "group-behaviour",
+   "subcategory_hint": "Leaders and followers",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009368",
+   "category": "group-behaviour",
+   "subcategory_hint": "Rumours in groups",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009369",
+   "category": "group-behaviour",
+   "subcategory_hint": "Responsibility in groups",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009370",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009371",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009372",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009373",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009374",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009375",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009376",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009377",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009378",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009379",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009380",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009381",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009382",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009383",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009384",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Office politics",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009385",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Burnout",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009386",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Credit stealing",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009387",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Difficult colleagues",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009388",
+   "category": "workplace-psychology",
+   "subcategory_hint": "Motivation at work",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009389",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009390",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009391",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009392",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009393",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009394",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009395",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009396",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009397",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009398",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009399",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009400",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009401",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009402",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009403",
+   "category": "gaslighting",
+   "subcategory_hint": "Denying events",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009404",
+   "category": "gaslighting",
+   "subcategory_hint": "Trivialising feelings",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009405",
+   "category": "gaslighting",
+   "subcategory_hint": "Rewriting history",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009406",
+   "category": "gaslighting",
+   "subcategory_hint": "Recovering self-trust",
+   "format": "case_study",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009407",
+   "category": "gaslighting",
+   "subcategory_hint": "Gaslighting at work",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009408",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009409",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009410",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009411",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009412",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009413",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009414",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009415",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009416",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009417",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009418",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009419",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009420",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009421",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009422",
+   "category": "self-discipline",
+   "subcategory_hint": "Environment design",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009423",
+   "category": "self-discipline",
+   "subcategory_hint": "Delayed gratification",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009424",
+   "category": "self-discipline",
+   "subcategory_hint": "Routines",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009425",
+   "category": "self-discipline",
+   "subcategory_hint": "Focus",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009426",
+   "category": "self-discipline",
+   "subcategory_hint": "Consistency",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009427",
+   "category": "self-discipline",
+   "subcategory_hint": "Willpower myths",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009428",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009429",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009430",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009431",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009432",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009433",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009434",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009435",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009436",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009437",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009438",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "quiz",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009439",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009440",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009441",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009442",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009443",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009444",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009445",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009446",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009447",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009448",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Triangulation",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009449",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Foot-in-the-door",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009450",
+   "category": "psychological-manipulation",
+   "subcategory_hint": "Silent treatment",
+   "format": "reflection",
+   "length": "short"
+  }
+ ]
+}
