@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 9770,
- "validated_topics": 9770,
+ "generated_topics": 9790,
+ "validated_topics": 9790,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 230,
+ "remaining_topics": 210,
  "last_successful_batch": 99,
  "next_batch_number": 100,
  "next_content_number": 9851,
- "pashto_completed": 9770,
- "dari_completed": 9770,
- "image_prompts_completed": 9770,
+ "pashto_completed": 9790,
+ "dari_completed": 9790,
+ "image_prompts_completed": 9790,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -162,7 +162,7 @@
    "target": 160
   },
   "attachment-patterns": {
-   "done": 146,
+   "done": 152,
    "target": 160
   },
   "fear-and-anxiety": {
@@ -190,7 +190,7 @@
    "target": 160
   },
   "memory-and-attention": {
-   "done": 146,
+   "done": 160,
    "target": 160
   },
   "psychological-misconceptions": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T20:53:58Z"
+ "updated_at": "2026-12-06T20:59:37Z"
 }
