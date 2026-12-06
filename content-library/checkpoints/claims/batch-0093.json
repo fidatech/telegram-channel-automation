@@ -1,0 +1,711 @@
+{
+ "batch": 93,
+ "first_number": 9151,
+ "last_number": 9250,
+ "size": 100,
+ "claimed_at": "2026-12-06T14:46:48Z",
+ "last_activity": "2026-12-06T14:46:48Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009151",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009152",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009153",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009154",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009155",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009156",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009157",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009158",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009159",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009160",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009161",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009162",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009163",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009164",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009165",
+   "category": "friendship-psychology",
+   "subcategory_hint": "True friends",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009166",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Fake friends",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009167",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Envy among friends",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009168",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Making friends as adults",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009169",
+   "category": "friendship-psychology",
+   "subcategory_hint": "Ending friendships",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009170",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009171",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009172",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009173",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009174",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009175",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "warning",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009176",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009177",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009178",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009179",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009180",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009181",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009182",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009183",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009184",
+   "category": "emotional-control",
+   "subcategory_hint": "Pause before reacting",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009185",
+   "category": "emotional-control",
+   "subcategory_hint": "Emotional triggers",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009186",
+   "category": "emotional-control",
+   "subcategory_hint": "Calming the body",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009187",
+   "category": "emotional-control",
+   "subcategory_hint": "Reframing",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009188",
+   "category": "emotional-control",
+   "subcategory_hint": "Expressing emotions safely",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009189",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009190",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009191",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009192",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009193",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009194",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009195",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009196",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009197",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009198",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009199",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009200",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009201",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009202",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009203",
+   "category": "anger-management",
+   "subcategory_hint": "Anger triggers",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009204",
+   "category": "anger-management",
+   "subcategory_hint": "Anger and the body",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009205",
+   "category": "anger-management",
+   "subcategory_hint": "Suppressed anger",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009206",
+   "category": "anger-management",
+   "subcategory_hint": "Healthy expression",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009207",
+   "category": "anger-management",
+   "subcategory_hint": "Anger in families",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009208",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "practical_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009209",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "educational_story",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009210",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "practical_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009211",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009212",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009213",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009214",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009215",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009216",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009217",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009218",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009219",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009220",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009221",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "research_summary",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009222",
+   "category": "deception-awareness",
+   "subcategory_hint": "Lie detection myths",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009223",
+   "category": "deception-awareness",
+   "subcategory_hint": "Inconsistency",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009224",
+   "category": "deception-awareness",
+   "subcategory_hint": "White lies",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009225",
+   "category": "deception-awareness",
+   "subcategory_hint": "Self-deception",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009226",
+   "category": "deception-awareness",
+   "subcategory_hint": "Verifying claims",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009227",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009228",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009229",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009230",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009231",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009232",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009233",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "observation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009234",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009235",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009236",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009237",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009238",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009239",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009240",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009241",
+   "category": "research-based-facts",
+   "subcategory_hint": "Classic experiments",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009242",
+   "category": "research-based-facts",
+   "subcategory_hint": "Replication",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009243",
+   "category": "research-based-facts",
+   "subcategory_hint": "Sleep and mind",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009244",
+   "category": "research-based-facts",
+   "subcategory_hint": "Social connection",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009245",
+   "category": "research-based-facts",
+   "subcategory_hint": "Effort and reward",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009246",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Fake news",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009247",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Algorithms",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009248",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Online outrage",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009249",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Dark patterns",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009250",
+   "category": "digital-manipulation",
+   "subcategory_hint": "Infinite scroll",
+   "format": "educational_lesson",
+   "length": "detailed"
+  }
+ ]
+}
