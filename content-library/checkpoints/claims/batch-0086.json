@@ -1,0 +1,711 @@
+{
+ "batch": 86,
+ "first_number": 8451,
+ "last_number": 8550,
+ "size": 100,
+ "claimed_at": "2026-12-06T07:46:31Z",
+ "last_activity": "2026-12-06T07:46:31Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-008451",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008452",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008453",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008454",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008455",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "hypothetical",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008456",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008457",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008458",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008459",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008460",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008461",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008462",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008463",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008464",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008465",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008466",
+   "category": "business-psychology",
+   "subcategory_hint": "Pricing psychology",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008467",
+   "category": "business-psychology",
+   "subcategory_hint": "Teams and owners",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008468",
+   "category": "business-psychology",
+   "subcategory_hint": "Reputation",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008469",
+   "category": "business-psychology",
+   "subcategory_hint": "Risk in business",
+   "format": "communication_technique",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008470",
+   "category": "business-psychology",
+   "subcategory_hint": "Customer trust",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008471",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008472",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008473",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008474",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008475",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008476",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008477",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008478",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008479",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008480",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008481",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008482",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008483",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008484",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "reflection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008485",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008486",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008487",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008488",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008489",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008490",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008491",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008492",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008493",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008494",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008495",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008496",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008497",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008498",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008499",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008500",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008501",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008502",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008503",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008504",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008505",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Comparison",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008506",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Kindness",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008507",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Daily mood",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008508",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Small talk",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008509",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Waiting and patience",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008510",
+   "category": "everyday-psychology",
+   "subcategory_hint": "Gratitude",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008511",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008512",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008513",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "research_summary",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008514",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008515",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008516",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008517",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008518",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008519",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008520",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "communication_technique",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008521",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008522",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008523",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "educational_story",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008524",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "scenario",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-008525",
+   "category": "confidence",
+   "subcategory_hint": "Small wins",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008526",
+   "category": "confidence",
+   "subcategory_hint": "Self-belief",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008527",
+   "category": "confidence",
+   "subcategory_hint": "Social confidence",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008528",
+   "category": "confidence",
+   "subcategory_hint": "Overconfidence",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008529",
+   "category": "confidence",
+   "subcategory_hint": "Fear of judgement",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008530",
+   "category": "confidence",
+   "subcategory_hint": "Body and confidence",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008531",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008532",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008533",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008534",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008535",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008536",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008537",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008538",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008539",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008540",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008541",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008542",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008543",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008544",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008545",
+   "category": "dark-psychology",
+   "subcategory_hint": "Recognising predatory patterns",
+   "format": "educational_lesson",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008546",
+   "category": "dark-psychology",
+   "subcategory_hint": "What dark psychology really means",
+   "format": "warning",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008547",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting fear",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-008548",
+   "category": "dark-psychology",
+   "subcategory_hint": "Exploiting loneliness",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-008549",
+   "category": "dark-psychology",
+   "subcategory_hint": "Hidden agendas",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-008550",
+   "category": "dark-psychology",
+   "subcategory_hint": "Charm as a tool",
+   "format": "short_fact",
+   "length": "short"
+  }
+ ]
+}
