@@ -1,10 +1,8 @@
 # Batch 96 validation
 
-- Items in file: 40 (claimed 100)
-- Accepted: 40
+- Items in file: 60 (claimed 100)
+- Accepted: 60
 - Rejected: 0
-- Not written yet: 60 (DP-009491…DP-009550)
+- Not written yet: 40 (DP-009511…DP-009550)
 - Unreadable lines: 0
-
-ℹ️ new books (check they are real, then add them to plan/books.json): Siblings Without Rivalry
 
