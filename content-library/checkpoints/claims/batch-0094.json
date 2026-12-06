@@ -1,0 +1,711 @@
+{
+ "batch": 94,
+ "first_number": 9251,
+ "last_number": 9350,
+ "size": 100,
+ "claimed_at": "2026-12-06T15:46:39Z",
+ "last_activity": "2026-12-06T15:46:39Z",
+ "spread": false,
+ "slots": [
+  {
+   "content_id": "DP-009251",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009252",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009253",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009254",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009255",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009256",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009257",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "practical_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009258",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009259",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "observation_list",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009260",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009261",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009262",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009263",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009264",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "explanation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009265",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Purpose of fear",
+   "format": "research_summary",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009266",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Overthinking",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009267",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Fear of failure",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009268",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "Avoidance",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009269",
+   "category": "fear-and-anxiety",
+   "subcategory_hint": "When to seek help",
+   "format": "observation_list",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009270",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009271",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009272",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009273",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009274",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009275",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "observation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009276",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009277",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "educational_story",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009278",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009279",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009280",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "self_protection",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009281",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009282",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009283",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009284",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Impulse buying",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009285",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Discounts",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009286",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Brand loyalty",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009287",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Fear of missing out",
+   "format": "quiz",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009288",
+   "category": "consumer-psychology",
+   "subcategory_hint": "Advertising tricks",
+   "format": "communication_technique",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009289",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "hypothetical",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009290",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009291",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009292",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009293",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009294",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009295",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009296",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009297",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009298",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009299",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "explanation",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009300",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "case_study",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009301",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009302",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009303",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Spending habits",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009304",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Saving",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009305",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Debt and stress",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009306",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Money and status",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009307",
+   "category": "financial-behaviour",
+   "subcategory_hint": "Get-rich-quick traps",
+   "format": "question_answer",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009308",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009309",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "communication_technique",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009310",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "question_answer",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009311",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "quiz",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009312",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "warning",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009313",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009314",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "myth_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009315",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009316",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009317",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "observation_list",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009318",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "reflection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009319",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "reflection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009320",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009321",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009322",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Resilience basics",
+   "format": "practical_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009323",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Hope",
+   "format": "explanation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009324",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Meaning in hardship",
+   "format": "self_protection",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009325",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Support networks",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009326",
+   "category": "psychological-resilience",
+   "subcategory_hint": "Coping",
+   "format": "short_fact",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009327",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009328",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009329",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "question_answer",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009330",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009331",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009332",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009333",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009334",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009335",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009336",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "short_fact",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009337",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009338",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "short_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009339",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009340",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009341",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Need for admiration",
+   "format": "question_answer",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009342",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Lack of empathy",
+   "format": "observation",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009343",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Entitlement",
+   "format": "scenario",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009344",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Fragile self-esteem",
+   "format": "observation",
+   "length": "detailed"
+  },
+  {
+   "content_id": "DP-009345",
+   "category": "narcissistic-traits",
+   "subcategory_hint": "Healthy vs unhealthy self-love",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009346",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Forgetting",
+   "format": "educational_lesson",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009347",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Multitasking",
+   "format": "self_protection",
+   "length": "short"
+  },
+  {
+   "content_id": "DP-009348",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Learning better",
+   "format": "explanation",
+   "length": "micro"
+  },
+  {
+   "content_id": "DP-009349",
+   "category": "memory-and-attention",
+   "subcategory_hint": "Attention and phones",
+   "format": "myth_fact",
+   "length": "medium"
+  },
+  {
+   "content_id": "DP-009350",
+   "category": "memory-and-attention",
+   "subcategory_hint": "False memories",
+   "format": "scenario",
+   "length": "medium"
+  }
+ ]
+}
