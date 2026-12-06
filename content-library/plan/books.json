@@ -1,929 +1,935 @@
 {
- "note": "Canonical hashtag per book. cl.py rewrites references to these tags; add new real books here.",
- "books": [
-  {
-   "title": "50 Great Myths of Popular Psychology",
-   "author": "Scott O. Lilienfeld, Steven Jay Lynn, John Ruscio and Barry L. Beyerstein",
-   "tag": "Great_Myths_of_Popular_Psychology",
-   "match": "50 great myths of popular psychology"
-  },
-  {
-   "title": "Anger: The Misunderstood Emotion",
-   "author": "Carol Tavris",
-   "tag": "Anger_Misunderstood_Emotion",
-   "match": "anger"
-  },
-  {
-   "title": "Atomic Habits",
-   "author": "James Clear",
-   "tag": "Atomic_Habits",
-   "match": "atomic habits"
-  },
-  {
-   "title": "Attached",
-   "author": "Amir Levine and Rachel S. F. Heller",
-   "tag": "Attached",
-   "match": "attached"
-  },
-  {
-   "title": "Bad Science",
-   "author": "Ben Goldacre",
-   "tag": "Bad_Science",
-   "match": "bad science"
-  },
-  {
-   "title": "Bargaining for Advantage",
-   "author": "G. Richard Shell",
-   "tag": "Bargaining_for_Advantage",
-   "match": "bargaining for advantage"
-  },
-  {
-   "title": "Boundaries",
-   "author": "Henry Cloud and John Townsend",
-   "tag": "Boundaries",
-   "match": "boundaries"
-  },
-  {
-   "title": "Calling Bullshit: The Art of Skepticism in a Data-Driven World",
-   "author": "Carl T. Bergstrom and Jevin D. West",
-   "tag": "Calling_Bullshit",
-   "match": "calling bullshit"
-  },
-  {
-   "title": "Chatter",
-   "author": "Ethan Kross",
-   "tag": "Chatter",
-   "match": "chatter"
-  },
-  {
-   "title": "Crucial Conversations",
-   "author": "Kerry Patterson, Joseph Grenny, Ron McMillan and Al Switzler",
-   "tag": "Crucial_Conversations",
-   "match": "crucial conversations"
-  },
-  {
-   "title": "Dare to Lead",
-   "author": "Brené Brown",
-   "tag": "Dare_to_Lead",
-   "match": "dare to lead"
-  },
-  {
-   "title": "Daring Greatly",
-   "author": "Brené Brown",
-   "tag": "Daring_Greatly",
-   "match": "daring greatly"
-  },
-  {
-   "title": "David and Goliath",
-   "author": "Malcolm Gladwell",
-   "tag": "David_and_Goliath",
-   "match": "david and goliath"
-  },
-  {
-   "title": "Deceptive Patterns",
-   "author": "Harry Brignull",
-   "tag": "Deceptive_Patterns",
-   "match": "deceptive patterns"
-  },
-  {
-   "title": "Deep Work",
-   "author": "Cal Newport",
-   "tag": "Deep_Work",
-   "match": "deep work"
-  },
-  {
-   "title": "Detecting Lies and Deceit",
-   "author": "Aldert Vrij",
-   "tag": "Detecting_Lies_and_Deceit",
-   "match": "detecting lies and deceit"
-  },
-  {
-   "title": "Difficult Conversations: How to Discuss What Matters Most",
-   "author": "Douglas Stone, Bruce Patton, Sheila Heen",
-   "tag": "Difficult_Conversations",
-   "match": "difficult conversations"
-  },
-  {
-   "title": "Disarming the Narcissist",
-   "author": "Wendy T. Behary",
-   "tag": "Disarming_the_Narcissist",
-   "match": "disarming the narcissist"
-  },
-  {
-   "title": "Drive",
-   "author": "Daniel H. Pink",
-   "tag": "Drive",
-   "match": "drive"
-  },
-  {
-   "title": "Duped",
-   "author": "Timothy R. Levine",
-   "tag": "Duped_Levine",
-   "match": "duped"
-  },
-  {
-   "title": "Emotional Blackmail",
-   "author": "Susan Forward",
-   "tag": "Emotional_Blackmail",
-   "match": "emotional blackmail"
-  },
-  {
-   "title": "Emotional Intelligence",
-   "author": "Daniel Goleman",
-   "tag": "Emotional_Intelligence",
-   "match": "emotional intelligence"
-  },
-  {
-   "title": "Emotions Revealed",
-   "author": "Paul Ekman",
-   "tag": "Emotions_Revealed",
-   "match": "emotions revealed"
-  },
-  {
-   "title": "Everyday Mind Reading",
-   "author": "William Ickes",
-   "tag": "Everyday_Mind_Reading",
-   "match": "everyday mind reading"
-  },
-  {
-   "title": "Eyewitness Testimony",
-   "author": "Elizabeth F. Loftus",
-   "tag": "Eyewitness_Testimony",
-   "match": "eyewitness testimony"
-  },
-  {
-   "title": "Feeling Good",
-   "author": "David D. Burns",
-   "tag": "Feeling_Good",
-   "match": "feeling good"
-  },
-  {
-   "title": "Flourish",
-   "author": "Martin E. P. Seligman",
-   "tag": "Flourish",
-   "match": "flourish"
-  },
-  {
-   "title": "Flow: The Psychology of Optimal Experience",
-   "author": "Mihaly Csikszentmihalyi",
-   "tag": "Flow",
-   "match": "flow"
-  },
-  {
-   "title": "Friends",
-   "author": "Robin Dunbar",
-   "tag": "Friends_Dunbar",
-   "match": "friends"
-  },
-  {
-   "title": "Getting Past No",
-   "author": "William Ury",
-   "tag": "Getting_Past_No",
-   "match": "getting past no"
-  },
-  {
-   "title": "Getting to Yes",
-   "author": "Roger Fisher and William Ury",
-   "tag": "Getting_to_Yes",
-   "match": "getting to yes"
-  },
-  {
-   "title": "Give and Take",
-   "author": "Adam Grant",
-   "tag": "Give_and_Take",
-   "match": "give and take"
-  },
-  {
-   "title": "Good Habits, Bad Habits",
-   "author": "Wendy Wood",
-   "tag": "Good_Habits_Bad_Habits",
-   "match": "good habits bad habits"
-  },
-  {
-   "title": "Groupthink",
-   "author": "Irving L. Janis",
-   "tag": "Groupthink",
-   "match": "groupthink"
-  },
-  {
-   "title": "Happy Money: The Science of Smarter Spending",
-   "author": "Elizabeth Dunn and Michael Norton",
-   "tag": "Happy_Money",
-   "match": "happy money"
-  },
-  {
-   "title": "Hearing Gesture",
-   "author": "Susan Goldin-Meadow",
-   "tag": "Hearing_Gesture",
-   "match": "hearing gesture"
-  },
-  {
-   "title": "Hold Me Tight",
-   "author": "Sue Johnson",
-   "tag": "Hold_Me_Tight",
-   "match": "hold me tight"
-  },
-  {
-   "title": "How Emotions Are Made",
-   "author": "Lisa Feldman Barrett",
-   "tag": "How_Emotions_Are_Made",
-   "match": "how emotions are made"
-  },
-  {
-   "title": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
-   "author": "Adele Faber and Elaine Mazlish",
-   "tag": "How_to_Talk_So_Kids_Will_Listen",
-   "match": "how to talk so kids will listen listen so kids will talk"
-  },
-  {
-   "title": "How to Win Friends and Influence People",
-   "author": "Dale Carnegie",
-   "tag": "How_to_Win_Friends",
-   "match": "how to win friends and influence people"
-  },
-  {
-   "title": "In Defense of Troublemakers",
-   "author": "Charlan Nemeth",
-   "tag": "In_Defense_of_Troublemakers",
-   "match": "in defense of troublemakers"
-  },
-  {
-   "title": "In Sheep's Clothing",
-   "author": "George K. Simon",
-   "tag": "In_Sheeps_Clothing",
-   "match": "in sheep s clothing"
-  },
-  {
-   "title": "Indistractable",
-   "author": "Nir Eyal",
-   "tag": "Indistractable",
-   "match": "indistractable"
-  },
-  {
-   "title": "Influence: The Psychology of Persuasion",
-   "author": "Robert B. Cialdini",
-   "tag": "Influence",
-   "match": "influence"
-  },
-  {
-   "title": "Insight",
-   "author": "Tasha Eurich",
-   "tag": "Insight_Eurich",
-   "match": "insight"
-  },
-  {
-   "title": "Irresistible",
-   "author": "Adam Alter",
-   "tag": "Irresistible",
-   "match": "irresistible"
-  },
-  {
-   "title": "Leaders Eat Last",
-   "author": "Simon Sinek",
-   "tag": "Leaders_Eat_Last",
-   "match": "leaders eat last"
-  },
-  {
-   "title": "Learned Optimism",
-   "author": "Martin E. P. Seligman",
-   "tag": "Learned_Optimism",
-   "match": "learned optimism"
-  },
-  {
-   "title": "Loneliness: Human Nature and the Need for Social Connection",
-   "author": "John T. Cacioppo and William Patrick",
-   "tag": "Loneliness",
-   "match": "loneliness"
-  },
-  {
-   "title": "Made to Stick",
-   "author": "Chip Heath and Dan Heath",
-   "tag": "Made_to_Stick",
-   "match": "made to stick"
-  },
-  {
-   "title": "Make It Stick: The Science of Successful Learning",
-   "author": "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel",
-   "tag": "Make_It_Stick",
-   "match": "make it stick"
-  },
-  {
-   "title": "Man's Search for Meaning",
-   "author": "Viktor E. Frankl",
-   "tag": "Mans_Search_for_Meaning",
-   "match": "man s search for meaning"
-  },
-  {
-   "title": "Mind Over Mood",
-   "author": "Dennis Greenberger and Christine A. Padesky",
-   "tag": "Mind_Over_Mood",
-   "match": "mind over mood"
-  },
-  {
-   "title": "Mindset: The New Psychology of Success",
-   "author": "Carol S. Dweck",
-   "tag": "Mindset",
-   "match": "mindset"
-  },
-  {
-   "title": "Misbehaving",
-   "author": "Richard H. Thaler",
-   "tag": "Misbehaving",
-   "match": "misbehaving"
-  },
-  {
-   "title": "Mistakes Were Made (But Not by Me)",
-   "author": "Carol Tavris and Elliot Aronson",
-   "tag": "Mistakes_Were_Made",
-   "match": "mistakes were made but not by me"
-  },
-  {
-   "title": "Never Split the Difference",
-   "author": "Chris Voss",
-   "tag": "Never_Split_the_Difference",
-   "match": "never split the difference"
-  },
-  {
-   "title": "Nonviolent Communication: A Language of Life",
-   "author": "Marshall B. Rosenberg",
-   "tag": "Nonviolent_Communication",
-   "match": "nonviolent communication"
-  },
-  {
-   "title": "Nudge",
-   "author": "Richard H. Thaler and Cass R. Sunstein",
-   "tag": "Nudge",
-   "match": "nudge"
-  },
-  {
-   "title": "Obedience to Authority",
-   "author": "Stanley Milgram",
-   "tag": "Obedience_to_Authority",
-   "match": "obedience to authority"
-  },
-  {
-   "title": "Ordinary Magic",
-   "author": "Ann S. Masten",
-   "tag": "Ordinary_Magic",
-   "match": "ordinary magic"
-  },
-  {
-   "title": "Ostracism: The Power of Silence",
-   "author": "Kipling D. Williams",
-   "tag": "Ostracism_Power_of_Silence",
-   "match": "ostracism"
-  },
-  {
-   "title": "Overcoming Social Anxiety and Shyness",
-   "author": "Gillian Butler",
-   "tag": "Overcoming_Social_Anxiety",
-   "match": "overcoming social anxiety and shyness"
-  },
-  {
-   "title": "Peak: Secrets from the New Science of Expertise",
-   "author": "Anders Ericsson and Robert Pool",
-   "tag": "Peak_Ericsson",
-   "match": "peak"
-  },
-  {
-   "title": "Permission to Feel",
-   "author": "Marc Brackett",
-   "tag": "Permission_to_Feel",
-   "match": "permission to feel"
-  },
-  {
-   "title": "Power: Why Some People Have It and Others Don't",
-   "author": "Jeffrey Pfeffer",
-   "tag": "Power_Jeffrey_Pfeffer",
-   "match": "power"
-  },
-  {
-   "title": "Predictably Irrational",
-   "author": "Dan Ariely",
-   "tag": "Predictably_Irrational",
-   "match": "predictably irrational"
-  },
-  {
-   "title": "Pygmalion in the Classroom",
-   "author": "Robert Rosenthal and Lenore Jacobson",
-   "tag": "Pygmalion_in_the_Classroom",
-   "match": "pygmalion in the classroom"
-  },
-  {
-   "title": "Quiet",
-   "author": "Susan Cain",
-   "tag": "Quiet",
-   "match": "quiet"
-  },
-  {
-   "title": "Quit: The Power of Knowing When to Walk Away",
-   "author": "Annie Duke",
-   "tag": "Quit",
-   "match": "quit"
-  },
-  {
-   "title": "Radical Candor",
-   "author": "Kim Scott",
-   "tag": "Radical_Candor",
-   "match": "radical candor"
-  },
-  {
-   "title": "Resilience: The Science of Mastering Life's Greatest Challenges",
-   "author": "Steven M. Southwick and Dennis S. Charney",
-   "tag": "Resilience_Science",
-   "match": "resilience"
-  },
-  {
-   "title": "Rethinking Narcissism",
-   "author": "Craig Malkin",
-   "tag": "Rethinking_Narcissism",
-   "match": "rethinking narcissism"
-  },
-  {
-   "title": "Rethinking Positive Thinking",
-   "author": "Gabriele Oettingen",
-   "tag": "Rethinking_Positive_Thinking",
-   "match": "rethinking positive thinking"
-  },
-  {
-   "title": "Scarcity: Why Having Too Little Means So Much",
-   "author": "Sendhil Mullainathan and Eldar Shafir",
-   "tag": "Scarcity",
-   "match": "scarcity"
-  },
-  {
-   "title": "Self-Compassion",
-   "author": "Kristin Neff",
-   "tag": "Self_Compassion",
-   "match": "self compassion"
-  },
-  {
-   "title": "Self-Efficacy: The Exercise of Control",
-   "author": "Albert Bandura",
-   "tag": "Self_Efficacy",
-   "match": "self efficacy"
-  },
-  {
-   "title": "Set Boundaries, Find Peace",
-   "author": "Nedra Glover Tawwab",
-   "tag": "Set_Boundaries_Find_Peace",
-   "match": "set boundaries find peace"
-  },
-  {
-   "title": "Snakes in Suits",
-   "author": "Paul Babiak and Robert D. Hare",
-   "tag": "Snakes_in_Suits",
-   "match": "snakes in suits"
-  },
-  {
-   "title": "Social Identity and Intergroup Relations",
-   "author": "Henri Tajfel",
-   "tag": "Social_Identity",
-   "match": "social identity and intergroup relations"
-  },
-  {
-   "title": "Studies in Machiavellianism",
-   "author": "Richard Christie and Florence L. Geis",
-   "tag": "Studies_in_Machiavellianism",
-   "match": "studies in machiavellianism"
-  },
-  {
-   "title": "Stumbling on Happiness",
-   "author": "Daniel Gilbert",
-   "tag": "Stumbling_on_Happiness",
-   "match": "stumbling on happiness"
-  },
-  {
-   "title": "Superforecasting: The Art and Science of Prediction",
-   "author": "Philip E. Tetlock and Dan Gardner",
-   "tag": "Superforecasting",
-   "match": "superforecasting"
-  },
-  {
-   "title": "Talking to Strangers",
-   "author": "Malcolm Gladwell",
-   "tag": "Talking_to_Strangers",
-   "match": "talking to strangers"
-  },
-  {
-   "title": "Telling Lies",
-   "author": "Paul Ekman",
-   "tag": "Telling_Lies",
-   "match": "telling lies"
-  },
-  {
-   "title": "Thanks for the Feedback",
-   "author": "Douglas Stone and Sheila Heen",
-   "tag": "Thanks_for_the_Feedback",
-   "match": "thanks for the feedback"
-  },
-  {
-   "title": "Thanks! How the New Science of Gratitude Can Make You Happier",
-   "author": "Robert A. Emmons",
-   "tag": "Thanks_Emmons",
-   "match": "thanks how the new science of gratitude can make you happier"
-  },
-  {
-   "title": "The Abilene Paradox and Other Meditations on Management",
-   "author": "Jerry B. Harvey",
-   "tag": "The_Abilene_Paradox",
-   "match": "the abilene paradox and other meditations on management"
-  },
-  {
-   "title": "The Art of Deception",
-   "author": "Kevin D. Mitnick",
-   "tag": "The_Art_of_Deception",
-   "match": "the art of deception"
-  },
-  {
-   "title": "The Betrayal Bond: Breaking Free of Exploitive Relationships",
-   "author": "Patrick J. Carnes",
-   "tag": "Betrayal_Bond",
-   "match": "the betrayal bond"
-  },
-  {
-   "title": "The Body Keeps the Score",
-   "author": "Bessel van der Kolk",
-   "tag": "The_Body_Keeps_the_Score",
-   "match": "the body keeps the score"
-  },
-  {
-   "title": "The Checklist Manifesto",
-   "author": "Atul Gawande",
-   "tag": "Checklist_Manifesto",
-   "match": "the checklist manifesto"
-  },
-  {
-   "title": "The Confidence Gap",
-   "author": "Russ Harris",
-   "tag": "The_Confidence_Gap",
-   "match": "the confidence gap"
-  },
-  {
-   "title": "The Dark Side of Personality",
-   "author": "Virgil Zeigler-Hill and David K. Marcus (eds.)",
-   "tag": "The_Dark_Side_of_Personality",
-   "match": "the dark side of personality"
-  },
-  {
-   "title": "The Demon-Haunted World",
-   "author": "Carl Sagan",
-   "tag": "The_Demon_Haunted_World",
-   "match": "the demon haunted world"
-  },
-  {
-   "title": "The Ego and the Mechanisms of Defence",
-   "author": "Anna Freud",
-   "tag": "Ego_and_Mechanisms_of_Defence",
-   "match": "the ego and the mechanisms of defence"
-  },
-  {
-   "title": "The End of Trauma",
-   "author": "George A. Bonanno",
-   "tag": "The_End_of_Trauma",
-   "match": "the end of trauma"
-  },
-  {
-   "title": "The Fearless Organization",
-   "author": "Amy C. Edmondson",
-   "tag": "The_Fearless_Organization",
-   "match": "the fearless organization"
-  },
-  {
-   "title": "The Gaslight Effect",
-   "author": "Robin Stern",
-   "tag": "The_Gaslight_Effect",
-   "match": "the gaslight effect"
-  },
-  {
-   "title": "The Gift of Fear",
-   "author": "Gavin de Becker",
-   "tag": "The_Gift_of_Fear",
-   "match": "the gift of fear"
-  },
-  {
-   "title": "The Good Life",
-   "author": "Robert Waldinger and Marc Schulz",
-   "tag": "The_Good_Life",
-   "match": "the good life"
-  },
-  {
-   "title": "The Happiness Hypothesis",
-   "author": "Jonathan Haidt",
-   "tag": "The_Happiness_Hypothesis",
-   "match": "the happiness hypothesis"
-  },
-  {
-   "title": "The Hidden Dimension",
-   "author": "Edward T. Hall",
-   "tag": "The_Hidden_Dimension",
-   "match": "the hidden dimension"
-  },
-  {
-   "title": "The Knowledge Illusion",
-   "author": "Steven Sloman and Philip Fernbach",
-   "tag": "The_Knowledge_Illusion",
-   "match": "the knowledge illusion"
-  },
-  {
-   "title": "The Lucifer Effect",
-   "author": "Philip Zimbardo",
-   "tag": "The_Lucifer_Effect",
-   "match": "the lucifer effect"
-  },
-  {
-   "title": "The Managed Heart",
-   "author": "Arlie Russell Hochschild",
-   "tag": "The_Managed_Heart",
-   "match": "the managed heart"
-  },
-  {
-   "title": "The Marshmallow Test: Mastering Self-Control",
-   "author": "Walter Mischel",
-   "tag": "The_Marshmallow_Test",
-   "match": "the marshmallow test"
-  },
-  {
-   "title": "The Mediation Process",
-   "author": "Christopher W. Moore",
-   "tag": "The_Mediation_Process",
-   "match": "the mediation process"
-  },
-  {
-   "title": "The Narcissism Epidemic",
-   "author": "Jean M. Twenge and W. Keith Campbell",
-   "tag": "The_Narcissism_Epidemic",
-   "match": "the narcissism epidemic"
-  },
-  {
-   "title": "The Nature of Prejudice",
-   "author": "Gordon W. Allport",
-   "tag": "The_Nature_of_Prejudice",
-   "match": "the nature of prejudice"
-  },
-  {
-   "title": "The New Psychology of Leadership: Identity, Influence and Power",
-   "author": "S. Alexander Haslam, Stephen D. Reicher and Michael J. Platow",
-   "tag": "New_Psychology_of_Leadership",
-   "match": "the new psychology of leadership"
-  },
-  {
-   "title": "The Optimism Bias",
-   "author": "Tali Sharot",
-   "tag": "The_Optimism_Bias",
-   "match": "the optimism bias"
-  },
-  {
-   "title": "The Other Side of Sadness",
-   "author": "George A. Bonanno",
-   "tag": "The_Other_Side_of_Sadness",
-   "match": "the other side of sadness"
-  },
-  {
-   "title": "The Paradox of Choice",
-   "author": "Barry Schwartz",
-   "tag": "Paradox_of_Choice",
-   "match": "the paradox of choice"
-  },
-  {
-   "title": "The Perception of Risk",
-   "author": "Paul Slovic",
-   "tag": "The_Perception_of_Risk",
-   "match": "the perception of risk"
-  },
-  {
-   "title": "The Pomodoro Technique",
-   "author": "Francesco Cirillo",
-   "tag": "The_Pomodoro_Technique",
-   "match": "the pomodoro technique"
-  },
-  {
-   "title": "The Power of a Positive No",
-   "author": "William Ury",
-   "tag": "Power_of_a_Positive_No",
-   "match": "the power of a positive no"
-  },
-  {
-   "title": "The Power of Apology",
-   "author": "Beverly Engel",
-   "tag": "The_Power_of_Apology",
-   "match": "the power of apology"
-  },
-  {
-   "title": "The Power of Habit",
-   "author": "Charles Duhigg",
-   "tag": "The_Power_of_Habit",
-   "match": "the power of habit"
-  },
-  {
-   "title": "The Power Paradox",
-   "author": "Dacher Keltner",
-   "tag": "The_Power_Paradox",
-   "match": "the power paradox"
-  },
-  {
-   "title": "The Prince",
-   "author": "Niccolò Machiavelli",
-   "tag": "The_Prince",
-   "match": "the prince"
-  },
-  {
-   "title": "The Progress Principle",
-   "author": "Teresa Amabile and Steven Kramer",
-   "tag": "Progress_Principle",
-   "match": "the progress principle"
-  },
-  {
-   "title": "The Psychology of Hope",
-   "author": "C. R. Snyder",
-   "tag": "The_Psychology_of_Hope",
-   "match": "the psychology of hope"
-  },
-  {
-   "title": "The Psychology of Money",
-   "author": "Morgan Housel",
-   "tag": "The_Psychology_of_Money",
-   "match": "the psychology of money"
-  },
-  {
-   "title": "The Psychology of Rumor",
-   "author": "Gordon W. Allport and Leo Postman",
-   "tag": "Psychology_of_Rumor",
-   "match": "the psychology of rumor"
-  },
-  {
-   "title": "The Science of Evil",
-   "author": "Simon Baron-Cohen",
-   "tag": "The_Science_of_Evil",
-   "match": "the science of evil"
-  },
-  {
-   "title": "The Seven Principles for Making Marriage Work",
-   "author": "John M. Gottman and Nan Silver",
-   "tag": "Seven_Principles_Gottman",
-   "match": "the seven principles for making marriage work"
-  },
-  {
-   "title": "The Silent Language",
-   "author": "Edward T. Hall",
-   "tag": "The_Silent_Language",
-   "match": "the silent language"
-  },
-  {
-   "title": "The Six Pillars of Self-Esteem",
-   "author": "Nathaniel Branden",
-   "tag": "Six_Pillars_of_Self_Esteem",
-   "match": "the six pillars of self esteem"
-  },
-  {
-   "title": "The Social Animal",
-   "author": "Elliot Aronson",
-   "tag": "The_Social_Animal",
-   "match": "the social animal"
-  },
-  {
-   "title": "The Sociopath Next Door",
-   "author": "Martha Stout",
-   "tag": "The_Sociopath_Next_Door",
-   "match": "the sociopath next door"
-  },
-  {
-   "title": "The Speed of Trust",
-   "author": "Stephen M. R. Covey",
-   "tag": "The_Speed_of_Trust",
-   "match": "the speed of trust"
-  },
-  {
-   "title": "The Status Syndrome",
-   "author": "Michael Marmot",
-   "tag": "The_Status_Syndrome",
-   "match": "the status syndrome"
-  },
-  {
-   "title": "The Truth About Burnout",
-   "author": "Christina Maslach and Michael P. Leiter",
-   "tag": "The_Truth_About_Burnout",
-   "match": "the truth about burnout"
-  },
-  {
-   "title": "The Unresponsive Bystander: Why Doesn't He Help?",
-   "author": "Bibb Latané and John M. Darley",
-   "tag": "The_Unresponsive_Bystander",
-   "match": "the unresponsive bystander"
-  },
-  {
-   "title": "Think Again",
-   "author": "Adam Grant",
-   "tag": "Think_Again",
-   "match": "think again"
-  },
-  {
-   "title": "Thinking in Bets",
-   "author": "Annie Duke",
-   "tag": "Thinking_in_Bets",
-   "match": "thinking in bets"
-  },
-  {
-   "title": "Thinking, Fast and Slow",
-   "author": "Daniel Kahneman",
-   "tag": "Thinking_Fast_and_Slow",
-   "match": "thinking fast and slow"
-  },
-  {
-   "title": "Tiny Habits",
-   "author": "BJ Fogg",
-   "tag": "Tiny_Habits",
-   "match": "tiny habits"
-  },
-  {
-   "title": "Transcend",
-   "author": "Scott Barry Kaufman",
-   "tag": "Transcend",
-   "match": "transcend"
-  },
-  {
-   "title": "Weapons of the Weak: Everyday Forms of Peasant Resistance",
-   "author": "James C. Scott",
-   "tag": "Weapons_of_the_Weak",
-   "match": "weapons of the weak"
-  },
-  {
-   "title": "What Every BODY Is Saying",
-   "author": "Joe Navarro",
-   "tag": "What_Every_Body_Is_Saying",
-   "match": "what every body is saying"
-  },
-  {
-   "title": "What Makes Love Last?",
-   "author": "John Gottman and Nan Silver",
-   "tag": "What_Makes_Love_Last",
-   "match": "what makes love last"
-  },
-  {
-   "title": "When I Say No, I Feel Guilty",
-   "author": "Manuel J. Smith",
-   "tag": "When_I_Say_No_I_Feel_Guilty",
-   "match": "when i say no i feel guilty"
-  },
-  {
-   "title": "Why Does He Do That?",
-   "author": "Lundy Bancroft",
-   "tag": "Why_Does_He_Do_That",
-   "match": "why does he do that"
-  },
-  {
-   "title": "Why Does He Do That? Inside the Minds of Angry and Controlling Men",
-   "author": "Lundy Bancroft",
-   "tag": "Why_Does_He_Do_That",
-   "match": "why does he do that inside the minds of angry and controlling men"
-  },
-  {
-   "title": "Why We Sleep",
-   "author": "Matthew Walker",
-   "tag": "Why_We_Sleep",
-   "match": "why we sleep"
-  },
-  {
-   "title": "Why Won't You Apologize?",
-   "author": "Harriet Lerner",
-   "tag": "Why_Wont_You_Apologize",
-   "match": "why won t you apologize"
-  },
-  {
-   "title": "Why Zebras Don't Get Ulcers",
-   "author": "Robert M. Sapolsky",
-   "tag": "Why_Zebras_Dont_Get_Ulcers",
-   "match": "why zebras don t get ulcers"
-  },
-  {
-   "title": "Without Conscience",
-   "author": "Robert D. Hare",
-   "tag": "Without_Conscience",
-   "match": "without conscience"
-  },
-  {
-   "title": "Witness for the Defense",
-   "author": "Elizabeth Loftus and Katherine Ketcham",
-   "tag": "Witness_for_the_Defense",
-   "match": "witness for the defense"
-  },
-  {
-   "title": "You're Not Listening",
-   "author": "Kate Murphy",
-   "tag": "Youre_Not_Listening",
-   "match": "you re not listening"
-  },
-  {
-   "title": "Your Money or Your Life",
-   "author": "Vicki Robin and Joe Dominguez",
-   "tag": "Your_Money_or_Your_Life",
-   "match": "your money or your life"
-  },
-  {
-   "title": "The Dance of Anger",
-   "author": "Harriet Lerner",
-   "tag": "Dance_of_Anger",
-   "match": "the dance of anger"
-  }
- ]
+  "note": "Canonical hashtag per book. cl.py rewrites references to these tags; add new real books here.",
+  "books": [
+    {
+      "title": "50 Great Myths of Popular Psychology",
+      "author": "Scott O. Lilienfeld, Steven Jay Lynn, John Ruscio and Barry L. Beyerstein",
+      "tag": "Great_Myths_of_Popular_Psychology",
+      "match": "50 great myths of popular psychology"
+    },
+    {
+      "title": "Anger: The Misunderstood Emotion",
+      "author": "Carol Tavris",
+      "tag": "Anger_Misunderstood_Emotion",
+      "match": "anger"
+    },
+    {
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "tag": "Atomic_Habits",
+      "match": "atomic habits"
+    },
+    {
+      "title": "Attached",
+      "author": "Amir Levine and Rachel S. F. Heller",
+      "tag": "Attached",
+      "match": "attached"
+    },
+    {
+      "title": "Bad Science",
+      "author": "Ben Goldacre",
+      "tag": "Bad_Science",
+      "match": "bad science"
+    },
+    {
+      "title": "Bargaining for Advantage",
+      "author": "G. Richard Shell",
+      "tag": "Bargaining_for_Advantage",
+      "match": "bargaining for advantage"
+    },
+    {
+      "title": "Boundaries",
+      "author": "Henry Cloud and John Townsend",
+      "tag": "Boundaries",
+      "match": "boundaries"
+    },
+    {
+      "title": "Calling Bullshit: The Art of Skepticism in a Data-Driven World",
+      "author": "Carl T. Bergstrom and Jevin D. West",
+      "tag": "Calling_Bullshit",
+      "match": "calling bullshit"
+    },
+    {
+      "title": "Chatter",
+      "author": "Ethan Kross",
+      "tag": "Chatter",
+      "match": "chatter"
+    },
+    {
+      "title": "Connected: The Surprising Power of Our Social Networks and How They Shape Our Lives",
+      "author": "Nicholas A. Christakis and James H. Fowler",
+      "tag": "Connected_Christakis_Fowler",
+      "match": "connected"
+    },
+    {
+      "title": "Crucial Conversations",
+      "author": "Kerry Patterson, Joseph Grenny, Ron McMillan and Al Switzler",
+      "tag": "Crucial_Conversations",
+      "match": "crucial conversations"
+    },
+    {
+      "title": "Dare to Lead",
+      "author": "Brené Brown",
+      "tag": "Dare_to_Lead",
+      "match": "dare to lead"
+    },
+    {
+      "title": "Daring Greatly",
+      "author": "Brené Brown",
+      "tag": "Daring_Greatly",
+      "match": "daring greatly"
+    },
+    {
+      "title": "David and Goliath",
+      "author": "Malcolm Gladwell",
+      "tag": "David_and_Goliath",
+      "match": "david and goliath"
+    },
+    {
+      "title": "Deceptive Patterns",
+      "author": "Harry Brignull",
+      "tag": "Deceptive_Patterns",
+      "match": "deceptive patterns"
+    },
+    {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "tag": "Deep_Work",
+      "match": "deep work"
+    },
+    {
+      "title": "Detecting Lies and Deceit",
+      "author": "Aldert Vrij",
+      "tag": "Detecting_Lies_and_Deceit",
+      "match": "detecting lies and deceit"
+    },
+    {
+      "title": "Difficult Conversations: How to Discuss What Matters Most",
+      "author": "Douglas Stone, Bruce Patton, Sheila Heen",
+      "tag": "Difficult_Conversations",
+      "match": "difficult conversations"
+    },
+    {
+      "title": "Disarming the Narcissist",
+      "author": "Wendy T. Behary",
+      "tag": "Disarming_the_Narcissist",
+      "match": "disarming the narcissist"
+    },
+    {
+      "title": "Drive",
+      "author": "Daniel H. Pink",
+      "tag": "Drive",
+      "match": "drive"
+    },
+    {
+      "title": "Duped",
+      "author": "Timothy R. Levine",
+      "tag": "Duped_Levine",
+      "match": "duped"
+    },
+    {
+      "title": "Emotional Blackmail",
+      "author": "Susan Forward",
+      "tag": "Emotional_Blackmail",
+      "match": "emotional blackmail"
+    },
+    {
+      "title": "Emotional Intelligence",
+      "author": "Daniel Goleman",
+      "tag": "Emotional_Intelligence",
+      "match": "emotional intelligence"
+    },
+    {
+      "title": "Emotions Revealed",
+      "author": "Paul Ekman",
+      "tag": "Emotions_Revealed",
+      "match": "emotions revealed"
+    },
+    {
+      "title": "Everyday Mind Reading",
+      "author": "William Ickes",
+      "tag": "Everyday_Mind_Reading",
+      "match": "everyday mind reading"
+    },
+    {
+      "title": "Eyewitness Testimony",
+      "author": "Elizabeth F. Loftus",
+      "tag": "Eyewitness_Testimony",
+      "match": "eyewitness testimony"
+    },
+    {
+      "title": "Feeling Good",
+      "author": "David D. Burns",
+      "tag": "Feeling_Good",
+      "match": "feeling good"
+    },
+    {
+      "title": "Flourish",
+      "author": "Martin E. P. Seligman",
+      "tag": "Flourish",
+      "match": "flourish"
+    },
+    {
+      "title": "Flow: The Psychology of Optimal Experience",
+      "author": "Mihaly Csikszentmihalyi",
+      "tag": "Flow",
+      "match": "flow"
+    },
+    {
+      "title": "Friends",
+      "author": "Robin Dunbar",
+      "tag": "Friends_Dunbar",
+      "match": "friends"
+    },
+    {
+      "title": "Getting Past No",
+      "author": "William Ury",
+      "tag": "Getting_Past_No",
+      "match": "getting past no"
+    },
+    {
+      "title": "Getting to Yes",
+      "author": "Roger Fisher and William Ury",
+      "tag": "Getting_to_Yes",
+      "match": "getting to yes"
+    },
+    {
+      "title": "Give and Take",
+      "author": "Adam Grant",
+      "tag": "Give_and_Take",
+      "match": "give and take"
+    },
+    {
+      "title": "Good Habits, Bad Habits",
+      "author": "Wendy Wood",
+      "tag": "Good_Habits_Bad_Habits",
+      "match": "good habits bad habits"
+    },
+    {
+      "title": "Groupthink",
+      "author": "Irving L. Janis",
+      "tag": "Groupthink",
+      "match": "groupthink"
+    },
+    {
+      "title": "Happy Money: The Science of Smarter Spending",
+      "author": "Elizabeth Dunn and Michael Norton",
+      "tag": "Happy_Money",
+      "match": "happy money"
+    },
+    {
+      "title": "Hearing Gesture",
+      "author": "Susan Goldin-Meadow",
+      "tag": "Hearing_Gesture",
+      "match": "hearing gesture"
+    },
+    {
+      "title": "Hold Me Tight",
+      "author": "Sue Johnson",
+      "tag": "Hold_Me_Tight",
+      "match": "hold me tight"
+    },
+    {
+      "title": "How Emotions Are Made",
+      "author": "Lisa Feldman Barrett",
+      "tag": "How_Emotions_Are_Made",
+      "match": "how emotions are made"
+    },
+    {
+      "title": "How to Talk So Kids Will Listen & Listen So Kids Will Talk",
+      "author": "Adele Faber and Elaine Mazlish",
+      "tag": "How_to_Talk_So_Kids_Will_Listen",
+      "match": "how to talk so kids will listen listen so kids will talk"
+    },
+    {
+      "title": "How to Win Friends and Influence People",
+      "author": "Dale Carnegie",
+      "tag": "How_to_Win_Friends",
+      "match": "how to win friends and influence people"
+    },
+    {
+      "title": "In Defense of Troublemakers",
+      "author": "Charlan Nemeth",
+      "tag": "In_Defense_of_Troublemakers",
+      "match": "in defense of troublemakers"
+    },
+    {
+      "title": "In Sheep's Clothing",
+      "author": "George K. Simon",
+      "tag": "In_Sheeps_Clothing",
+      "match": "in sheep s clothing"
+    },
+    {
+      "title": "Indistractable",
+      "author": "Nir Eyal",
+      "tag": "Indistractable",
+      "match": "indistractable"
+    },
+    {
+      "title": "Influence: The Psychology of Persuasion",
+      "author": "Robert B. Cialdini",
+      "tag": "Influence",
+      "match": "influence"
+    },
+    {
+      "title": "Insight",
+      "author": "Tasha Eurich",
+      "tag": "Insight_Eurich",
+      "match": "insight"
+    },
+    {
+      "title": "Irresistible",
+      "author": "Adam Alter",
+      "tag": "Irresistible",
+      "match": "irresistible"
+    },
+    {
+      "title": "Leaders Eat Last",
+      "author": "Simon Sinek",
+      "tag": "Leaders_Eat_Last",
+      "match": "leaders eat last"
+    },
+    {
+      "title": "Learned Optimism",
+      "author": "Martin E. P. Seligman",
+      "tag": "Learned_Optimism",
+      "match": "learned optimism"
+    },
+    {
+      "title": "Loneliness: Human Nature and the Need for Social Connection",
+      "author": "John T. Cacioppo and William Patrick",
+      "tag": "Loneliness",
+      "match": "loneliness"
+    },
+    {
+      "title": "Made to Stick",
+      "author": "Chip Heath and Dan Heath",
+      "tag": "Made_to_Stick",
+      "match": "made to stick"
+    },
+    {
+      "title": "Make It Stick: The Science of Successful Learning",
+      "author": "Peter C. Brown, Henry L. Roediger III and Mark A. McDaniel",
+      "tag": "Make_It_Stick",
+      "match": "make it stick"
+    },
+    {
+      "title": "Man's Search for Meaning",
+      "author": "Viktor E. Frankl",
+      "tag": "Mans_Search_for_Meaning",
+      "match": "man s search for meaning"
+    },
+    {
+      "title": "Mind Over Mood",
+      "author": "Dennis Greenberger and Christine A. Padesky",
+      "tag": "Mind_Over_Mood",
+      "match": "mind over mood"
+    },
+    {
+      "title": "Mindset: The New Psychology of Success",
+      "author": "Carol S. Dweck",
+      "tag": "Mindset",
+      "match": "mindset"
+    },
+    {
+      "title": "Misbehaving",
+      "author": "Richard H. Thaler",
+      "tag": "Misbehaving",
+      "match": "misbehaving"
+    },
+    {
+      "title": "Mistakes Were Made (But Not by Me)",
+      "author": "Carol Tavris and Elliot Aronson",
+      "tag": "Mistakes_Were_Made",
+      "match": "mistakes were made but not by me"
+    },
+    {
+      "title": "Never Split the Difference",
+      "author": "Chris Voss",
+      "tag": "Never_Split_the_Difference",
+      "match": "never split the difference"
+    },
+    {
+      "title": "Nonviolent Communication: A Language of Life",
+      "author": "Marshall B. Rosenberg",
+      "tag": "Nonviolent_Communication",
+      "match": "nonviolent communication"
+    },
+    {
+      "title": "Nudge",
+      "author": "Richard H. Thaler and Cass R. Sunstein",
+      "tag": "Nudge",
+      "match": "nudge"
+    },
+    {
+      "title": "Obedience to Authority",
+      "author": "Stanley Milgram",
+      "tag": "Obedience_to_Authority",
+      "match": "obedience to authority"
+    },
+    {
+      "title": "Ordinary Magic",
+      "author": "Ann S. Masten",
+      "tag": "Ordinary_Magic",
+      "match": "ordinary magic"
+    },
+    {
+      "title": "Ostracism: The Power of Silence",
+      "author": "Kipling D. Williams",
+      "tag": "Ostracism_Power_of_Silence",
+      "match": "ostracism"
+    },
+    {
+      "title": "Overcoming Social Anxiety and Shyness",
+      "author": "Gillian Butler",
+      "tag": "Overcoming_Social_Anxiety",
+      "match": "overcoming social anxiety and shyness"
+    },
+    {
+      "title": "Peak: Secrets from the New Science of Expertise",
+      "author": "Anders Ericsson and Robert Pool",
+      "tag": "Peak_Ericsson",
+      "match": "peak"
+    },
+    {
+      "title": "Permission to Feel",
+      "author": "Marc Brackett",
+      "tag": "Permission_to_Feel",
+      "match": "permission to feel"
+    },
+    {
+      "title": "Power: Why Some People Have It and Others Don't",
+      "author": "Jeffrey Pfeffer",
+      "tag": "Power_Jeffrey_Pfeffer",
+      "match": "power"
+    },
+    {
+      "title": "Predictably Irrational",
+      "author": "Dan Ariely",
+      "tag": "Predictably_Irrational",
+      "match": "predictably irrational"
+    },
+    {
+      "title": "Pygmalion in the Classroom",
+      "author": "Robert Rosenthal and Lenore Jacobson",
+      "tag": "Pygmalion_in_the_Classroom",
+      "match": "pygmalion in the classroom"
+    },
+    {
+      "title": "Quiet",
+      "author": "Susan Cain",
+      "tag": "Quiet",
+      "match": "quiet"
+    },
+    {
+      "title": "Quit: The Power of Knowing When to Walk Away",
+      "author": "Annie Duke",
+      "tag": "Quit",
+      "match": "quit"
+    },
+    {
+      "title": "Radical Candor",
+      "author": "Kim Scott",
+      "tag": "Radical_Candor",
+      "match": "radical candor"
+    },
+    {
+      "title": "Resilience: The Science of Mastering Life's Greatest Challenges",
+      "author": "Steven M. Southwick and Dennis S. Charney",
+      "tag": "Resilience_Science",
+      "match": "resilience"
+    },
+    {
+      "title": "Rethinking Narcissism",
+      "author": "Craig Malkin",
+      "tag": "Rethinking_Narcissism",
+      "match": "rethinking narcissism"
+    },
+    {
+      "title": "Rethinking Positive Thinking",
+      "author": "Gabriele Oettingen",
+      "tag": "Rethinking_Positive_Thinking",
+      "match": "rethinking positive thinking"
+    },
+    {
+      "title": "Scarcity: Why Having Too Little Means So Much",
+      "author": "Sendhil Mullainathan and Eldar Shafir",
+      "tag": "Scarcity",
+      "match": "scarcity"
+    },
+    {
+      "title": "Self-Compassion",
+      "author": "Kristin Neff",
+      "tag": "Self_Compassion",
+      "match": "self compassion"
+    },
+    {
+      "title": "Self-Efficacy: The Exercise of Control",
+      "author": "Albert Bandura",
+      "tag": "Self_Efficacy",
+      "match": "self efficacy"
+    },
+    {
+      "title": "Set Boundaries, Find Peace",
+      "author": "Nedra Glover Tawwab",
+      "tag": "Set_Boundaries_Find_Peace",
+      "match": "set boundaries find peace"
+    },
+    {
+      "title": "Snakes in Suits",
+      "author": "Paul Babiak and Robert D. Hare",
+      "tag": "Snakes_in_Suits",
+      "match": "snakes in suits"
+    },
+    {
+      "title": "Social Identity and Intergroup Relations",
+      "author": "Henri Tajfel",
+      "tag": "Social_Identity",
+      "match": "social identity and intergroup relations"
+    },
+    {
+      "title": "Studies in Machiavellianism",
+      "author": "Richard Christie and Florence L. Geis",
+      "tag": "Studies_in_Machiavellianism",
+      "match": "studies in machiavellianism"
+    },
+    {
+      "title": "Stumbling on Happiness",
+      "author": "Daniel Gilbert",
+      "tag": "Stumbling_on_Happiness",
+      "match": "stumbling on happiness"
+    },
+    {
+      "title": "Superforecasting: The Art and Science of Prediction",
+      "author": "Philip E. Tetlock and Dan Gardner",
+      "tag": "Superforecasting",
+      "match": "superforecasting"
+    },
+    {
+      "title": "Talking to Strangers",
+      "author": "Malcolm Gladwell",
+      "tag": "Talking_to_Strangers",
+      "match": "talking to strangers"
+    },
+    {
+      "title": "Telling Lies",
+      "author": "Paul Ekman",
+      "tag": "Telling_Lies",
+      "match": "telling lies"
+    },
+    {
+      "title": "Thanks for the Feedback",
+      "author": "Douglas Stone and Sheila Heen",
+      "tag": "Thanks_for_the_Feedback",
+      "match": "thanks for the feedback"
+    },
+    {
+      "title": "Thanks! How the New Science of Gratitude Can Make You Happier",
+      "author": "Robert A. Emmons",
+      "tag": "Thanks_Emmons",
+      "match": "thanks how the new science of gratitude can make you happier"
+    },
+    {
+      "title": "The Abilene Paradox and Other Meditations on Management",
+      "author": "Jerry B. Harvey",
+      "tag": "The_Abilene_Paradox",
+      "match": "the abilene paradox and other meditations on management"
+    },
+    {
+      "title": "The Art of Deception",
+      "author": "Kevin D. Mitnick",
+      "tag": "The_Art_of_Deception",
+      "match": "the art of deception"
+    },
+    {
+      "title": "The Betrayal Bond: Breaking Free of Exploitive Relationships",
+      "author": "Patrick J. Carnes",
+      "tag": "Betrayal_Bond",
+      "match": "the betrayal bond"
+    },
+    {
+      "title": "The Body Keeps the Score",
+      "author": "Bessel van der Kolk",
+      "tag": "The_Body_Keeps_the_Score",
+      "match": "the body keeps the score"
+    },
+    {
+      "title": "The Checklist Manifesto",
+      "author": "Atul Gawande",
+      "tag": "Checklist_Manifesto",
+      "match": "the checklist manifesto"
+    },
+    {
+      "title": "The Confidence Gap",
+      "author": "Russ Harris",
+      "tag": "The_Confidence_Gap",
+      "match": "the confidence gap"
+    },
+    {
+      "title": "The Dance of Anger",
+      "author": "Harriet Lerner",
+      "tag": "Dance_of_Anger",
+      "match": "the dance of anger"
+    },
+    {
+      "title": "The Dark Side of Personality",
+      "author": "Virgil Zeigler-Hill and David K. Marcus (eds.)",
+      "tag": "The_Dark_Side_of_Personality",
+      "match": "the dark side of personality"
+    },
+    {
+      "title": "The Demon-Haunted World",
+      "author": "Carl Sagan",
+      "tag": "The_Demon_Haunted_World",
+      "match": "the demon haunted world"
+    },
+    {
+      "title": "The Ego and the Mechanisms of Defence",
+      "author": "Anna Freud",
+      "tag": "Ego_and_Mechanisms_of_Defence",
+      "match": "the ego and the mechanisms of defence"
+    },
+    {
+      "title": "The End of Trauma",
+      "author": "George A. Bonanno",
+      "tag": "The_End_of_Trauma",
+      "match": "the end of trauma"
+    },
+    {
+      "title": "The Fearless Organization",
+      "author": "Amy C. Edmondson",
+      "tag": "The_Fearless_Organization",
+      "match": "the fearless organization"
+    },
+    {
+      "title": "The Gaslight Effect",
+      "author": "Robin Stern",
+      "tag": "The_Gaslight_Effect",
+      "match": "the gaslight effect"
+    },
+    {
+      "title": "The Gift of Fear",
+      "author": "Gavin de Becker",
+      "tag": "The_Gift_of_Fear",
+      "match": "the gift of fear"
+    },
+    {
+      "title": "The Good Life",
+      "author": "Robert Waldinger and Marc Schulz",
+      "tag": "The_Good_Life",
+      "match": "the good life"
+    },
+    {
+      "title": "The Happiness Hypothesis",
+      "author": "Jonathan Haidt",
+      "tag": "The_Happiness_Hypothesis",
+      "match": "the happiness hypothesis"
+    },
+    {
+      "title": "The Hidden Dimension",
+      "author": "Edward T. Hall",
+      "tag": "The_Hidden_Dimension",
+      "match": "the hidden dimension"
+    },
+    {
+      "title": "The Knowledge Illusion",
+      "author": "Steven Sloman and Philip Fernbach",
+      "tag": "The_Knowledge_Illusion",
+      "match": "the knowledge illusion"
+    },
+    {
+      "title": "The Lucifer Effect",
+      "author": "Philip Zimbardo",
+      "tag": "The_Lucifer_Effect",
+      "match": "the lucifer effect"
+    },
+    {
+      "title": "The Managed Heart",
+      "author": "Arlie Russell Hochschild",
+      "tag": "The_Managed_Heart",
+      "match": "the managed heart"
+    },
+    {
+      "title": "The Marshmallow Test: Mastering Self-Control",
+      "author": "Walter Mischel",
+      "tag": "The_Marshmallow_Test",
+      "match": "the marshmallow test"
+    },
+    {
+      "title": "The Mediation Process",
+      "author": "Christopher W. Moore",
+      "tag": "The_Mediation_Process",
+      "match": "the mediation process"
+    },
+    {
+      "title": "The Narcissism Epidemic",
+      "author": "Jean M. Twenge and W. Keith Campbell",
+      "tag": "The_Narcissism_Epidemic",
+      "match": "the narcissism epidemic"
+    },
+    {
+      "title": "The Nature of Prejudice",
+      "author": "Gordon W. Allport",
+      "tag": "The_Nature_of_Prejudice",
+      "match": "the nature of prejudice"
+    },
+    {
+      "title": "The New Psychology of Leadership: Identity, Influence and Power",
+      "author": "S. Alexander Haslam, Stephen D. Reicher and Michael J. Platow",
+      "tag": "New_Psychology_of_Leadership",
+      "match": "the new psychology of leadership"
+    },
+    {
+      "title": "The Optimism Bias",
+      "author": "Tali Sharot",
+      "tag": "The_Optimism_Bias",
+      "match": "the optimism bias"
+    },
+    {
+      "title": "The Other Side of Sadness",
+      "author": "George A. Bonanno",
+      "tag": "The_Other_Side_of_Sadness",
+      "match": "the other side of sadness"
+    },
+    {
+      "title": "The Paradox of Choice",
+      "author": "Barry Schwartz",
+      "tag": "Paradox_of_Choice",
+      "match": "the paradox of choice"
+    },
+    {
+      "title": "The Perception of Risk",
+      "author": "Paul Slovic",
+      "tag": "The_Perception_of_Risk",
+      "match": "the perception of risk"
+    },
+    {
+      "title": "The Pomodoro Technique",
+      "author": "Francesco Cirillo",
+      "tag": "The_Pomodoro_Technique",
+      "match": "the pomodoro technique"
+    },
+    {
+      "title": "The Power of a Positive No",
+      "author": "William Ury",
+      "tag": "Power_of_a_Positive_No",
+      "match": "the power of a positive no"
+    },
+    {
+      "title": "The Power of Apology",
+      "author": "Beverly Engel",
+      "tag": "The_Power_of_Apology",
+      "match": "the power of apology"
+    },
+    {
+      "title": "The Power of Habit",
+      "author": "Charles Duhigg",
+      "tag": "The_Power_of_Habit",
+      "match": "the power of habit"
+    },
+    {
+      "title": "The Power Paradox",
+      "author": "Dacher Keltner",
+      "tag": "The_Power_Paradox",
+      "match": "the power paradox"
+    },
+    {
+      "title": "The Prince",
+      "author": "Niccolò Machiavelli",
+      "tag": "The_Prince",
+      "match": "the prince"
+    },
+    {
+      "title": "The Progress Principle",
+      "author": "Teresa Amabile and Steven Kramer",
+      "tag": "Progress_Principle",
+      "match": "the progress principle"
+    },
+    {
+      "title": "The Psychology of Hope",
+      "author": "C. R. Snyder",
+      "tag": "The_Psychology_of_Hope",
+      "match": "the psychology of hope"
+    },
+    {
+      "title": "The Psychology of Money",
+      "author": "Morgan Housel",
+      "tag": "The_Psychology_of_Money",
+      "match": "the psychology of money"
+    },
+    {
+      "title": "The Psychology of Rumor",
+      "author": "Gordon W. Allport and Leo Postman",
+      "tag": "Psychology_of_Rumor",
+      "match": "the psychology of rumor"
+    },
+    {
+      "title": "The Science of Evil",
+      "author": "Simon Baron-Cohen",
+      "tag": "The_Science_of_Evil",
+      "match": "the science of evil"
+    },
+    {
+      "title": "The Seven Principles for Making Marriage Work",
+      "author": "John M. Gottman and Nan Silver",
+      "tag": "Seven_Principles_Gottman",
+      "match": "the seven principles for making marriage work"
+    },
+    {
+      "title": "The Silent Language",
+      "author": "Edward T. Hall",
+      "tag": "The_Silent_Language",
+      "match": "the silent language"
+    },
+    {
+      "title": "The Six Pillars of Self-Esteem",
+      "author": "Nathaniel Branden",
+      "tag": "Six_Pillars_of_Self_Esteem",
+      "match": "the six pillars of self esteem"
+    },
+    {
+      "title": "The Social Animal",
+      "author": "Elliot Aronson",
+      "tag": "The_Social_Animal",
+      "match": "the social animal"
+    },
+    {
+      "title": "The Sociopath Next Door",
+      "author": "Martha Stout",
+      "tag": "The_Sociopath_Next_Door",
+      "match": "the sociopath next door"
+    },
+    {
+      "title": "The Speed of Trust",
+      "author": "Stephen M. R. Covey",
+      "tag": "The_Speed_of_Trust",
+      "match": "the speed of trust"
+    },
+    {
+      "title": "The Status Syndrome",
+      "author": "Michael Marmot",
+      "tag": "The_Status_Syndrome",
+      "match": "the status syndrome"
+    },
+    {
+      "title": "The Truth About Burnout",
+      "author": "Christina Maslach and Michael P. Leiter",
+      "tag": "The_Truth_About_Burnout",
+      "match": "the truth about burnout"
+    },
+    {
+      "title": "The Unresponsive Bystander: Why Doesn't He Help?",
+      "author": "Bibb Latané and John M. Darley",
+      "tag": "The_Unresponsive_Bystander",
+      "match": "the unresponsive bystander"
+    },
+    {
+      "title": "Think Again",
+      "author": "Adam Grant",
+      "tag": "Think_Again",
+      "match": "think again"
+    },
+    {
+      "title": "Thinking in Bets",
+      "author": "Annie Duke",
+      "tag": "Thinking_in_Bets",
+      "match": "thinking in bets"
+    },
+    {
+      "title": "Thinking, Fast and Slow",
+      "author": "Daniel Kahneman",
+      "tag": "Thinking_Fast_and_Slow",
+      "match": "thinking fast and slow"
+    },
+    {
+      "title": "Tiny Habits",
+      "author": "BJ Fogg",
+      "tag": "Tiny_Habits",
+      "match": "tiny habits"
+    },
+    {
+      "title": "Transcend",
+      "author": "Scott Barry Kaufman",
+      "tag": "Transcend",
+      "match": "transcend"
+    },
+    {
+      "title": "Weapons of the Weak: Everyday Forms of Peasant Resistance",
+      "author": "James C. Scott",
+      "tag": "Weapons_of_the_Weak",
+      "match": "weapons of the weak"
+    },
+    {
+      "title": "What Every BODY Is Saying",
+      "author": "Joe Navarro",
+      "tag": "What_Every_Body_Is_Saying",
+      "match": "what every body is saying"
+    },
+    {
+      "title": "What Makes Love Last?",
+      "author": "John Gottman and Nan Silver",
+      "tag": "What_Makes_Love_Last",
+      "match": "what makes love last"
+    },
+    {
+      "title": "When I Say No, I Feel Guilty",
+      "author": "Manuel J. Smith",
+      "tag": "When_I_Say_No_I_Feel_Guilty",
+      "match": "when i say no i feel guilty"
+    },
+    {
+      "title": "Why Does He Do That?",
+      "author": "Lundy Bancroft",
+      "tag": "Why_Does_He_Do_That",
+      "match": "why does he do that"
+    },
+    {
+      "title": "Why Does He Do That? Inside the Minds of Angry and Controlling Men",
+      "author": "Lundy Bancroft",
+      "tag": "Why_Does_He_Do_That",
+      "match": "why does he do that inside the minds of angry and controlling men"
+    },
+    {
+      "title": "Why We Sleep",
+      "author": "Matthew Walker",
+      "tag": "Why_We_Sleep",
+      "match": "why we sleep"
+    },
+    {
+      "title": "Why Won't You Apologize?",
+      "author": "Harriet Lerner",
+      "tag": "Why_Wont_You_Apologize",
+      "match": "why won t you apologize"
+    },
+    {
+      "title": "Why Zebras Don't Get Ulcers",
+      "author": "Robert M. Sapolsky",
+      "tag": "Why_Zebras_Dont_Get_Ulcers",
+      "match": "why zebras don t get ulcers"
+    },
+    {
+      "title": "Without Conscience",
+      "author": "Robert D. Hare",
+      "tag": "Without_Conscience",
+      "match": "without conscience"
+    },
+    {
+      "title": "Witness for the Defense",
+      "author": "Elizabeth Loftus and Katherine Ketcham",
+      "tag": "Witness_for_the_Defense",
+      "match": "witness for the defense"
+    },
+    {
+      "title": "You're Not Listening",
+      "author": "Kate Murphy",
+      "tag": "Youre_Not_Listening",
+      "match": "you re not listening"
+    },
+    {
+      "title": "Your Money or Your Life",
+      "author": "Vicki Robin and Joe Dominguez",
+      "tag": "Your_Money_or_Your_Life",
+      "match": "your money or your life"
+    }
+  ]
 }
