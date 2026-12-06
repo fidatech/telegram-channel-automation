@@ -1,16 +1,16 @@
 {
  "target_topics": 10000,
- "generated_topics": 8670,
- "validated_topics": 8670,
+ "generated_topics": 8690,
+ "validated_topics": 8690,
  "imported_topics": 1,
  "rejected_topics": 0,
- "remaining_topics": 1330,
+ "remaining_topics": 1310,
  "last_successful_batch": 88,
  "next_batch_number": 89,
  "next_content_number": 8751,
- "pashto_completed": 8670,
- "dari_completed": 8670,
- "image_prompts_completed": 8670,
+ "pashto_completed": 8690,
+ "dari_completed": 8690,
+ "image_prompts_completed": 8690,
  "claimed_batches_pending": [],
  "by_category": {
   "dark-psychology": {
@@ -134,7 +134,7 @@
    "target": 250
   },
   "personal-boundaries": {
-   "done": 201,
+   "done": 221,
    "target": 250
   },
   "betrayal-and-trust": {
@@ -254,5 +254,5 @@
    "target": 38
   }
  },
- "updated_at": "2026-12-06T09:55:14Z"
+ "updated_at": "2026-12-06T10:00:10Z"
 }
