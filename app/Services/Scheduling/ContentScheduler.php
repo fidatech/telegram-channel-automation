@@ -4,6 +4,7 @@ namespace App\Services\Scheduling;
 
 use App\Enums\ContentStatus;
 use App\Enums\PublicationStatus;
+use App\Models\AuditLog;
 use App\Models\Channel;
 use App\Models\ContentItem;
 use App\Models\Publication;
@@ -22,6 +23,7 @@ use Illuminate\Support\Facades\DB;
  * - Sibling channels of the same brand (Pashto / Dari) get the same topic in the same slot when possible,
  *   so one shared base image serves both.
  * - Candidates are scored for slot format, recommended time of day, priority, and recent category/format repeats.
+ * - promoteApproved() moves approved posts into the earliest upcoming slots (see there).
  */
 class ContentScheduler
 {
@@ -78,6 +80,125 @@ class ContentScheduler
         } finally {
             $lock->release();
         }
+    }
+
+    /**
+     * Approved posts go first: the earliest upcoming slots holding text that is still waiting for review take
+     * approved text instead — either an approved topic that is not on this channel's calendar yet, or one
+     * scheduled later (the two posts swap topics, so the later slot is never left empty). Posts due within
+     * 10 minutes, published or held posts, and posts an editor moved off their slot time are left alone.
+     *
+     * Every channel uses the same order (approved posts by time, then free approved topics by priority and code),
+     * so Pashto and Dari keep sharing a topic in the same slot when both translations are approved.
+     *
+     * @return array<string,int> promoted posts per channel name
+     */
+    public function promoteApproved(?Channel $only = null, bool $dryRun = false): array
+    {
+        if (! Setting::get('promote_approved', true)) {
+            return [];
+        }
+        $lock = Cache::lock('content-scheduler', 300);
+        if (! $lock->get()) {
+            return []; // a scheduling run is busy; the next hourly run promotes
+        }
+        try {
+            $out = [];
+            $channels = Channel::query()->when($only, fn ($q) => $q->whereKey($only->id))->orderBy('id')->get();
+            foreach ($channels as $channel) {
+                $n = $this->promoteOnChannel($channel, $dryRun);
+                if ($n) {
+                    $out[$channel->name] = $n;
+                }
+            }
+
+            return $out;
+        } finally {
+            $lock->release();
+        }
+    }
+
+    private function promoteOnChannel(Channel $channel, bool $dryRun): int
+    {
+        $earliest = now()->addMinutes(10);
+        $approved = ContentStatus::Approved->value;
+        $upcoming = Publication::query()
+            ->where('channel_id', $channel->id)->where('status', PublicationStatus::Scheduled->value)
+            ->whereNotNull('slot_key')->where('scheduled_at', '>=', $earliest)
+            ->with(['translation:id,status', 'slot:id,local_time', 'channel:id,timezone'])
+            ->orderBy('scheduled_at')->orderBy('id')->get()
+            ->filter(fn (Publication $p) => $this->onSlotTime($p))->values();
+
+        $isApproved = fn (Publication $p) => $p->translation?->status === ContentStatus::Approved;
+
+        // Approved topics not on this channel's calendar (missed or never scheduled), best first.
+        $cancelled = Publication::where('channel_id', $channel->id)->where('status', PublicationStatus::Cancelled->value)->pluck('content_item_id');
+        $free = ContentItem::query()
+            ->where('brand_id', $channel->brand_id)
+            ->whereIn('status', [ContentStatus::Approved->value, ContentStatus::PendingReview->value])
+            ->whereNotIn('id', $cancelled)
+            ->whereHas('translations', fn ($t) => $t->where('language_id', $channel->language_id)->where('status', $approved))
+            ->whereDoesntHave('publications', fn ($p) => $p->where('channel_id', $channel->id)
+                ->whereNotIn('status', [PublicationStatus::Cancelled->value, PublicationStatus::Missed->value]))
+            ->with(['translations' => fn ($t) => $t->where('language_id', $channel->language_id)])
+            ->orderByDesc('priority')->orderBy('code')->get();
+
+        $promoted = 0;
+        $n = $upcoming->count();
+        for ($i = 0; $i < $n; $i++) {
+            $target = $upcoming[$i];
+            if ($isApproved($target)) {
+                continue;
+            }
+            // 1. An approved post later on the calendar moves up (topics swap).
+            $later = null;
+            for ($j = $i + 1; $j < $n; $j++) {
+                if ($isApproved($upcoming[$j])) {
+                    $later = $upcoming[$j];
+                    break;
+                }
+            }
+            if ($later) {
+                if (! $dryRun) {
+                    DB::transaction(function () use ($target, $later) {
+                        $a = [$target->content_item_id, $target->content_translation_id];
+                        $target->update(['content_item_id' => $later->content_item_id, 'content_translation_id' => $later->content_translation_id, 'rendered_text' => null]);
+                        $later->update(['content_item_id' => $a[0], 'content_translation_id' => $a[1], 'rendered_text' => null]);
+                    });
+                }
+                [$target->translation, $later->translation] = [$later->translation, $target->translation];
+                $promoted++;
+
+                continue;
+            }
+            // 2. A free approved topic takes the slot; the waiting topic returns to the library.
+            $item = $free->shift();
+            if (! $item) {
+                break;
+            }
+            $translation = $item->translations->first();
+            if (! $dryRun) {
+                $target->update(['content_item_id' => $item->id, 'content_translation_id' => $translation->id, 'rendered_text' => null]);
+            }
+            $target->setRelation('translation', $translation);
+            $promoted++;
+        }
+        if ($promoted && ! $dryRun) {
+            AuditLog::record('publications.promoted_approved', $channel, ['count' => $promoted]);
+        }
+
+        return $promoted;
+    }
+
+    /** False when an editor moved the post away from its slot's time (then it keeps its topic). */
+    private function onSlotTime(Publication $p): bool
+    {
+        if (! $p->slot) {
+            return false;
+        }
+        $tz = $p->channel?->timezone ?: 'Asia/Kabul';
+
+        return $p->scheduled_at->copy()->setTimezone($tz)->format('H:i') === substr($p->slot->local_time, 0, 5);
     }
 
     /**

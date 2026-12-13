@@ -9,6 +9,7 @@ return [
         'canonical_target' => 10000,
         'posts_per_channel_daily' => 6,
         'publishing_horizon_days' => 30,
+        'promote_approved' => true,                    // approved posts take the earliest upcoming slots from posts still waiting for review
         'schedule_unreviewed' => true,                 // fill the calendar with posts still waiting for review; only approved posts are ever published
         'image_horizon_days' => 7,
         'daily_image_time' => '03:00',

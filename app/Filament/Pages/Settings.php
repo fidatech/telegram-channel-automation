@@ -66,6 +66,8 @@ class Settings extends Page
                 TextInput::make('publishing_horizon_days')->numeric()->label('Schedule this many days ahead'),
                 Toggle::make('schedule_unreviewed')->label('Schedule posts still waiting for review')->inline(false)
                     ->helperText('Reviewers then see upcoming posts first. Only approved posts are published.'),
+                Toggle::make('promote_approved')->label('Approved posts go first')->inline(false)
+                    ->helperText('Approved posts take the earliest upcoming slots from posts still waiting for review.'),
                 TextInput::make('min_minutes_between_posts')->numeric(),
                 TextInput::make('telegram_caption_limit')->numeric(),
                 TextInput::make('telegram_message_limit')->numeric(),

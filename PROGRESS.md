@@ -1,6 +1,6 @@
 # Progress
 
-_Updated 3 December 2026._
+_Updated 13 December 2026._
 
 | | Status |
 |---|---|
@@ -12,9 +12,14 @@ _Updated 3 December 2026._
 | Phase 4 — image engine | ✅ Built; 45 tests pass; tested in the browser with the offline test provider. Real providers are tested with mocked APIs only until a key is added. |
 | Deployment | ✅ Live at https://automation.fida.af since 4 Dec 2026 (3,890 posts imported, 366 scheduled). |
 | Phase 5 — Telegram publishing | ✅ Built; 54 tests pass (Telegram simulated). First real post after approving content. |
+| Content library | ✅ 10,000 / 10,000 topics written, validated and imported (batches 1–101). |
+| Approved posts first | ✅ 13 Dec: approved posts move into the earliest upcoming slots (hourly and on approval). 57 tests pass. |
 | Phase 6 — growth analytics | Next. |
 
 ## Known limitations
+- **Nothing has been published yet (checked 13 Dec 2026):** both channels are switched off (Channels → Active), so all
+  106 due posts since 4 Dec were missed with "Channel is not active". No image provider or image exists yet, so with the
+  default missing-image policy (notify and hold) posts would still be held: use "Text only" until images exist.
 - Analytics are not built yet (Phase 6).
 - Only **approved** posts are published; everything imported starts as "waiting for review".
 - No real image API has been called yet: adapters follow each provider's documented API and are tested against mocked responses. Use the provider's **Test** button after adding a key.

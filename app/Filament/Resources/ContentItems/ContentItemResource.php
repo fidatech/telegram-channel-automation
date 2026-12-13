@@ -13,6 +13,7 @@ use App\Models\AuditLog;
 use App\Models\Category;
 use App\Models\ContentItem;
 use App\Services\Publishing\TelegramHtmlRenderer;
+use App\Services\Scheduling\ContentScheduler;
 use BackedEnum;
 use Filament\Actions\Action;
 use Filament\Actions\BulkAction;
@@ -256,7 +257,8 @@ class ContentItemResource extends Resource
             AuditLog::record('content.approved', $record);
             $n++;
         }
-        Notification::make()->title("$n posts approved")->success()->send();
+        $moved = array_sum(app(ContentScheduler::class)->promoteApproved());
+        Notification::make()->title("$n posts approved")->body($moved ? "$moved moved into the earliest upcoming slots." : null)->success()->send();
     }
 
     public static function getGloballySearchableAttributes(): array

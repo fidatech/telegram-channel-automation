@@ -20,6 +20,7 @@ use App\Models\MediaAsset;
 use App\Models\Publication;
 use App\Services\Media\MediaStore;
 use App\Services\Media\PromptExporter;
+use App\Services\Scheduling\ContentScheduler;
 use BackedEnum;
 use Carbon\CarbonImmutable;
 use Filament\Actions\Action;
@@ -272,6 +273,7 @@ class PublicationResource extends Resource
                                     $i->update(['status' => ContentStatus::Approved]);
                                 }
                             });
+                            app(ContentScheduler::class)->promoteApproved();
                             Notification::make()->title($records->count().' posts approved')->success()->send();
                         })->deselectRecordsAfterCompletion(),
                     BulkAction::make('approveImages')->label('Approve images')->icon(Heroicon::OutlinedCheckBadge)

@@ -99,4 +99,72 @@ class SchedulerTest extends TestCase
         $first = Publication::orderBy('scheduled_at')->value('content_item_id');
         $this->assertSame($first, $items->first()->id);
     }
+
+    private function approveItem(ContentItem $item): void
+    {
+        $item->update(['status' => ContentStatus::Approved]);
+        $item->translations()->update(['status' => ContentStatus::Approved->value]);
+    }
+
+    /** Content item ids on one channel, in calendar order. */
+    private function calendar(Channel $channel): array
+    {
+        return Publication::where('channel_id', $channel->id)->orderBy('scheduled_at')->orderBy('id')->pluck('content_item_id')->all();
+    }
+
+    public function test_an_approved_topic_off_the_calendar_takes_the_earliest_slot(): void
+    {
+        $this->artisan('content:schedule', ['--days' => 2]);
+        $scheduled = Publication::pluck('content_item_id')->unique();
+        $item = ContentItem::whereNotIn('id', $scheduled)->orderBy('code')->firstOrFail();
+        $this->approveItem($item);
+        $count = Publication::count();
+        [$ps, $da] = Channel::orderBy('id')->get();
+        $replaced = $this->calendar($ps)[0];
+
+        $this->artisan('content:schedule', ['--days' => 2])->assertSuccessful();
+
+        $this->assertSame($count, Publication::count(), 'no slot is added or lost');
+        $this->assertSame($item->id, $this->calendar($ps)[0]);
+        $this->assertSame($item->id, $this->calendar($da)[0]);
+        $this->assertSame($this->calendar($ps), $this->calendar($da), 'Pashto and Dari still share topics');
+        $this->assertNotContains($replaced, $this->calendar($ps), 'the waiting topic returns to the library');
+        $first = Publication::where('channel_id', $ps->id)->orderBy('scheduled_at')->first();
+        $this->assertSame(ContentStatus::Approved, $first->translation->status);
+    }
+
+    public function test_an_approved_post_later_on_the_calendar_swaps_into_the_earliest_slot(): void
+    {
+        $this->artisan('content:schedule', ['--days' => 3]);
+        [$ps] = Channel::orderBy('id')->get();
+        $before = $this->calendar($ps);
+        $late = $before[7];
+        $this->approveItem(ContentItem::find($late));
+
+        $this->artisan('content:schedule', ['--days' => 3]);
+
+        $after = $this->calendar($ps);
+        $this->assertSame($late, $after[0]);
+        $this->assertSame($before[0], $after[7], 'the two posts swap topics');
+        $this->assertEqualsCanonicalizing($before, $after);
+    }
+
+    public function test_moved_posts_and_the_setting_are_respected(): void
+    {
+        $this->artisan('content:schedule', ['--days' => 2]);
+        [$ps] = Channel::orderBy('id')->get();
+        $first = Publication::where('channel_id', $ps->id)->orderBy('scheduled_at')->first();
+        $first->update(['scheduled_at' => $first->scheduled_at->addMinutes(20)]); // an editor moved it
+        $item = ContentItem::whereNotIn('id', Publication::pluck('content_item_id'))->orderBy('code')->firstOrFail();
+        $this->approveItem($item);
+
+        Setting::put('promote_approved', false);
+        $this->assertSame([], app(ContentScheduler::class)->promoteApproved());
+        $this->assertFalse(Publication::where('content_item_id', $item->id)->exists());
+
+        Setting::put('promote_approved', true);
+        app(ContentScheduler::class)->promoteApproved();
+        $this->assertSame($first->content_item_id, $first->fresh()->content_item_id, 'a moved post keeps its topic');
+        $this->assertTrue(Publication::where('channel_id', $ps->id)->where('content_item_id', $item->id)->exists());
+    }
 }

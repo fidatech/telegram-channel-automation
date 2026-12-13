@@ -43,6 +43,11 @@ class Publication extends Model
         return $this->belongsTo(ContentTranslation::class, 'content_translation_id');
     }
 
+    public function slot(): BelongsTo
+    {
+        return $this->belongsTo(PublishingSlot::class, 'publishing_slot_id');
+    }
+
     /** Public link to the post, when the channel has a username. */
     public function telegramUrl(): ?string
     {

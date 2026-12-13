@@ -34,6 +34,8 @@
 - [x] Per-provider concurrency, back-off retries, duplicate-request protection, crop/resize to 1080 sizes
 - [x] Daily 03:00 run (`images:generate-upcoming`), hourly `images:resume`; media library (grid, approve, restore, ZIP)
 
+- [x] Approved posts go first: `ContentScheduler::promoteApproved()` (in `content:schedule` and after approving)
+
 ## Next
 - [x] Phase 5: Telegram publishing (readiness gate, exactly-once claim, photo/preview/text, retries, uncertain
       reconciliation, missed after downtime, edit/delete, pause, test message, admin alerts in Telegram)

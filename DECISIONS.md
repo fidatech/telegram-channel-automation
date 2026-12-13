@@ -23,3 +23,4 @@
 | 2026-12-03 | Fallback is checked as an "automatic" request | It can never move a task to a paid provider unless automatic paid generation is switched on |
 | 2026-12-03 | Images requested at ~1 MP and resized to the target in the app | 1080×1080 would cost 2 MP on per-megapixel providers; JPEG keeps files small for Telegram |
 | 2026-12-03 | Branded text on images postponed | GD cannot shape Pashto/Dari letters correctly; needs a headless browser or external renderer |
+| 2026-12-13 | Approved posts take the earliest upcoming slots (`promoteApproved`, setting "Approved posts go first") | The calendar is filled 30 days ahead with unreviewed posts, so approved topics could wait weeks or never get a slot. Swapping topics keeps every slot filled; the same order on every channel keeps Pashto and Dari aligned; moved posts and posts due within 10 minutes are left alone |
