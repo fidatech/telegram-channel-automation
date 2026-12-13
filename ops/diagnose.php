@@ -39,7 +39,9 @@ echo 'approved translations that have any publication: '.DB::table('publications
 foreach (DB::table('publications')->whereIn('content_translation_id',$appr)->selectRaw('status, count(*) n, min(scheduled_at) first')->groupBy('status')->get() as $r) echo '  approved text publications: '.json_encode($r)."\n";
 $h('images');
 foreach (DB::table('media_assets')->selectRaw('variant, status, count(*) n')->groupBy('variant','status')->get() as $r) echo json_encode($r)."\n";
-foreach (DB::table('image_providers')->get(['id','name','is_active']) as $r) echo 'provider '.json_encode($r)."\n";
+foreach (DB::table('image_providers')->get() as $r) echo 'provider '.json_encode(collect((array) $r)->only(['id','name','driver','type','is_enabled','enabled','status','is_default'])->all())."\n";
+$h('migrations pending'); Illuminate\Support\Facades\Artisan::call('migrate:status', ['--pending' => true]); echo Illuminate\Support\Facades\Artisan::output();
+foreach (['image_generation_tasks','image_generation_campaigns','media_assets'] as $t) echo $t.': '.(Schema::hasTable($t) ? 'exists' : 'MISSING')."\n";
 $h('next 8 publications');
 foreach (DB::table('publications as p')->join('content_translations as t','t.id','=','p.content_translation_id')->join('content_items as i','i.id','=','p.content_item_id')
     ->where('p.scheduled_at','>=',now()->subHour())->orderBy('p.scheduled_at')->limit(8)->get(['p.id','p.channel_id','p.scheduled_at','p.status','t.status as text','i.code','p.hold_reason']) as $r) echo json_encode($r, JSON_UNESCAPED_UNICODE)."\n";
