@@ -1,0 +1,34 @@
+name: diagnose
+# Read-only production diagnostic (ops/diagnose.php). Runs on pushes to the ops/diagnose branch only.
+on:
+  push:
+    branches: [ops/diagnose]
+  workflow_dispatch:
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    environment: production
+    env:
+      D_HOST: ${{ secrets.CPANEL_SSH_HOST || secrets.SSH_HOST }}
+      D_USER: ${{ secrets.CPANEL_SSH_USER || secrets.SSH_USER }}
+      D_KEY: ${{ secrets.CPANEL_SSH_KEY || secrets.SSH_PRIVATE_KEY }}
+      D_PORT: ${{ secrets.CPANEL_SSH_PORT || secrets.SSH_PORT || '22' }}
+      D_KNOWN_HOSTS: ${{ secrets.SSH_KNOWN_HOSTS }}
+      D_PATH: ${{ secrets.CPANEL_APP_PATH || 'automation' }}
+      D_PHP: ${{ secrets.CPANEL_PHP || 'php' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: SSH
+        run: |
+          mkdir -p ~/.ssh && printf '%s\n' "$D_KEY" > ~/.ssh/k && chmod 600 ~/.ssh/k
+          if [ -n "$D_KNOWN_HOSTS" ]; then printf '%s\n' "$D_KNOWN_HOSTS" > ~/.ssh/known_hosts; else ssh-keyscan -p "$D_PORT" -H "$D_HOST" >> ~/.ssh/known_hosts 2>/dev/null; fi
+          echo "SSH_CMD=ssh -i $HOME/.ssh/k -p $D_PORT -o BatchMode=yes -o ConnectTimeout=20" >> "$GITHUB_ENV"
+      - name: Cron and logs
+        run: |
+          $SSH_CMD "$D_USER@$D_HOST" "crontab -l 2>&1 | grep -n artisan || echo 'NO artisan cron line'; cd \"\$HOME/$D_PATH\" && ls -la storage/logs | tail -5 && grep -hE '\] (production|local)\.(ERROR|CRITICAL)' storage/logs/*.log 2>/dev/null | tail -15 | cut -c1-300 | sed -E 's#bot[0-9]+:[A-Za-z0-9_-]+#bot<redacted>#g'"
+      - name: Database state
+        run: |
+          $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME/$D_PATH\" && $D_PHP" < ops/diagnose.php
+      - name: Schedule list
+        run: |
+          $SSH_CMD "$D_USER@$D_HOST" "cd \"\$HOME/$D_PATH\" && $D_PHP artisan schedule:list"
