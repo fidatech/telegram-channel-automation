@@ -14,6 +14,7 @@ _Updated 13 December 2026._
 | Phase 5 — Telegram publishing | ✅ Built; 54 tests pass (Telegram simulated). First real post after approving content. |
 | Content library | ✅ 10,000 / 10,000 topics written, validated and imported (batches 1–101). |
 | Approved posts first | ✅ 13 Dec: approved posts move into the earliest upcoming slots (hourly and on approval). 57 tests pass. |
+| Free image providers | ✅ 13 Dec: AI Horde adapter (no key needed) and presets for AI Horde (on) and Cloudflare Workers AI (needs a free key). 61 tests pass. |
 | Phase 6 — growth analytics | Next. |
 
 ## Known limitations
@@ -22,6 +23,7 @@ _Updated 13 December 2026._
   default missing-image policy (notify and hold) posts would still be held: use "Text only" until images exist.
 - Analytics are not built yet (Phase 6).
 - Only **approved** posts are published; everything imported starts as "waiting for review".
+- AI Horde (free) is untested against the live service: anonymous requests are slow and 576 px (enlarged to 1080).
 - No real image API has been called yet: adapters follow each provider's documented API and are tested against mocked responses. Use the provider's **Test** button after adding a key.
 - Branded Pashto/Dari text on images is not built yet (Phase 4b).
 - The calendar is filled with posts still waiting for review (setting "Schedule posts still waiting for review"), so reviewers can work in publishing order; only approved posts will ever be published.

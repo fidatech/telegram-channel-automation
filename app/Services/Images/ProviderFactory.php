@@ -4,13 +4,13 @@ namespace App\Services\Images;
 
 use App\Contracts\ImageGenerationProviderInterface;
 use App\Models\ImageProvider;
-use App\Services\Images\Providers;
 use InvalidArgumentException;
 
 class ProviderFactory
 {
     public const DRIVERS = [
         'cloudflare' => [Providers\CloudflareProvider::class, 'Cloudflare Workers AI'],
+        'aihorde' => [Providers\AiHordeProvider::class, 'AI Horde (free, volunteer network)'],
         'together' => [Providers\TogetherProvider::class, 'Together AI'],
         'fal' => [Providers\FalProvider::class, 'fal.ai'],
         'openai' => [Providers\OpenAiProvider::class, 'OpenAI Images (or OpenAI-compatible)'],

@@ -12,6 +12,7 @@ class DatabaseSeeder extends Seeder
             RoleSeeder::class,
             BrandSeeder::class,
             SettingsSeeder::class,
+            ImageProviderSeeder::class,
         ]);
     }
 }

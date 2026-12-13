@@ -60,12 +60,18 @@ class ImageProviderResource extends Resource
                 TextInput::make('settings.account_id')->label('Cloudflare Account ID')->visible(fn (Get $get) => $get('driver') === 'cloudflare')
                     ->helperText('Cloudflare dashboard → Workers AI → "Use REST API". The token needs the Workers AI permission.'),
                 TextInput::make('settings.steps')->label('Steps')->numeric()->minValue(1)->maxValue(50)->placeholder('4')
-                    ->visible(fn (Get $get) => in_array($get('driver'), ['cloudflare', 'together'], true)),
+                    ->visible(fn (Get $get) => in_array($get('driver'), ['cloudflare', 'together', 'aihorde'], true)),
+                TextInput::make('settings.max_side')->label('Largest side (px)')->numeric()->minValue(256)->maxValue(2048)->placeholder('1024')
+                    ->visible(fn (Get $get) => $get('driver') === 'aihorde')
+                    ->helperText('Without a key AI Horde draws at most 576 px; the app enlarges it to 1080.'),
                 Select::make('settings.quality')->label('Quality')->options(['low' => 'Low', 'medium' => 'Medium', 'high' => 'High'])
                     ->visible(fn (Get $get) => $get('driver') === 'openai'),
                 TextInput::make('endpoint')->url()->label('Endpoint (optional)'),
                 TextInput::make('api_key')->password()->revealable()->label('API key')
-                    ->dehydrated(fn ($state) => filled($state))->helperText('Stored encrypted. Leave empty to keep the current key.'),
+                    ->dehydrated(fn ($state) => filled($state))
+                    ->helperText(fn (Get $get) => $get('driver') === 'aihorde'
+                        ? 'Optional. Without a key AI Horde works anonymously (slow, small images). A free key from aihorde.net/register is faster. Stored encrypted.'
+                        : 'Stored encrypted. Leave empty to keep the current key.'),
             ]),
             Section::make('Limits and cost')->columns(3)->schema([
                 Toggle::make('is_free')->label('Free tier'),

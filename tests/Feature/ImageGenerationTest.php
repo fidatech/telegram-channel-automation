@@ -176,4 +176,18 @@ class ImageGenerationTest extends TestCase
         $this->assertSame(5, ImageGenerationTask::count());
         $this->assertSame('daily', ImageGenerationTask::first()->campaign->trigger);
     }
+
+    public function test_free_provider_presets_are_added_once(): void
+    {
+        $this->assertSame(0, ImageProvider::count(), 'tests start without real providers');
+        (new \Database\Seeders\ImageProviderSeeder)->run(force: true);
+        $this->assertEqualsCanonicalizing(['cloudflare', 'aihorde'], ImageProvider::pluck('driver')->all());
+        $this->assertTrue(ImageProvider::where('driver', 'aihorde')->value('enabled'));
+        $this->assertFalse(ImageProvider::where('driver', 'cloudflare')->value('enabled'), 'needs a key first');
+        $this->assertTrue(ImageProvider::get()->every(fn ($p) => $p->is_free && (float) $p->cost_per_image === 0.0));
+
+        ImageProvider::where('driver', 'aihorde')->delete(); // deleted in the panel: not re-added on the next deploy
+        (new \Database\Seeders\ImageProviderSeeder)->run(force: true);
+        $this->assertSame(1, ImageProvider::count());
+    }
 }

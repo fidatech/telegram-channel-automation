@@ -35,6 +35,7 @@
 - [x] Daily 03:00 run (`images:generate-upcoming`), hourly `images:resume`; media library (grid, approve, restore, ZIP)
 
 - [x] Approved posts go first: `ContentScheduler::promoteApproved()` (in `content:schedule` and after approving)
+- [x] AI Horde adapter (free, works without a key) + free provider presets (AI Horde, Cloudflare Workers AI)
 
 ## Next
 - [x] Phase 5: Telegram publishing (readiness gate, exactly-once claim, photo/preview/text, retries, uncertain
